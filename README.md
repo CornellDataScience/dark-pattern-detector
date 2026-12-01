@@ -6,9 +6,11 @@ Based on [Misleading Patterns — CDS Onboarding](https://docs.google.com/docume
 
 ## Status and scope
 
-The TF-IDF/logistic-regression baseline reached 94.16% accuracy and 0.9414 macro-F1 on a page-grouped holdout of 565 e-commerce texts. All 501 ContextDP screenshots now have cached OmniParser regions, CLIP image vectors, and MiniLM element embeddings. The fusion classifier passes a forward and backward check on a real screenshot and still needs training and evaluation. [Baseline results](reports/baseline_progress.md) · [Screenshot cache and coverage](benchmark/contextdp/cache/README.md) · [Fusion experiment](reports/weekly_summary_2026-11-14.md)
+The TF-IDF/logistic-regression baseline reached 94.16% accuracy and 0.9414 macro-F1 on a page-grouped holdout of 565 e-commerce texts. All 501 ContextDP screenshots have cached OmniParser regions, CLIP image vectors, and MiniLM element embeddings. [Baseline results](reports/baseline_progress.md) · [Screenshot cache and coverage](benchmark/contextdp/cache/README.md)
 
 On the 99 ContextDP validation screenshots, OCR logistic regression led the single-input models with a platform-averaged macro-F1 of 0.4120. Parser geometry scored highest on mobile at 0.4525. [Screenshot baselines, predictions, and reproduction commands](benchmark/contextdp/baselines/README.md)
+
+The fusion transformer averaged 0.4511 macro-F1 across web and mobile on the same validation split. The pooled MLP reached 0.4308 and had the higher web score. The epoch-5 transformer checkpoint is frozen for modality ablations. [Fusion results, checkpoints, and reproduction commands](benchmark/contextdp/fusion/README.md)
 
 ## Development setup
 
@@ -117,7 +119,7 @@ uv run python fusion_model.py \
 The first run downloads pinned CLIP and MiniLM checkpoints into the Hugging Face
 cache. The demonstration checks finite logits and backward gradients through the
 UI projection and fusion model, while both pretrained encoders remain frozen.
-It uses a demonstration target; the adapter projection and classifier are untrained.
+The demo initializes a fresh adapter projection and binary classifier and uses a demonstration target.
 The real `web:6` run produced `[1,59,256]` UI tokens and `[1,1]` logits and passed
 all forward/backward checks. CLIP center-crops its input to 224 × 224, so its image features can miss content near the edges of wide or tall screenshots.
 
