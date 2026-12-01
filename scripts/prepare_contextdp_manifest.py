@@ -36,7 +36,7 @@ def download_dataset(data_dir):
                         f"{prefix}/web", f"{prefix}/mobile"], check=True)
 
 
-def platform_rows(data_dir, platform, source, cues):
+def annotated_images(platform, source, cues):
     categories = {cat["id"]: cat["name"] for cat in source["categories"]}
     supported = set(categories.values())
     boxes_by_image = {image["id"]: [] for image in source["images"]}
@@ -54,7 +54,15 @@ def platform_rows(data_dir, platform, source, cues):
         names = {box["cue"] for box in boxes}
         if not names or (NO_DP in names and len(names) > 1):
             raise ValueError(f"{sample_id} has missing or conflicting annotations")
+        yield sample_id, image, {
+            "label": int(NO_DP not in names),
+            "cue_labels": {cue: int(cue in names) if cue in supported else None for cue in cues},
+            "reference_boxes": boxes,
+        }
 
+
+def platform_rows(data_dir, platform, source, cues):
+    for sample_id, image, labels in annotated_images(platform, source, cues):
         path = Path(platform) / image["file_name"]
         contents = (data_dir / path).read_bytes()
         with Image.open(BytesIO(contents)) as screenshot:
@@ -70,13 +78,11 @@ def platform_rows(data_dir, platform, source, cues):
             "image_sha256": hashlib.sha256(contents).hexdigest(),
             "width": image["width"],
             "height": image["height"],
-            "label": int(NO_DP not in names),
-            "cue_labels": {cue: int(cue in names) if cue in supported else None for cue in cues},
-            "reference_boxes": boxes,
+            **labels,
         }
 
 
-def build_manifest(data_dir):
+def read_annotations(data_dir):
     sources = {}
     for platform, expected in ANNOTATION_SHA256.items():
         path = data_dir / platform / "result.json"
@@ -86,6 +92,11 @@ def build_manifest(data_dir):
         sources[platform] = json.loads(contents)
 
     cues = sorted({cat["name"] for src in sources.values() for cat in src["categories"]} - {NO_DP})
+    return sources, cues
+
+
+def build_manifest(data_dir):
+    sources, cues = read_annotations(data_dir)
     manifest = []
     for platform, source in sources.items():
         rows = list(platform_rows(data_dir, platform, source, cues))

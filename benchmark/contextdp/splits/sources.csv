@@ -1,0 +1,502 @@
+id,source,basis,reference
+web:0,site:droom.in,filename_domain,droom.in.png
+web:1,site:kiiroo.com,filename_domain,kiiroo.com.png
+web:2,site:nutrabay.com,filename_domain,nutrabay.com.png
+web:3,site:beemission.com,filename_domain,beemission.com.png
+web:4,site:justhype.com,filename_domain,justhype.com.png
+web:5,site:mirraw.com,filename_domain,mirraw.com.png
+web:6,site:knockaround.com,filename_domain,knockaround.com.png
+web:7,site:shapermint.com,filename_domain,shapermint.com.png
+web:8,site:gasbike.net,filename_domain,www.gasbike.net.png
+web:9,site:geekbuying.com,filename_domain,www.geekbuying.com.png
+web:10,site:zzounds.com,filename_domain,(931)www.zzounds.com_68a4.jpg
+web:11,site:groupon.com,filename_domain,groupon.com.png
+web:12,site:2ndsworld.com.au,filename_domain,2ndsworld.com.au.png
+web:13,site:4wdsupacentre.com.au,filename_domain,4wdsupacentre.com.au.png
+web:14,site:aptdeco.com,filename_domain,aptdeco.com.png
+web:15,site:artsper.com,filename_domain,artsper.com.png
+web:16,site:aveda.com,filename_domain,aveda.com.png
+web:17,site:beyondretro.com,filename_domain,beyondretro.com.png
+web:18,site:blenderseyewear.com,filename_domain,blenderseyewear.com.png
+web:19,site:bobswatches.com,filename_domain,bobswatches.com.png
+web:20,site:bokksu.com,filename_domain,bokksu.com.png
+web:21,site:bookmartialarts.com,filename_domain,bookmartialarts.com.png
+web:22,site:brandhousedirect.com.au,filename_domain,brandhousedirect.com.au.png
+web:23,site:brandsforless.com,filename_domain,brandsforless.com.png
+web:24,site:brosa.com.au,filename_domain,brosa.com.au.png
+web:25,site:budexpressnow.net,filename_domain,budexpressnow.net.png
+web:26,site:carpetright.co.uk,filename_domain,carpetright.co.uk.png
+web:27,site:catch.com.au,filename_domain,catch.com.au.png
+web:28,site:centralvapors.com,filename_domain,centralvapors.com.png
+web:29,site:claires.com,filename_domain,claires.com.png
+web:30,site:colorit.com,filename_domain,colorit.com.png
+web:31,site:crossrope.com,filename_domain,crossrope.com.png
+web:32,site:d-fantix.com,filename_domain,d-fantix.com.png
+web:33,site:dipyourcar.com,filename_domain,dipyourcar.com.png
+web:34,site:fashionphile.com,filename_domain,fashionphile.com.png
+web:35,site:flatpyramid.com,filename_domain,flatpyramid.com.png
+web:36,site:fugoo.com,filename_domain,fugoo.com.png
+web:37,site:furbo.com,filename_domain,furbo.com.png
+web:38,site:hairfinity.com,filename_domain,hairfinity.com.png
+web:39,site:headphonezone.in,filename_domain,headphonezone.in.png
+web:40,site:healthrangerstore.com,filename_domain,healthrangerstore.com.png
+web:41,site:healthyhempoil.com,filename_domain,healthyhempoil.com.png
+web:42,site:herringshoes.co.uk,filename_domain,herringshoes.co.uk.png
+web:43,site:hijup.com,filename_domain,hijup.com.png
+web:44,site:hipvan.com,filename_domain,hipvan.com.png
+web:45,site:houzz.com,filename_domain,houzz.com.png
+web:46,site:inthestyle.com,filename_domain,inthestyle.com.png
+web:47,site:japancodesupply.com,filename_domain,japancodesupply.com.png
+web:48,site:japanny.com,filename_domain,japanny.com.png
+web:49,site:jenshansen.com,filename_domain,jenshansen.com.png
+web:50,site:josbank.com,filename_domain,josbank.com.png
+web:51,site:kamikoto.com,filename_domain,kamikoto.com.png
+web:52,site:kohls.com,filename_domain,kohls.com.png
+web:53,site:kratomcrazy.com,filename_domain,kratomcrazy.com.png
+web:54,site:lectory.com.au,filename_domain,lectory.com.au.png
+web:55,site:leprix.com,filename_domain,leprix.com.png
+web:56,site:lifestylebyps.com,filename_domain,lifestylebyps.com.png
+web:57,site:lighterusa.com,filename_domain,lighterusa.com.png
+web:58,site:linenchest.com,filename_domain,linenchest.com.png
+web:59,site:luckytacklebox.com,filename_domain,luckytacklebox.com.png
+web:60,site:maccosmetics.co.uk,filename_domain,maccosmetics.co.uk.png
+web:61,site:madison-reed.com,filename_domain,madison-reed.com.png
+web:62,site:markselectrical.co.uk,filename_domain,markselectrical.co.uk.png
+web:63,site:mremountain.com,filename_domain,mremountain.com.png
+web:64,site:mxstore.com.au,filename_domain,mxstore.com.au.png
+web:65,site:myfave.com,filename_domain,myfave.com.png
+web:66,site:organicaromas.com,filename_domain,organicaromas.com.png
+web:67,site:platt.com,filename_domain,platt.com.png
+web:68,site:mdg.com,filename_domain,secure.mdg.com.png
+web:69,site:iravin.com,filename_domain,shop.iravin.com.png
+web:70,site:ozobot.com,filename_domain,shop.ozobot.com.png
+web:71,site:speedcubeshop.com,filename_domain,speedcubeshop.com.png
+web:72,site:ttdeye.com,filename_domain,ttdeye.com.png
+web:73,site:urbanedcsupply.com,filename_domain,urbanedcsupply.com.png
+web:74,site:pandora.net,filename_domain,us.pandora.net.png
+web:75,site:victoriaplum.com,filename_domain,victoriaplum.com.png
+web:76,site:bonescoffee.com,filename_domain,www.bonescoffee.com.png
+web:77,site:brightech.com,filename_domain,brightech.com.png
+web:78,site:bumpboxes.com,filename_domain,bumpboxes.com.png
+web:79,site:cbdfx.com,filename_domain,cbdfx.com.png
+web:80,site:countycomm.com,filename_domain,countycomm.com.png
+web:81,site:dekanta.com,filename_domain,dekanta.com.png
+web:82,site:dessy.com,filename_domain,dessy.com.png
+web:83,site:diyelectricskateboard.com,filename_domain,diyelectricskateboard.com.png
+web:84,site:fabrics-store.com,filename_domain,fabrics-store.com.png
+web:85,site:fathersonsclothing.com,filename_domain,fathersonsclothing.com.png
+web:86,site:flattummyco.com,filename_domain,flattummyco.com.png
+web:87,site:fwreshinc.com,filename_domain,fwreshinc.com.png
+web:88,site:ghibli.store,filename_domain,ghibli.store.png
+web:89,site:kraftika.shop,filename_domain,kraftika.shop.png
+web:90,site:booking.com,filename_domain,booking.com_.png
+web:91,site:booking.com,reviewed_site,Bookings filename and hotel listing alongside web:90
+web:92,site:beautyencounter.com,reviewed_site,Core dna tactic 23 reproduces the cosmetic train case
+web:93,site:motoloot.com,filename_domain,motoloot.com.png
+web:94,site:1800flowers.com,filename_domain,www.1800flowers.com.png
+web:95,site:airydress.com,filename_domain,www.airydress.com.png
+web:96,site:myphotosocks.com,filename_domain,www.myphotosocks.com.png
+web:97,site:selectblinds.com,filename_domain,www.selectblinds.com.png
+web:98,site:wowcher.co.uk,filename_domain,www.wowcher.co.uk.png
+web:99,site:americanapparel.com,reviewed_site,American Apparel Corduroy West Coast Short
+web:100,site:electricfireplacesdepot.com,filename_domain,electricfireplacesdepot.com.png
+web:101,site:houseoffraser.co.uk,reviewed_site,House of Fraser filename and Howick flat-front shorts
+web:102,site:laylasleep.com,filename_domain,laylasleep.com.png
+web:103,site:zappos.com,reviewed_site,Zappos masthead above New Balance shoes
+web:104,site:aafnation.com,filename_domain,www.aafnation.com.png
+web:105,site:adoreme.com,filename_domain,www.adoreme.com.png
+web:106,site:autogeek.net,filename_domain,www.autogeek.net.png
+web:107,site:colorsbridesmaid.com,filename_domain,www.colorsbridesmaid.com.png
+web:108,site:dreamcloudsleep.com,filename_domain,www.dreamcloudsleep.com.png
+web:109,site:stealthangelsurvival.com,filename_domain,www.stealthangelsurvival.com.png
+web:110,site:thertastore.com,filename_domain,www.thertastore.com.png
+web:111,site:uksoccershop.com,filename_domain,www.uksoccershop.com.png
+web:112,site:chicwish.com,filename_domain,(688)www.chicwish.com_4cb6.jpg
+web:113,site:jjshouse.com,filename_domain,(359)www.jjshouse.com_30a7.jpg
+web:114,site:ashleystewart.com,filename_domain,(657)www.ashleystewart.com_8285.jpg
+web:115,site:templeandwebster.com.au,filename_domain,(894)www.templeandwebster.com.au_02e7.jpg
+web:116,site:bellamihair.com,filename_domain,(305)www.bellamihair.com_5eea.jpg
+web:117,site:yitechnology.com,filename_domain,(612)store.yitechnology.com_d93e.jpg
+web:118,site:finditparts.com,filename_domain,(728)www.finditparts.com_f582.jpg
+web:119,site:shapermint.com,filename_domain,(275)shapermint.com_b425.jpg
+web:120,site:hotter.com,filename_domain,(94)www.hotter.com_dcde.jpg
+web:121,site:speedcubeshop.com,filename_domain,(42)speedcubeshop.com_440a.jpg
+web:122,site:floryday.com,filename_domain,(337)www.floryday.com_3f1c.jpg
+web:123,site:crossrope.com,filename_domain,(69)www.crossrope.com_6d43.jpg
+web:124,site:victorianplumbing.co.uk,filename_domain,(449)www.victorianplumbing.co.uk_7777.jpg
+web:125,site:homewetbar.com,filename_domain,(539)www.homewetbar.com_3dec.jpg
+web:126,site:ebay.ca,filename_domain,(708)www.ebay.ca_d3e8.jpg
+web:127,site:yesstyle.com,filename_domain,(511)www.yesstyle.com_86d6.jpg
+web:128,site:smokecartel.com,filename_domain,(963)www.smokecartel.com_6342.jpg
+web:129,site:adoreme.com,filename_domain,(177)www.adoreme.com_a719.jpg
+web:130,site:penningtons.com,filename_domain,(552)www.penningtons.com_6870.jpg
+web:131,site:sivanaspirit.com,filename_domain,(146)www.sivanaspirit.com_96c5.jpg
+web:132,site:naturehills.com,filename_domain,(218)www.naturehills.com_8b1a.jpg
+web:133,site:roamans.com,filename_domain,(861)www.roamans.com_9eec.jpg
+web:134,site:jjshouse.com,filename_domain,(360)www.jjshouse.com_7293.jpg
+web:135,site:wolfandbadger.com,filename_domain,(922)www.wolfandbadger.com_6799.jpg
+web:136,site:wolfandbadger.com,filename_domain,(921)www.wolfandbadger.com_c9c9.jpg
+web:137,site:sivanaspirit.com,filename_domain,(233)www.sivanaspirit.com_5b1f.jpg
+web:138,site:forzieri.com,filename_domain,(340)www.forzieri.com_0192.jpg
+web:139,site:levenger.com,filename_domain,(782)www.levenger.com_33f7.jpg
+web:140,site:mlsstore.com,filename_domain,(383)www.mlsstore.com_7245.jpg
+web:141,site:shapermint.com,filename_domain,(35)shapermint.com_d46f.jpg
+web:142,site:autogeek.net,filename_domain,(299)www.autogeek.net_249b.jpg
+web:143,site:harveynorman.com.sg,filename_domain,(345)www.harveynorman.com.sg_3146.jpg
+web:144,site:eyedictive.com,filename_domain,(253)eyedictive.com_5778.jpg
+web:145,site:nutrabay.com,filename_domain,(23)nutrabay.com_5665.jpg
+web:146,site:fanatics.com,filename_domain,(334)www.fanatics.com_cceb.jpg
+web:147,site:epicsports.com,filename_domain,(196)www.epicsports.com_5905.jpg
+web:148,site:shapermint.com,filename_domain,(273)shapermint.com_35e5.jpg
+web:149,site:faithful-to-nature.co.za,filename_domain,(723)www.faithful-to-nature.co.za_9b6f.jpg
+web:150,site:bcbg.com,filename_domain,(662)www.bcbg.com_a8d3.jpg
+web:151,site:dressbarn.com,filename_domain,(194)www.dressbarn.com_30d1.jpg
+web:152,site:puffy.com,filename_domain,(27)puffy.com_f607.jpg
+web:153,site:harveynorman.com.sg,filename_domain,(89)www.harveynorman.com.sg_bb02.jpg
+web:154,site:daraz.lk,filename_domain,(269)pages.daraz.lk_115d.jpg
+web:155,site:shapermint.com,filename_domain,(170)shapermint.com_fcf2.jpg
+web:156,site:victorianplumbing.co.uk,filename_domain,(159)www.victorianplumbing.co.uk_62cc.jpg
+web:157,site:shapermint.com,filename_domain,(274)shapermint.com_ddea.jpg
+web:158,site:naturehills.com,filename_domain,(807)www.naturehills.com_bf06.jpg
+web:159,site:roamans.com,filename_domain,(862)www.roamans.com_03b3.jpg
+web:160,,unknown,Checkout crop with no visible merchant identity
+web:161,,unknown,Discount pop-up with no visible merchant identity
+mobile:0,android:com.kmart.android,rico_ui,1944
+mobile:1,android:com.kmart.android,rico_ui,1945
+mobile:2,android:com.northpark.squats,rico_ui,1946
+mobile:3,android:com.northpark.squats,rico_ui,1947
+mobile:4,android:com.upp.mangadrawings,rico_ui,1948
+mobile:5,android:mobi.infolife.installer,rico_ui,1951
+mobile:6,android:mobi.infolife.installer,rico_ui,1952
+mobile:7,android:mobi.infolife.installer,rico_ui,1953
+mobile:8,android:com.acan.pama,rico_ui,1954
+mobile:9,android:com.acan.pama,rico_ui,1955
+mobile:10,android:com.acan.pama,rico_ui,1956
+mobile:11,android:com.stickotext.main,rico_ui,1957
+mobile:12,android:com.stickotext.main,rico_ui,1958
+mobile:13,android:com.stickotext.main,rico_ui,1959
+mobile:14,android:com.stickotext.main,rico_ui,1964
+mobile:15,android:com.musicnetwork.cristianafm,rico_ui,1969
+mobile:16,android:com.musicnetwork.cristianafm,rico_ui,1970
+mobile:17,android:com.musicnetwork.cristianafm,rico_ui,1971
+mobile:18,android:com.musicnetwork.cristianafm,rico_ui,1972
+mobile:19,android:com.oscardelgado83.easymenuplanner,rico_ui,1976
+mobile:20,android:com.oscardelgado83.easymenuplanner,rico_ui,1978
+mobile:21,android:com.mo2o.vueling,rico_ui,1990
+mobile:22,android:com.ter.androidapp,rico_ui,10000
+mobile:23,android:com.ter.androidapp,rico_ui,10002
+mobile:24,android:com.ter.androidapp,rico_ui,10003
+mobile:25,android:com.ter.androidapp,rico_ui,10004
+mobile:26,android:com.ter.androidapp,rico_ui,10005
+mobile:27,android:tvdream.it,rico_ui,10011
+mobile:28,android:tvdream.it,rico_ui,10012
+mobile:29,android:tvdream.it,rico_ui,10013
+mobile:30,android:tvdream.it,rico_ui,10014
+mobile:31,android:tvdream.it,rico_ui,10018
+mobile:32,android:tvdream.it,rico_ui,10019
+mobile:33,android:tvdream.it,rico_ui,10020
+mobile:34,android:tvdream.it,rico_ui,10021
+mobile:35,android:com.localtvllc.livealert19,rico_ui,10024
+mobile:36,android:com.localtvllc.livealert19,rico_ui,10025
+mobile:37,android:com.localtvllc.livealert19,rico_ui,10026
+mobile:38,android:com.localtvllc.livealert19,rico_ui,10027
+mobile:39,android:com.localtvllc.livealert19,rico_ui,10028
+mobile:40,android:com.localtvllc.livealert19,rico_ui,10029
+mobile:41,android:com.localtvllc.livealert19,rico_ui,10030
+mobile:42,android:it.navionics.singleAppMarineLakes,rico_ui,10779
+mobile:43,android:com.flightview.flightview_free,rico_ui,1048
+mobile:44,android:com.pinkapp,rico_ui,1050
+mobile:45,android:com.pinkapp,rico_ui,1051
+mobile:46,android:com.pinkapp,rico_ui,1052
+mobile:47,android:com.pinkapp,rico_ui,1053
+mobile:48,android:com.pinkapp,rico_ui,1054
+mobile:49,android:com.pinkapp,rico_ui,1055
+mobile:50,android:com.pinkapp,rico_ui,1056
+mobile:51,android:com.pinkapp,rico_ui,1057
+mobile:52,android:com.pinkapp,rico_ui,1058
+mobile:53,android:com.pinkapp,rico_ui,1059
+mobile:54,android:com.careem.acma,rico_ui,1073
+mobile:55,android:com.ebs.android,rico_ui,1089
+mobile:56,android:com.ebs.android,rico_ui,1091
+mobile:57,android:com.ebs.android,rico_ui,1092
+mobile:58,android:com.ebs.android,rico_ui,1093
+mobile:59,android:com.ebs.android,rico_ui,1094
+mobile:60,android:com.ebs.android,rico_ui,1095
+mobile:61,android:com.ml.goodnewsnetwork,rico_ui,1096
+mobile:62,android:com.ml.goodnewsnetwork,rico_ui,1097
+mobile:63,android:com.ml.goodnewsnetwork,rico_ui,1098
+mobile:64,android:com.ml.goodnewsnetwork,rico_ui,1099
+mobile:65,android:com.ml.goodnewsnetwork,rico_ui,1100
+mobile:66,android:net.one97.paytm,rico_ui,1101
+mobile:67,android:net.one97.paytm,rico_ui,1102
+mobile:68,android:net.one97.paytm,rico_ui,1103
+mobile:69,android:net.one97.paytm,rico_ui,1104
+mobile:70,android:net.one97.paytm,rico_ui,1105
+mobile:71,android:net.one97.paytm,rico_ui,1106
+mobile:72,android:net.one97.paytm,rico_ui,1107
+mobile:73,android:net.one97.paytm,rico_ui,1108
+mobile:74,android:net.one97.paytm,rico_ui,1110
+mobile:75,android:net.one97.paytm,rico_ui,1111
+mobile:76,android:net.one97.paytm,rico_ui,1112
+mobile:77,android:net.one97.paytm,rico_ui,1114
+mobile:78,android:net.one97.paytm,rico_ui,1115
+mobile:79,android:net.one97.paytm,rico_ui,1116
+mobile:80,android:com.snaps.AdultSwim,rico_ui,1117
+mobile:81,android:com.application.zomato,rico_ui,1118
+mobile:82,android:com.application.zomato,rico_ui,1119
+mobile:83,android:com.scholly.scholarshipsearch,rico_ui,1120
+mobile:84,android:com.scholly.scholarshipsearch,rico_ui,1121
+mobile:85,android:com.scholly.scholarshipsearch,rico_ui,1123
+mobile:86,android:com.scholly.scholarshipsearch,rico_ui,1126
+mobile:87,android:com.scholly.scholarshipsearch,rico_ui,1127
+mobile:88,android:com.thy.mobile,rico_ui,1368
+mobile:89,android:com.thy.mobile,rico_ui,1369
+mobile:90,android:com.thy.mobile,rico_ui,1370
+mobile:91,android:com.thy.mobile,rico_ui,1371
+mobile:92,android:com.thy.mobile,rico_ui,1372
+mobile:93,android:com.thy.mobile,rico_ui,1373
+mobile:94,android:com.thy.mobile,rico_ui,1374
+mobile:95,android:com.thy.mobile,rico_ui,1375
+mobile:96,android:com.thy.mobile,rico_ui,1376
+mobile:97,android:com.lge.lgsmartshare,rico_ui,1378
+mobile:98,android:com.lge.lgsmartshare,rico_ui,1379
+mobile:99,android:com.lge.lgsmartshare,rico_ui,1380
+mobile:100,android:com.lge.lgsmartshare,rico_ui,1381
+mobile:101,android:com.lge.lgsmartshare,rico_ui,1382
+mobile:102,android:com.lge.lgsmartshare,rico_ui,1383
+mobile:103,android:com.lge.lgsmartshare,rico_ui,1384
+mobile:104,android:com.lge.lgsmartshare,rico_ui,1385
+mobile:105,android:com.lge.lgsmartshare,rico_ui,1386
+mobile:106,android:com.lge.lgsmartshare,rico_ui,1387
+mobile:107,android:com.lge.lgsmartshare,rico_ui,1388
+mobile:108,android:com.lge.lgsmartshare,rico_ui,1389
+mobile:109,android:com.lge.lgsmartshare,rico_ui,1390
+mobile:110,android:com.lge.lgsmartshare,rico_ui,1391
+mobile:111,android:com.lge.lgsmartshare,rico_ui,1392
+mobile:112,android:mobi.infolife.ezweather.widget.weathergo,rico_ui,1393
+mobile:113,android:mobi.infolife.ezweather.widget.weathergo,rico_ui,1394
+mobile:114,android:com.sharecare.askmd,rico_ui,1395
+mobile:115,android:com.sharecare.askmd,rico_ui,1396
+mobile:116,android:com.sharecare.askmd,rico_ui,1397
+mobile:117,android:com.sharecare.askmd,rico_ui,1398
+mobile:118,android:com.sharecare.askmd,rico_ui,1399
+mobile:119,android:com.sharecare.askmd,rico_ui,1400
+mobile:120,android:com.sharecare.askmd,rico_ui,1401
+mobile:121,android:com.sharecare.askmd,rico_ui,1402
+mobile:122,android:com.sharecare.askmd,rico_ui,1404
+mobile:123,android:com.viki.android,rico_ui,1405
+mobile:124,android:com.viki.android,rico_ui,1406
+mobile:125,android:com.viki.android,rico_ui,1407
+mobile:126,android:com.viki.android,rico_ui,1408
+mobile:127,android:com.viki.android,rico_ui,1409
+mobile:128,android:com.viki.android,rico_ui,1410
+mobile:129,android:com.viki.android,rico_ui,1411
+mobile:130,android:com.viki.android,rico_ui,1412
+mobile:131,android:com.viki.android,rico_ui,1413
+mobile:132,android:com.vp.alarmClockPlusDock,rico_ui,1414
+mobile:133,android:com.vp.alarmClockPlusDock,rico_ui,1415
+mobile:134,android:com.jetradar,rico_ui,1416
+mobile:135,android:com.jetradar,rico_ui,1417
+mobile:136,android:com.jetradar,rico_ui,1418
+mobile:137,android:com.jetradar,rico_ui,1419
+mobile:138,android:com.africasunrise.skinseed,rico_ui,1427
+mobile:139,android:com.africasunrise.skinseed,rico_ui,1429
+mobile:140,android:com.africasunrise.skinseed,rico_ui,1432
+mobile:141,android:com.africasunrise.skinseed,rico_ui,1434
+mobile:142,android:com.africasunrise.skinseed,rico_ui,1435
+mobile:143,android:yong.app.videoeditor,rico_ui,15
+mobile:144,android:yong.app.videoeditor,rico_ui,16
+mobile:145,android:yong.app.videoeditor,rico_ui,17
+mobile:146,android:explore.web.browser,rico_ui,18
+mobile:147,android:explore.web.browser,rico_ui,19
+mobile:148,android:com.tracfone.straighttalk.myaccount,rico_ui,101
+mobile:149,android:com.tracfone.straighttalk.myaccount,rico_ui,103
+mobile:150,android:com.tracfone.straighttalk.myaccount,rico_ui,104
+mobile:151,android:com.tracfone.straighttalk.myaccount,rico_ui,105
+mobile:152,android:com.tracfone.straighttalk.myaccount,rico_ui,106
+mobile:153,android:com.tracfone.straighttalk.myaccount,rico_ui,107
+mobile:154,android:com.tracfone.straighttalk.myaccount,rico_ui,108
+mobile:155,android:com.tracfone.straighttalk.myaccount,rico_ui,110
+mobile:156,android:com.despdev.weight_loss_calculator,rico_ui,111
+mobile:157,android:com.despdev.weight_loss_calculator,rico_ui,112
+mobile:158,android:com.despdev.weight_loss_calculator,rico_ui,113
+mobile:159,android:com.despdev.weight_loss_calculator,rico_ui,114
+mobile:160,android:com.despdev.weight_loss_calculator,rico_ui,115
+mobile:161,android:com.despdev.weight_loss_calculator,rico_ui,116
+mobile:162,android:com.despdev.weight_loss_calculator,rico_ui,117
+mobile:163,android:com.despdev.weight_loss_calculator,rico_ui,118
+mobile:164,android:it.doveconviene.android,rico_ui,12630
+mobile:165,android:com.bikinibutt,rico_ui,12247
+mobile:166,android:com.jardogs.fmhmobile,rico_ui,10863
+mobile:167,android:com.Teen.Love.Story.Game,rico_ui,10311
+mobile:168,android:com.keerby.mp3converter,rico_ui,1366
+mobile:169,android:com.despdev.weight_loss_calculator,rico_ui,119
+mobile:170,android:com.despdev.weight_loss_calculator,rico_ui,120
+mobile:171,android:com.despdev.weight_loss_calculator,rico_ui,121
+mobile:172,android:com.despdev.weight_loss_calculator,rico_ui,138
+mobile:173,android:com.instagram.followcop,rico_ui,168
+mobile:174,android:com.flightview.flightview_free,rico_ui,1047
+mobile:175,android:com.logisticare,rico_ui,1081
+mobile:176,android:com.scholly.scholarshipsearch,rico_ui,1137
+mobile:177,android:com.semaphoremobile.blackfriday.android,rico_ui,1202
+mobile:178,android:com.opera.android.browser,rico_ui,1211
+mobile:179,android:com.chris.android.mydaysfree,rico_ui,1238
+mobile:180,android:com.bitsmedia.android.muslimpro,rico_ui,1245
+mobile:181,android:com.zingbox.manga.entusedition,rico_ui,1295
+mobile:182,android:spapps.com.windmap,rico_ui,1312
+mobile:183,android:com.newbalance.loyalty,rico_ui,1472
+mobile:184,android:com.newbalance.loyalty,rico_ui,1476
+mobile:185,android:com.kmart.android,rico_ui,1943
+mobile:186,android:com.wow.galaxy.s6.lock.screen,rico_ui,10277
+mobile:187,android:com.instaview.app,rico_ui,10345
+mobile:188,android:com.sfarbac.recognition,rico_ui,10433
+mobile:189,android:com.doublegis.dialer,rico_ui,10447
+mobile:190,android:com.safeway.client.android.safeway,rico_ui,10480
+mobile:191,android:muchoapps.felizcumpleanos,rico_ui,10523
+mobile:192,android:jokes.santabanta.com,rico_ui,10710
+mobile:193,android:prankster.ghostinphoto.ghostcamera.effects.scary.prank.free,rico_ui,10791
+mobile:194,android:com.femmes.recettesBeauteNaturelle,rico_ui,10974
+mobile:195,android:com.mathdomaindevelopment.multiplicationstables,rico_ui,11203
+mobile:196,android:com.ksmobile.launcher.theme.t100467646,rico_ui,11308
+mobile:197,android:com.secret.affirmation.daily,rico_ui,11510
+mobile:198,android:com.kauf.talking.sweettalkingpuppyfunnydog,rico_ui,11607
+mobile:199,android:an.RussianTranslate,rico_ui,12095
+mobile:200,android:com.yinzcam.nfl.panthers,rico_ui,12257
+mobile:201,android:com.streema.simpleradio,rico_ui,12284
+mobile:202,android:com.yinzcam.nfl.patriots,rico_ui,12415
+mobile:203,android:com.biblia.latina,rico_ui,12468
+mobile:204,android:com.yinzcam.nfl.steelers,rico_ui,12616
+mobile:205,android:be.sebsob.thuglifemaker,rico_ui,12681
+mobile:206,android:com.marvel.comics,rico_ui,12733
+mobile:207,android:dating.app.chat.flirt.wgbcv,rico_ui,12782
+mobile:208,android:kjvdrama.dramatizedaudio.bibledramatized,rico_ui,12793
+mobile:209,android:com.fotoable.musicplayer,rico_ui,12810
+mobile:210,android:com.fotoable.musicplayer,rico_ui,12814
+mobile:211,android:info.sexkeee.modikeynotee,rico_ui,12978
+mobile:212,android:in.AajTak.headlines,rico_ui,12990
+mobile:213,android:in.AajTak.headlines,rico_ui,12991
+mobile:214,android:com.bravolang.phrasebook,rico_ui,13054
+mobile:215,android:com.mevikings.mapwhosyourdaddy,rico_ui,13068
+mobile:216,android:com.urbanoutfitters.android,rico_ui,13121
+mobile:217,android:com.corp.wade.fitness_pal,rico_ui,13179
+mobile:218,android:com.abschallenge,rico_ui,13374
+mobile:219,android:afzkl.development.mVideoPlayer,rico_ui,13391
+mobile:220,android:com.popularapp.sevenmins,rico_ui,13413
+mobile:221,android:com.emojistyle.samsungemoji,rico_ui,13468
+mobile:222,android:com.mobincube.android.sc_33I2SV,rico_ui,13538
+mobile:223,android:com.Fashion.Designer.Girls.Games,rico_ui,13621
+mobile:224,android:my.elevenstreet.app,rico_ui,13686
+mobile:225,android:com.yakosoftware.snapfake,rico_ui,13761
+mobile:226,android:com.google.android.apps.primer,rico_ui,13822
+mobile:227,android:com.agminstruments.clubdrumpadmachine,rico_ui,13842
+mobile:228,android:com.wtvm.android.weather,rico_ui,14056
+mobile:229,android:com.wacompany.mydol,rico_ui,14080
+mobile:230,android:com.rayg.funnysms,rico_ui,14369
+mobile:231,android:com.deviceappsplay.JWOnlineLibrary,rico_ui,14882
+mobile:232,recording:music_14,recording,music_14 / Voice Recorder
+mobile:233,recording:music_17,recording,music_17 / Free Music
+mobile:234,recording:music_19,recording,music_19 / Free Music Download - Mp3 Music Downloader
+mobile:235,android:com.agminstruments.drumpadmachine,recording,music_3 / Drum Pad Machine - Beat Maker
+mobile:236,recording:music_2,recording,music_2 / YouTube Music - Stream Songs & Music Videos
+mobile:237,recording:music_17,recording,music_17 / Free Music
+mobile:238,recording:music_15,recording,music_15 / Volume Booster PRO - Sound Booster for Android
+mobile:239,recording:music_8,recording,music_8 / Free Music - Unlimited offline Music download free
+mobile:240,recording:entertainment_29,recording,entertainment_29 / Smash Diy Slime - Fidget Slimy
+mobile:241,android:com.streema.simpleradio,recording,music_24 / Simple Radio - Free Live FM AM Radio
+mobile:242,recording:music_2,recording,music_2 / YouTube Music - Stream Songs & Music Videos
+mobile:243,recording:entertainment_19,recording,"entertainment_19 / Face Secret Master: Aging, Face Scanner, Horoscope"
+mobile:244,recording:music_30,recording,music_30 / Music Bass Equalizer Booster & Volume Up
+mobile:245,recording:entertainment_19,recording,"entertainment_19 / Face Secret Master: Aging, Face Scanner, Horoscope"
+mobile:246,recording:communication_1,recording,communication_1 / Messenger – Text and Video Chat for Free
+mobile:247,recording:communication_14,recording,communication_14 / Hangouts
+mobile:248,recording:communication_20,recording,communication_20 / Call Free – Free Call
+mobile:249,recording:communication_3,recording,communication_3 / TextNow: Free Texting & Calling App
+mobile:250,recording:communication_5,recording,communication_5 / Discord - Chat for Gamers
+mobile:251,recording:music_21,recording,"music_21 / TuneIn: MLB Radio, Music, Sports & Podcasts"
+mobile:252,recording:entertainment_2,recording,entertainment_2 / Google Play Games
+mobile:253,recording:communication_21,recording,communication_21 / Marco Polo - Video Chat for Busy People
+mobile:254,recording:music_8,recording,music_8 / Free Music - Unlimited offline Music download free
+mobile:255,recording:entertainment_14,recording,"entertainment_14 / Daily Pixel - Color by Number, Happy Pixel Art"
+mobile:256,recording:music_13,conflicting_recording,music_13 / Free Music Downloader & Mp3 Music Download
+mobile:257,recording:music_27,recording,music_27 / Groovepad - Music & Beat Maker
+mobile:258,android:com.streema.simpleradio,recording,music_24 / Simple Radio - Free Live FM AM Radio
+mobile:259,recording:communication_23,recording,communication_23 / Signal Private Messenger
+mobile:260,android:com.agminstruments.drumpadmachine,recording,music_3 / Drum Pad Machine - Beat Maker
+mobile:261,recording:communication_24,recording,communication_24 / LINE: Free Calls & Messages
+mobile:262,recording:communication_15,recording,communication_15 / Messages
+mobile:263,recording:entertainment_29,recording,entertainment_29 / Smash Diy Slime - Fidget Slimy
+mobile:264,recording:communication_30,recording,"communication_30 / Brave Privacy Browser: Fast, free and safe browser"
+mobile:265,recording:entertainment_19,recording,"entertainment_19 / Face Secret Master: Aging, Face Scanner, Horoscope"
+mobile:266,recording:communication_26,recording,communication_26 / Puffin Web Browser
+mobile:267,recording:communication_27,recording,communication_27 / BOSS Revolution® - Cheap International Calling
+mobile:268,recording:music_9,recording,music_9 / Audiomack | Download New Music & Mixtapes
+mobile:269,recording:music_6,recording,music_6 / MP3 Music Downloader & Free Music Download
+mobile:270,recording:communication_20,recording,communication_20 / Call Free – Free Call
+mobile:271,recording:communication_4,recording,communication_4 / Messenger Lite: Free Calls & Messages
+mobile:272,recording:music_19,conflicting_recording,music_19 / Free Music Download - Mp3 Music Downloader
+mobile:273,recording:communication_19,recording,"communication_19 / Talkatone: Free Texts, Calls & Phone Number"
+mobile:274,recording:music_12,recording,music_12 / Free Ringtones for Android™
+mobile:275,recording:communication_23,recording,communication_23 / Signal Private Messenger
+mobile:276,recording:communication_8,recording,communication_8 / Google Duo - High Quality Video Calls
+mobile:277,recording:music_22,recording,music_22 / StarMaker: Sing with 50M+ Music Lovers
+mobile:278,recording:music_21,recording,"music_21 / TuneIn: MLB Radio, Music, Sports & Podcasts"
+mobile:279,android:com.streema.simpleradio,recording,music_24 / Simple Radio - Free Live FM AM Radio
+mobile:280,recording:music_29,recording,"music_29 / Stitcher - Podcasts & Radio - News, Comedy, & More"
+mobile:281,recording:music_22,recording,music_22 / StarMaker: Sing with 50M+ Music Lovers
+mobile:282,android:com.streema.simpleradio,recording,music_24 / Simple Radio - Free Live FM AM Radio
+mobile:283,recording:entertainment_25,recording,entertainment_25 / Dollify
+mobile:284,recording:communication_3,recording,communication_3 / TextNow: Free Texting & Calling App
+mobile:285,recording:music_23,recording,"music_23 / TIDAL Music - Hifi Songs, Playlists, & Videos"
+mobile:286,recording:communication_3,recording,communication_3 / TextNow: Free Texting & Calling App
+mobile:287,recording:communication_11,recording,communication_11 / Firefox Browser fast & private
+mobile:288,android:com.agminstruments.drumpadmachine,recording,music_3 / Drum Pad Machine - Beat Maker
+mobile:289,recording:music_11,recording,music_11 / edjing Mix: DJ music mixer
+mobile:290,recording:music_14,recording,music_14 / Voice Recorder
+mobile:291,recording:entertainment_16,recording,"entertainment_16 / Color by Number, Pixel Color - Pixel Art"
+mobile:292,recording:communication_28,recording,communication_28 / WeChat
+mobile:293,recording:communication_29,recording,communication_29 / Messenger
+mobile:294,recording:music_21,recording,"music_21 / TuneIn: MLB Radio, Music, Sports & Podcasts"
+mobile:295,recording:communication_1,recording,communication_1 / Messenger – Text and Video Chat for Free
+mobile:296,recording:music_8,recording,music_8 / Free Music - Unlimited offline Music download free
+mobile:297,recording:music_1,recording,"music_1 / Spotify: Discover music, podcasts, and playlists"
+mobile:298,recording:communication_29,recording,communication_29 / Messenger
+mobile:299,recording:music_11,recording,music_11 / edjing Mix: DJ music mixer
+mobile:300,recording:communication_20,recording,communication_20 / Call Free – Free Call
+mobile:301,recording:music_12,recording,music_12 / Free Ringtones for Android™
+mobile:302,recording:communication_2,recording,communication_2 / WhatsApp Messenger
+mobile:303,recording:entertainment_2,recording,entertainment_2 / Google Play Games
+mobile:304,recording:music_4,recording,music_4 / SoundCloud - Music & Audio
+mobile:305,recording:music_30,recording,music_30 / Music Bass Equalizer Booster & Volume Up
+mobile:306,recording:communication_30,recording,"communication_30 / Brave Privacy Browser: Fast, free and safe browser"
+mobile:307,recording:communication_19,recording,"communication_19 / Talkatone: Free Texts, Calls & Phone Number"
+mobile:308,recording:music_15,recording,music_15 / Volume Booster PRO - Sound Booster for Android
+mobile:309,recording:entertainment_19,recording,"entertainment_19 / Face Secret Master: Aging, Face Scanner, Horoscope"
+mobile:310,recording:entertainment_14,recording,"entertainment_14 / Daily Pixel - Color by Number, Happy Pixel Art"
+mobile:311,recording:communication_22,recording,"communication_22 / Viber Messenger - Messages, Group Chats & Calls"
+mobile:312,recording:communication_27,recording,communication_27 / BOSS Revolution® - Cheap International Calling
+mobile:313,recording:entertainment_20,recording,"entertainment_20 / Face Master-Aging Shutter, Face Scanner"
+mobile:314,recording:music_17,recording,music_17 / Free Music
+mobile:315,recording:music_17,recording,music_17 / Free Music
+mobile:316,recording:music_11,recording,music_11 / edjing Mix: DJ music mixer
+mobile:317,recording:communication_29,recording,communication_29 / Messenger
+mobile:318,recording:music_21,recording,"music_21 / TuneIn: MLB Radio, Music, Sports & Podcasts"
+mobile:319,recording:music_11,recording,music_11 / edjing Mix: DJ music mixer
+mobile:320,recording:entertainment_19,recording,"entertainment_19 / Face Secret Master: Aging, Face Scanner, Horoscope"
+mobile:321,recording:communication_6,recording,communication_6 / Yahoo Mail – Organized Email
+mobile:322,recording:music_2,recording,music_2 / YouTube Music - Stream Songs & Music Videos
+mobile:323,recording:communication_29,recording,communication_29 / Messenger
+mobile:324,recording:communication_10,recording,communication_10 / Kik
+mobile:325,recording:music_6,recording,music_6 / MP3 Music Downloader & Free Music Download
+mobile:326,recording:communication_13,recording,communication_13 / Telegram
+mobile:327,recording:music_22,recording,music_22 / StarMaker: Sing with 50M+ Music Lovers
+mobile:328,recording:music_1,recording,"music_1 / Spotify: Discover music, podcasts, and playlists"
+mobile:329,recording:music_8,recording,music_8 / Free Music - Unlimited offline Music download free
+mobile:330,recording:communication_7,recording,communication_7 / GroupMe
+mobile:331,recording:entertainment_19,recording,"entertainment_19 / Face Secret Master: Aging, Face Scanner, Horoscope"
+mobile:332,recording:music_16,recording,music_16 / Google Podcasts: Discover free & trending podcasts
+mobile:333,recording:communication_24,recording,communication_24 / LINE: Free Calls & Messages
+mobile:334,recording:entertainment_16,recording,"entertainment_16 / Color by Number, Pixel Color - Pixel Art"
+mobile:335,recording:music_22,recording,music_22 / StarMaker: Sing with 50M+ Music Lovers
+mobile:336,recording:communication_16,recording,communication_16 / Messenger - Free Texting App
+mobile:337,recording:communication_30,recording,"communication_30 / Brave Privacy Browser: Fast, free and safe browser"
+mobile:338,recording:music_2,recording,music_2 / YouTube Music - Stream Songs & Music Videos
