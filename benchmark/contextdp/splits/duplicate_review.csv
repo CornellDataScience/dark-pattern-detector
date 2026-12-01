@@ -1,0 +1,68 @@
+first,second,phash_distance,rgb_mae,decision,observation
+web:113,web:134,12,2.068,near,same sale pop-up and page
+web:119,web:148,0,0.035,near,same product and controls
+web:119,web:155,4,1.796,near,same product with changed options
+web:119,web:157,10,2.596,near,same product with changed options
+web:131,web:137,0,0.552,near,same email offer
+web:148,web:155,4,1.822,near,same product with changed options
+web:148,web:157,10,2.631,near,same product with changed options
+web:155,web:157,10,4.021,near,same product with changed options
+mobile:20,mobile:180,8,28.984,distinct,different apps with similar toolbar and empty background
+mobile:44,mobile:66,20,5.677,distinct,different form and itinerary results
+mobile:44,mobile:76,20,5.708,distinct,different form and itinerary results
+mobile:55,mobile:57,8,20.908,near,same drawer over different program listings
+mobile:66,mobile:74,24,5.714,distinct,date picker versus results
+mobile:66,mobile:76,8,0.679,near,same itinerary results
+mobile:68,mobile:71,6,18.319,near,same travel search and advertisement
+mobile:74,mobile:76,22,5.981,distinct,date picker versus results
+mobile:81,mobile:152,12,2.123,near,same Facebook authorization screen with app name swapped
+mobile:88,mobile:94,20,5.977,near,same flight calendar with different selection
+mobile:107,mobile:110,22,5.818,distinct,different settings pages
+mobile:112,mobile:113,0,0.032,near,same weather screen
+mobile:114,mobile:122,6,3.421,near,same navigation drawer with changed selection
+mobile:115,mobile:117,8,3.257,distinct,profile form versus search
+mobile:115,mobile:120,10,3.844,distinct,profile form versus search
+mobile:116,mobile:117,8,7.981,distinct,different form and search
+mobile:117,mobile:120,4,0.925,near,same search background and field
+mobile:123,mobile:128,0,0.0,exact,identical bytes
+mobile:125,mobile:129,2,0.402,near,same video selection screen
+mobile:157,mobile:159,12,5.03,distinct,different dashboard sections
+mobile:160,mobile:170,2,0.941,near,same weight entry screen
+mobile:172,mobile:191,8,6.505,near,same install advertisement surface with different advertised app
+mobile:182,mobile:191,4,23.362,near,same install advertisement surface with different advertised app
+mobile:182,mobile:194,2,14.346,near,same Wish install advertisement
+mobile:182,mobile:219,4,55.735,near,same install advertisement surface with different advertised app
+mobile:182,mobile:225,6,7.713,near,same install advertisement surface with different advertised app
+mobile:188,mobile:230,6,38.616,distinct,different ad creative and prompt
+mobile:191,mobile:194,4,30.839,near,same install advertisement surface with different advertised app
+mobile:191,mobile:219,6,36.737,near,same install advertisement surface with different advertised app
+mobile:191,mobile:225,6,26.675,near,same install advertisement surface with different advertised app
+mobile:192,mobile:197,2,2.272,near,same Facebook posting permission prompt
+mobile:194,mobile:219,6,63.255,near,same install advertisement surface with different advertised app
+mobile:194,mobile:221,8,21.981,near,same install advertisement surface with different advertised app
+mobile:194,mobile:225,4,13.252,near,same install advertisement surface with different advertised app
+mobile:221,mobile:225,6,20.71,near,same install advertisement surface with different advertised app
+mobile:232,mobile:290,0,0.201,near,same recorder permission dialog
+mobile:241,mobile:281,6,26.035,distinct,different recorded phone content
+mobile:241,mobile:282,6,22.358,distinct,different recorded phone content
+mobile:243,mobile:331,6,7.792,near,same subscription page with different header artwork
+mobile:244,mobile:268,20,1.046,near,same advertising consent form
+mobile:247,mobile:253,8,4.593,near,same Android notification settings surface
+mobile:247,mobile:276,12,5.016,near,same Android notification settings surface
+mobile:247,mobile:324,12,2.924,near,same Android notification settings surface
+mobile:247,mobile:332,24,5.918,near,same Android notification settings surface
+mobile:253,mobile:276,6,4.974,near,same Android notification settings surface
+mobile:253,mobile:324,18,5.436,near,same Android notification settings surface
+mobile:253,mobile:332,20,3.141,near,same Android notification settings surface
+mobile:256,mobile:272,0,0.0,exact,identical bytes under different recording IDs
+mobile:258,mobile:281,8,12.555,distinct,different recorded phone content
+mobile:258,mobile:331,8,13.361,distinct,different recorded phone content
+mobile:261,mobile:333,12,2.417,near,same LINE permission dialog over different onboarding step
+mobile:265,mobile:327,8,6.908,distinct,different recorded dialogs
+mobile:279,mobile:309,8,23.832,distinct,different recorded phone content
+mobile:281,mobile:320,4,14.042,distinct,different recorded phone content
+mobile:281,mobile:331,6,13.359,distinct,different recorded phone content
+mobile:299,mobile:319,2,0.159,near,same sharing prompt
+mobile:302,mobile:338,8,12.596,distinct,different app-specific settings
+mobile:320,mobile:331,8,13.113,distinct,different recorded phone content
+mobile:324,mobile:332,24,5.851,near,same Android notification settings surface

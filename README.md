@@ -34,6 +34,8 @@ uv run --locked python scripts/prepare_contextdp_manifest.py --download
 
 The manifest covers all 501 screenshots and 546 reference boxes. It includes image checksums, cue labels, and a mask for cues each platform omits. [Manifest](benchmark/contextdp/manifest.jsonl) · [Schema, category mapping, and counts](benchmark/contextdp/README.md)
 
+Use the frozen split for screenshot experiments. It assigns 299 images to training, 99 to validation, and 103 to test, keeping known sites, apps, and reviewed duplicates together. The protocol includes the per-cue counts, threshold and model-selection rules, and a command to validate a prediction file. [Grouped splits and scoring protocol](benchmark/contextdp/splits/README.md)
+
 **ContextDP release archive.** For the standalone screenshots and annotations, download the AidUI evaluation archive (126 MiB). The checksum verifies that everyone starts with the same release.
 
 ```sh
@@ -205,7 +207,7 @@ The source contains two related transformer designs: one combines element tokens
 - **Size:** The authors report 162 web and 339 mobile screenshots, depicting 301 dark-pattern and 243 non-dark-pattern instances. These are instance counts, not counts of positive and negative screenshots; a screenshot can contain multiple instances.
 - **Annotations:** The manifest resolves category IDs separately for web and mobile. Each positive cue has one screenshot-level label and retains every associated reference box.
 - **Text:** The inspected annotation files do not include transcribed UI text. Extract it from screenshots with OCR or OmniParser for the text baseline and review extraction quality.
-- **Scope and limitations:** ContextDP is small and consists of static screenshots. It cannot establish behavior across a user journey, such as whether cancellation succeeds. Check category frequencies and source identities before creating splits; group related screenshots by website or app where that information is available. Confirm dataset reuse terms before redistribution or publication; the repository's code license does not by itself establish rights to every screenshot.
+- **Scope and limitations:** ContextDP is small and consists of static screenshots. It cannot establish behavior across a user journey, such as whether cancellation succeeds. The frozen evaluation reports four test screenshots with unresolved source identity separately. Confirm dataset reuse terms before redistribution or publication; the repository's code license does not by itself establish rights to every screenshot.
 
 Two web screenshots each have a second box for the same cue. The 303 positive boxes therefore correspond to 301 distinct positive screenshot–cue pairs, matching AidUI's classification count. The remaining 243 annotations are `NO DP`. [Manifest audit](benchmark/contextdp/README.md#why-aidui-reports-301-positives)
 

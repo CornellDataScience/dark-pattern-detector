@@ -2,6 +2,8 @@
 
 The manifest has one JSON object per screenshot, keyed by `web:<image_id>` or `mobile:<image_id>`. It covers both `result.json` files at AidUI commit `bb97865abf6321ff2564f064da8b48ac0a82f284`. [Manifest](manifest.jsonl) · [Web annotations](https://github.com/SageSELab/AidUI/blob/bb97865abf6321ff2564f064da8b48ac0a82f284/evaluation/evaluation_dataset/web/result.json) · [Mobile annotations](https://github.com/SageSELab/AidUI/blob/bb97865abf6321ff2564f064da8b48ac0a82f284/evaluation/evaluation_dataset/mobile/result.json)
 
+The train, validation, and test lists use these screenshot IDs. Their source audit and scoring protocol define which images and cues enter each comparison. [Frozen splits and scoring rules](splits/README.md)
+
 ## Reproduce
 
 From the repository root, fetch the pinned files, rebuild the manifest, and compare it with the published copy.

@@ -1,0 +1,9 @@
+platform,split,source_status,images,positive,negative,ACTIVITY MESSAGE,ATTENTION DISTRACTION,COUNTDOWN TIMER,DEFAULT CHOICE,DISGUISED ADS,GAMIFICATION,HIGH DEMAND MESSAGE,LIMITED TIME MESSAGE,LOW STOCK MESSAGE,NAGGING
+web,train,verified,96,49,47,6,2,16,8,,,2,16,11,
+web,validation,verified,31,15,16,2,1,6,2,,,1,5,4,
+web,test,verified,33,17,16,2,1,6,2,,,0,5,4,
+web,test,unverified,2,2,0,0,0,0,0,,,2,0,0,
+mobile,train,verified,203,106,97,,5,,59,13,7,,,,33
+mobile,validation,verified,68,34,34,,2,,20,4,2,,,,11
+mobile,test,verified,66,33,33,,2,,20,4,2,,,,11
+mobile,test,unverified,2,2,0,,0,,0,0,0,,,,2
