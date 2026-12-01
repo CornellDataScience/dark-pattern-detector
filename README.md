@@ -8,6 +8,8 @@ Based on [Misleading Patterns — CDS Onboarding](https://docs.google.com/docume
 
 The TF-IDF/logistic-regression baseline reached 94.16% accuracy and 0.9414 macro-F1 on a page-grouped holdout of 565 e-commerce texts. All 501 ContextDP screenshots now have cached OmniParser regions, CLIP image vectors, and MiniLM element embeddings. The fusion classifier passes a forward and backward check on a real screenshot and still needs training and evaluation. [Baseline results](reports/baseline_progress.md) · [Screenshot cache and coverage](benchmark/contextdp/cache/README.md) · [Fusion experiment](reports/weekly_summary_2026-11-14.md)
 
+On the 99 ContextDP validation screenshots, OCR logistic regression led the single-input models with a platform-averaged macro-F1 of 0.4120. Parser geometry scored highest on mobile at 0.4525. [Screenshot baselines, predictions, and reproduction commands](benchmark/contextdp/baselines/README.md)
+
 ## Development setup
 
 Use **Python 3.11**, **uv** for environment/dependency management, **scikit-learn** for TF-IDF and logistic regression, and **PyTorch** for the UI encoder and transformer. The prototype runs on CPU.

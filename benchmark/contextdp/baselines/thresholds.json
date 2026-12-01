@@ -1,0 +1,92 @@
+{
+  "ocr": {
+    "web": {
+      "ACTIVITY MESSAGE": 0.05,
+      "ATTENTION DISTRACTION": 0.5,
+      "COUNTDOWN TIMER": 0.15,
+      "DEFAULT CHOICE": 0.1,
+      "HIGH DEMAND MESSAGE": 0.5,
+      "LIMITED TIME MESSAGE": 0.15,
+      "LOW STOCK MESSAGE": 0.1
+    },
+    "mobile": {
+      "ATTENTION DISTRACTION": 0.5,
+      "DEFAULT CHOICE": 0.35,
+      "DISGUISED ADS": 0.05,
+      "GAMIFICATION": 0.05,
+      "NAGGING": 0.2
+    }
+  },
+  "clip": {
+    "web": {
+      "ACTIVITY MESSAGE": 0.5,
+      "ATTENTION DISTRACTION": 0.5,
+      "COUNTDOWN TIMER": 0.1,
+      "DEFAULT CHOICE": 0.05,
+      "HIGH DEMAND MESSAGE": 0.5,
+      "LIMITED TIME MESSAGE": 0.25,
+      "LOW STOCK MESSAGE": 0.5
+    },
+    "mobile": {
+      "ATTENTION DISTRACTION": 0.5,
+      "DEFAULT CHOICE": 0.1,
+      "DISGUISED ADS": 0.05,
+      "GAMIFICATION": 0.5,
+      "NAGGING": 0.45
+    }
+  },
+  "geometry": {
+    "web": {
+      "ACTIVITY MESSAGE": 0.5,
+      "ATTENTION DISTRACTION": 0.5,
+      "COUNTDOWN TIMER": 0.15,
+      "DEFAULT CHOICE": 0.1,
+      "HIGH DEMAND MESSAGE": 0.5,
+      "LIMITED TIME MESSAGE": 0.2,
+      "LOW STOCK MESSAGE": 0.25
+    },
+    "mobile": {
+      "ATTENTION DISTRACTION": 0.5,
+      "DEFAULT CHOICE": 0.2,
+      "DISGUISED ADS": 0.2,
+      "GAMIFICATION": 0.2,
+      "NAGGING": 0.45
+    }
+  },
+  "majority": {
+    "web": {
+      "ACTIVITY MESSAGE": 0.5,
+      "ATTENTION DISTRACTION": 0.5,
+      "COUNTDOWN TIMER": 0.5,
+      "DEFAULT CHOICE": 0.5,
+      "HIGH DEMAND MESSAGE": 0.5,
+      "LIMITED TIME MESSAGE": 0.5,
+      "LOW STOCK MESSAGE": 0.5
+    },
+    "mobile": {
+      "ATTENTION DISTRACTION": 0.5,
+      "DEFAULT CHOICE": 0.5,
+      "DISGUISED ADS": 0.5,
+      "GAMIFICATION": 0.5,
+      "NAGGING": 0.5
+    }
+  },
+  "dimensions": {
+    "web": {
+      "ACTIVITY MESSAGE": 0.5,
+      "ATTENTION DISTRACTION": 0.5,
+      "COUNTDOWN TIMER": 0.3,
+      "DEFAULT CHOICE": 0.5,
+      "HIGH DEMAND MESSAGE": 0.5,
+      "LIMITED TIME MESSAGE": 0.25,
+      "LOW STOCK MESSAGE": 0.35
+    },
+    "mobile": {
+      "ATTENTION DISTRACTION": 0.5,
+      "DEFAULT CHOICE": 0.3,
+      "DISGUISED ADS": 0.05,
+      "GAMIFICATION": 0.5,
+      "NAGGING": 0.05
+    }
+  }
+}

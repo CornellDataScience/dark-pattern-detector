@@ -110,6 +110,13 @@ def load_ec_darkpattern(path: str | Path) -> tuple[list[dict], dict]:
     }
 
 
+def text_pipeline(classifier) -> Pipeline:
+    return Pipeline([
+        ("tfidf", TfidfVectorizer(ngram_range=(1, 2))),
+        ("classifier", classifier),
+    ])
+
+
 def train_baseline(
     samples: list[dict], *, grouped: bool = False,
 ) -> tuple[Pipeline, list[dict], list[dict]]:
@@ -128,10 +135,7 @@ def train_baseline(
         )
     if {s["label"] for s in train} != {0, 1} or {s["label"] for s in held_out} != {0, 1}:
         raise ValueError("Both training and held-out partitions must contain both labels")
-    model = Pipeline([
-        ("tfidf", TfidfVectorizer(ngram_range=(1, 2))),
-        ("classifier", LogisticRegression(max_iter=1000, random_state=42)),
-    ])
+    model = text_pipeline(LogisticRegression(max_iter=1000, random_state=42))
     model.fit([sample["text"] for sample in train], [sample["label"] for sample in train])
     return model, train, held_out
 
