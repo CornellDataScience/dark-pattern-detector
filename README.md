@@ -22,6 +22,28 @@ Use **Python 3.11**, **uv** for environment/dependency management, **scikit-lear
 
 `uv` manages `.venv/` and selects Python 3.11 using `.python-version`. Commit `pyproject.toml`, `uv.lock`, and `.python-version`; keep the environment and raw `dataset/` directory out of Git. See the [uv project guide](https://docs.astral.sh/uv/guides/projects/) for environment and lockfile behavior.
 
+### Retrieving the datasets
+
+Run these commands from the repository root. Git ignores `dataset/`, so each teammate can retrieve the data their work needs. The unit tests and text smoke test run with the samples already in the repository.
+
+**ContextDP screenshots and annotations.** For OCR, visual review, or screenshot experiments, download the AidUI evaluation archive (126 MiB). The checksum verifies that everyone starts with the same release.
+
+```sh
+mkdir -p dataset
+curl -fL --retry 2 -o dataset/contextdp.tar.gz \
+  "https://github.com/SageSELab/AidUI/releases/download/v-ICSE%2723-data/AidUI-Evaluation-Dataset.tar.gz" &&
+echo '55383f9c8bd56870a77d16ddd93897796679cae081e670868fa3511773b2d603  dataset/contextdp.tar.gz' | shasum -a 256 -c - &&
+tar -xzf dataset/contextdp.tar.gz -C dataset --strip-components 1 evaluation_dataset/web evaluation_dataset/mobile
+```
+
+This puts 162 web screenshots in `dataset/web/images/` and 339 mobile screenshots in `dataset/mobile/images/`. Each platform has a `bounding-boxes.json` alongside its `images/` directory. For label counts or split preparation, the two annotation files alone are sufficient. The pinned upstream copies are named `result.json` and match the release annotations. [Web annotations](https://raw.githubusercontent.com/SageSELab/AidUI/bb97865abf6321ff2564f064da8b48ac0a82f284/evaluation/evaluation_dataset/web/result.json) · [Mobile annotations](https://raw.githubusercontent.com/SageSELab/AidUI/bb97865abf6321ff2564f064da8b48ac0a82f284/evaluation/evaluation_dataset/mobile/result.json)
+
+**E-commerce text corpus.** For the full text baseline, the preparation script downloads the pinned Yada et al. corpus to `dataset/ec-darkpattern/dataset.tsv` and regenerates the 12-row example.
+
+```sh
+uv run --locked python scripts/prepare_real_dataset_sample.py
+```
+
 ### Text baseline smoke test
 
 Run the text baseline and automated checks through the shared environment:
@@ -39,12 +61,9 @@ sample checks execution rather than model performance.
 
 ### Full text baseline
 
-The [Yada et al. corpus](https://github.com/yamanalab/ec-darkpattern) provides labeled
-e-commerce text. Download its pinned TSV and regenerate the separate 12-row sample,
-then evaluate the full corpus:
+After [retrieving the e-commerce text corpus](#retrieving-the-datasets), run the sample and full evaluations.
 
 ```sh
-uv run python scripts/prepare_real_dataset_sample.py
 uv run python baseline.py --data examples/ec_darkpattern_sample.jsonl
 uv run python baseline.py --ec-darkpattern dataset/ec-darkpattern/dataset.tsv \
   --output dataset/ec-darkpattern/baseline_result.json
@@ -174,7 +193,7 @@ The source contains two related transformer designs: one combines element tokens
 
 [ContextDP](https://github.com/SageSELab/AidUI/tree/master/evaluation/evaluation_dataset) is the recommended starting point for a screenshot-based experiment. It includes web and mobile screenshots with dark-pattern categories and bounding-box annotations, making it suitable for comparing text-only, visual, and UI-element approaches. The [AidUI paper](https://arxiv.org/abs/2303.06782) describes its construction and evaluation.
 
-- **Access:** [Download the dataset archive](https://github.com/SageSELab/AidUI/releases/download/v-ICSE'23-data/AidUI-Evaluation-Dataset.tar.gz). The images and annotations are also available in the AidUI repository under `evaluation/evaluation_dataset/`, separated into `web` and `mobile` directories. Each has an `images/` directory and a `result.json` annotation file.
+- **Access:** See [Retrieving the datasets](#retrieving-the-datasets) for the release archive and annotation files.
 - **Size:** The authors report 162 web and 339 mobile screenshots, depicting 301 dark-pattern and 243 non-dark-pattern instances. These are instance counts, not counts of positive and negative screenshots; a screenshot can contain multiple instances.
 - **Annotations:** The JSON files contain image metadata, category IDs, and instance bounding boxes. Categories differ between the web and mobile subsets; both include `NO DP`. Review how instance annotations should become screenshot-level labels before training.
 - **Text:** The inspected annotation files do not include transcribed UI text. Extract it from screenshots with OCR or OmniParser for the text baseline and review extraction quality.
