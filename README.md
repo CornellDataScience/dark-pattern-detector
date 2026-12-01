@@ -12,6 +12,8 @@ On the 99 ContextDP validation screenshots, OCR logistic regression led the sing
 
 The fusion transformer averaged 0.4511 macro-F1 across web and mobile on the same validation split. The pooled MLP reached 0.4308 and had the higher web score. The epoch-5 transformer checkpoint is frozen for modality ablations. [Fusion results, checkpoints, and reproduction commands](benchmark/contextdp/fusion/README.md)
 
+Frozen Qwen3-VL-2B-Instruct scored all 557 supported validation pairs using the screenshots and their cached OCR. It reached 0.6909 macro-F1 on web and 0.4141 on mobile, for a platform average of 0.5525. [Vision-language results, frozen prompt, and reproduction command](benchmark/contextdp/vlm/README.md)
+
 ## Development setup
 
 Use **Python 3.11**, **uv** for environment/dependency management, **scikit-learn** for TF-IDF and logistic regression, and **PyTorch** for the UI encoder and transformer. The prototype runs on CPU.

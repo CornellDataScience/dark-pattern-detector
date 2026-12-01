@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "image_size": {"shortest_edge": 65536, "longest_edge": 524288},
+  "prompt": "Examine this interface screenshot. The supported cues are {cues}.\n\nText extracted from the screen (OCR):\n{ocr}\n\nDoes the screen show the following cue?\n{cue}: {description}\nAnswer with one word. Yes means the cue is visible. No means it is absent. Unknown means the relevant evidence is unreadable or ambiguous.",
+  "descriptions": {
+    "ACTIVITY MESSAGE": "A message reports recent purchases, views, or other activity by other people.",
+    "ATTENTION DISTRACTION": "Competing choices are presented with markedly different visual emphasis, drawing attention away from one option.",
+    "COUNTDOWN TIMER": "A numeric clock shows time remaining to act on an offer.",
+    "DEFAULT CHOICE": "An option is already selected for the user, such as a checked box, enabled switch, or preselected add-on.",
+    "DISGUISED ADS": "A promotion resembles ordinary content, navigation, or another control on this screen.",
+    "GAMIFICATION": "The interface ties access, points, or rewards to completing a task such as inviting friends or watching an ad.",
+    "HIGH DEMAND MESSAGE": "A message claims an item is popular, in high demand, or selling quickly.",
+    "LIMITED TIME MESSAGE": "Wording gives a deadline or says that an offer is available for a limited time.",
+    "LOW STOCK MESSAGE": "Wording warns of limited inventory or indicates that only a few units remain.",
+    "NAGGING": "An interrupting prompt steers the user toward an extra action such as rating the app, upgrading, or viewing an ad."
+  }
+}

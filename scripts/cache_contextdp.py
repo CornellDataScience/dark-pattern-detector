@@ -91,6 +91,10 @@ def decode_image(raw, row):
         return image.convert("RGB")
 
 
+def ocr_text(record):
+    return " ".join(region["text"].strip() for region in record["ocr"]).strip()
+
+
 def parse_all(rows, cache, root, device, load_parser=BenchmarkParser):
     model = None
     reused = 0
