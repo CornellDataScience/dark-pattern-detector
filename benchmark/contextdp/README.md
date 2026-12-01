@@ -4,6 +4,8 @@ The manifest has one JSON object per screenshot, keyed by `web:<image_id>` or `m
 
 The train, validation, and test lists use these screenshot IDs. Their source audit and scoring protocol define which images and cues enter each comparison. [Frozen splits and scoring rules](splits/README.md)
 
+Join the parser records and frozen image and text features to this manifest by screenshot ID for training or scoring. [Screenshot input cache](cache/README.md)
+
 ## Reproduce
 
 From the repository root, fetch the pinned files, rebuild the manifest, and compare it with the published copy.

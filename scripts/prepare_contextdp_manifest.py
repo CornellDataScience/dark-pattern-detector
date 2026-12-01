@@ -82,15 +82,16 @@ def platform_rows(data_dir, platform, source, cues):
         }
 
 
-def read_annotations(data_dir):
-    sources = {}
-    for platform, expected in ANNOTATION_SHA256.items():
-        path = data_dir / platform / "result.json"
-        contents = path.read_bytes()
-        if hashlib.sha256(contents).hexdigest() != expected:
-            raise ValueError(f"{path} differs from AidUI {REVISION}. Rebuild with --download.")
-        sources[platform] = json.loads(contents)
+def read_pinned_source(data_dir, platform):
+    path = data_dir / platform / "result.json"
+    contents = path.read_bytes()
+    if hashlib.sha256(contents).hexdigest() != ANNOTATION_SHA256[platform]:
+        raise ValueError(f"{path} differs from AidUI {REVISION}. Rebuild with --download.")
+    return json.loads(contents)
 
+
+def read_annotations(data_dir):
+    sources = {platform: read_pinned_source(data_dir, platform) for platform in ANNOTATION_SHA256}
     cues = sorted({cat["name"] for src in sources.values() for cat in src["categories"]} - {NO_DP})
     return sources, cues
 

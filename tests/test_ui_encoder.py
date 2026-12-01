@@ -110,6 +110,15 @@ class UIEncoderTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "at least one"):
             self.adapter([])
 
+    def test_frozen_text_features_preserve_order_across_batches(self):
+        texts = [str(i) for i in range(131)]
+        vectors = self.adapter.encode_texts(texts)
+        encoded = self.adapter.text_encoder.embedding.weight.detach()
+        expected = torch.stack([encoded[[ord(c) % 31 + 1 for c in text]].mean(0) for text in texts])
+        torch.testing.assert_close(vectors, F.normalize(expected, dim=1))
+        self.assertEqual([len(call.args[0]) for call in self.tokenizer.call_args_list], [128, 3])
+        self.assertFalse(vectors.requires_grad)
+
     def test_fusion_backpropagates_to_text_and_box_projection_but_freezes_encoder(self):
         self.adapter.train()
         self.assertTrue(self.adapter.projection.training)

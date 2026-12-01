@@ -1,13 +1,14 @@
 """Embed OmniParser text/box records as padded, trainable 256-dimensional tokens."""
 
 import json
-import math
 from pathlib import Path
 
 import torch
 from torch import nn
 from torch.nn import functional as F
 from transformers import AutoModel, AutoTokenizer
+
+from parse_ui import validate_elements
 
 
 MINILM_CHECKPOINT = "sentence-transformers/all-MiniLM-L6-v2"
@@ -22,17 +23,7 @@ def load_ui_record(path: str | Path) -> dict:
             or not record["sample_id"].strip()
             or not isinstance(record.get("elements"), list)):
         raise ValueError("Expected a nonempty sample_id and an elements list")
-    for index, element in enumerate(record["elements"]):
-        if not isinstance(element, dict) or not isinstance(element.get("text"), str):
-            raise ValueError(f"Element {index} needs string text")
-        bbox = element.get("bbox")
-        if (not isinstance(bbox, list) or len(bbox) != 4
-                or not all(type(value) in (int, float) and math.isfinite(value)
-                           and 0 <= value <= 1 for value in bbox)):
-            raise ValueError(f"Element {index} needs four finite normalized coordinates")
-        x1, y1, x2, y2 = bbox
-        if x1 >= x2 or y1 >= y2:
-            raise ValueError(f"Element {index} has an empty or reversed xyxy box")
+    validate_elements(record["elements"])
     return record
 
 
@@ -68,6 +59,20 @@ class UIEmbeddingAdapter(nn.Module):
         self.text_encoder.eval()
         return self
 
+    @torch.no_grad()
+    def encode_texts(self, texts: list[str]) -> torch.Tensor:
+        """Return frozen MiniLM rows in input order, before geometry or projection."""
+        batches = []
+        for start in range(0, len(texts), 128):
+            inputs = self.tokenizer(texts[start:start + 128], padding=True, truncation=True,
+                                    max_length=256, return_tensors="pt")
+            inputs = {key: value.to(self.projection.weight.device) for key, value in inputs.items()}
+            hidden = self.text_encoder(**inputs).last_hidden_state
+            attention = inputs["attention_mask"].unsqueeze(-1).to(hidden.dtype)
+            pooled = (hidden * attention).sum(1) / attention.sum(1).clamp_min(1)
+            batches.append(F.normalize(pooled, p=2, dim=1))
+        return torch.cat(batches) if batches else self.projection.weight.new_empty((0, 384))
+
     def forward(self, records: list[dict]) -> tuple[torch.Tensor, torch.Tensor]:
         """Encode records from load_ui_record or parse_ui.export_elements."""
         if not records:
@@ -78,16 +83,7 @@ class UIEmbeddingAdapter(nn.Module):
                                   device=features.device)
         texts = [element["text"] for record in records for element in record["elements"]]
         if texts:
-            inputs = self.tokenizer(
-                texts, padding=True, truncation=True, max_length=256,
-                return_tensors="pt",
-            )
-            inputs = {key: value.to(features.device) for key, value in inputs.items()}
-            with torch.no_grad():
-                hidden = self.text_encoder(**inputs).last_hidden_state
-                attention = inputs["attention_mask"].unsqueeze(-1).to(hidden.dtype)
-                pooled = (hidden * attention).sum(1) / attention.sum(1).clamp_min(1)
-                embeddings = F.normalize(pooled, p=2, dim=1)
+            embeddings = self.encode_texts(texts)
             offset = 0
             for row, (record, count) in enumerate(zip(records, counts)):
                 if count:
