@@ -95,8 +95,7 @@ dataset/.venv-omniparser/bin/python -u parse_ui.py \
 The original 1700 × 919 screenshot was unchanged after parsing; SHA-256:
 `13f06cc86e3bba311e6db73d1788e90a474b7eb581a6615b2d50261b9923bbe2`.
 The observed run is logged at `dataset/omniparser-run.log`. Caption generation took
-approximately 30 seconds after loading models and detecting regions. Setup and
-inference completed within the task's one-hour limit; no blocker remains.
+approximately 30 seconds after loading models and detecting regions.
 
 ## Outputs and schema
 
@@ -142,12 +141,7 @@ were missed. There are also spurious border detections and inaccurate captions.
 These findings matter for later embedding and label-quality work; successful
 parsing alone does not establish detection accuracy.
 
-## Handoff
-
-Owner 4 can consume `dataset/parsed/web-6/elements.json` using the shared schema.
-It contains structured text and geometry, not dense UI embeddings. Converting
-these records to `[B,N,256]` tokens remains the explicitly deferred integration
-step; the fusion demonstration still uses synthetic UI tokens.
+## Export tests
 
 Export contract tests run in the shared environment without model downloads:
 

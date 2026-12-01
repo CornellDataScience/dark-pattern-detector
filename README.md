@@ -6,11 +6,11 @@ Based on [Misleading Patterns — CDS Onboarding](https://docs.google.com/docume
 
 ## Status and scope
 
-**All four implementation-plan tasks and UI embedding integration completed; the full text baseline is evaluated.** The prototype includes eight real ContextDP text examples, a TF-IDF/logistic-regression baseline, a working OmniParser screenshot wrapper, and CLIP screenshot encoding with fusion forward/backward checks. The merged data branch adds 12 labeled e-commerce text examples and their preparation script. Training on the full e-commerce corpus produced 94.16% accuracy and 0.9414 macro-F1 on a page-grouped holdout of 565 texts. The UI adapter encodes real parsed text and boxes with frozen MiniLM and a trainable projection, including padding masks. See the [implementation plan](IMPLEMENTATION_PLAN.md) and the [data](reports/data_progress.md), [baseline](reports/baseline_progress.md), [UI parsing](reports/omniparser_progress.md), and [visual encoder](reports/visual_encoder_progress.md) reports. Multimodal training and evaluation remain deferred.
+The TF-IDF/logistic-regression baseline reached 94.16% accuracy and 0.9414 macro-F1 on a page-grouped holdout of 565 e-commerce texts. The screenshot prototype combines CLIP image features with MiniLM embeddings and OmniParser boxes. Its forward and backward passes work on a real screenshot. The fusion classifier still needs training and evaluation. [Baseline results](reports/baseline_progress.md) · [Screenshot experiment](reports/weekly_summary_2026-11-14.md)
 
 ## Development setup
 
-Use **Python 3.11**, **uv** for environment/dependency management, **scikit-learn** for TF-IDF and logistic regression, and **PyTorch** for the UI encoder and transformer. The one-hour prototype runs on CPU; no GPU is required.
+Use **Python 3.11**, **uv** for environment/dependency management, **scikit-learn** for TF-IDF and logistic regression, and **PyTorch** for the UI encoder and transformer. The prototype runs on CPU.
 
 1. Install uv using the [official installation instructions](https://docs.astral.sh/uv/getting-started/installation/).
 2. From the repository root, create the environment and install the locked dependencies:
@@ -22,7 +22,7 @@ Use **Python 3.11**, **uv** for environment/dependency management, **scikit-lear
 
 `uv` manages `.venv/` and selects Python 3.11 using `.python-version`. Commit `pyproject.toml`, `uv.lock`, and `.python-version`; keep the environment and raw `dataset/` directory out of Git. See the [uv project guide](https://docs.astral.sh/uv/guides/projects/) for environment and lockfile behavior.
 
-### First milestone
+### Text baseline smoke test
 
 Run the text baseline and automated checks through the shared environment:
 
@@ -34,7 +34,7 @@ uv run python -m unittest discover -s tests -v
 The baseline uses a stratified 75/25 split with seed 42 and fits TF-IDF only on
 training text. It prints held-out texts, true labels, and predictions. The eight
 manual transcriptions are tracked in `examples/baseline_sample.jsonl`; their
-screenshot IDs and inherited labels are documented in the data report. The tiny
+screenshot IDs and inherited labels are documented in the [data report](reports/data_progress.md). The tiny
 sample checks execution rather than model performance.
 
 ### Full text baseline
@@ -86,7 +86,7 @@ cache. The demonstration checks finite logits and backward gradients through the
 UI projection and fusion model, while both pretrained encoders remain frozen.
 It uses a demonstration target; the adapter projection and classifier are untrained.
 The real `web:6` run produced `[1,59,256]` UI tokens and `[1,1]` logits and passed
-all forward/backward checks.
+all forward/backward checks. CLIP center-crops its input to 224 × 224, so its image features can miss content near the edges of wide or tall screenshots.
 
 ### UI embeddings and padding
 
@@ -182,45 +182,7 @@ The source contains two related transformer designs: one combines element tokens
 
 The source README reports 544 instances, while the two annotation files contain 546 annotation records in total. Resolve this discrepancy before dataset-wide evaluation. This milestone verified `NO DP`-only labels for four negative web examples, transcribed eight screenshots, and processed one screenshot through OmniParser and CLIP. A full dataset audit remains pending.
 
-### 1. Prepare and standardize data
-
-Inspect ContextDP's annotations and source identities for the first experiment. Consider Dark Patterns at Scale and custom labeled screenshots for later expansion after checking their modalities and annotations.
-
-Define a shared representation for screenshot identity, source domain, extracted text, UI elements, bounding boxes, and category labels. Record which samples have localization annotations and which require additional context. Reconcile label differences before combining datasets.
-
-### 2. Establish evaluation splits
-
-Create train, validation, and test splits separated by website or app source to reduce leakage. Keep duplicate or closely related screenshots together. Use the validation split for model selection and reserve the test split for final comparisons.
-
-### 3. Implement controlled baselines
-
-| Experiment | Input | Research question |
-| --- | --- | --- |
-| NLP-only | Extracted UI text | How much can wording explain? |
-| CV-only | Raw screenshot | How much can appearance explain? |
-| UI structure | Bounding boxes and geometric features | How much can layout explain? |
-| Pretrained VLM | Screenshot with text | How well does pretrained multimodal reasoning perform? |
-| Learned multimodal model | Visual, textual, and structural features | Does learned fusion improve detection and localization? |
-
-Use consistent labels and data splits across comparisons. Record differences in available input, pretraining, and supervision so results can be interpreted fairly.
-
-### 4. Train and evaluate fusion models
-
-Compare simple MLP fusion with the proposed relational transformer. Evaluate macro-F1, precision, recall, AUROC, and per-category F1. Add a localization metric when bounding-box or element-level annotations support it; choose the metric to match those annotations.
-
-Run ablations that remove the visual, textual, and structural branches individually. Compare the contribution of full-image features with parsed element features, and inspect errors caused by OCR or UI parsing.
-
-### 5. Report findings
-
-Report performance by category, ablation results, and representative errors with supporting screenshots or UI regions. Document dataset versions, splits, preprocessing, model configurations, random seeds, and decision thresholds alongside each experiment. Report insufficient-evidence outcomes separately so they are not silently counted as clean interfaces.
-
-## Decisions before broader experiments
-
-- Choose the next deliverable after this prototype: cancellation-focused MVP, a baseline experiment, or the broader research pipeline.
-- Confirm ContextDP's suitability after inspecting its labels, negative examples, source identities, and available reuse terms; reconcile its categories with the project taxonomy.
-- Confirm available compute and whether models run locally or use a hosted API.
-- Select a fusion architecture and the supervision available for localization.
-- Decide whether the deliverable needs a CLI, notebooks, an API, or an interactive demo.
+Track the screenshot benchmark, model comparisons, and detector release in the [project milestones](https://github.com/CornellDataScience/dark-pattern-detector/milestones).
 
 ## References
 
