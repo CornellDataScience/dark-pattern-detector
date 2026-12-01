@@ -26,7 +26,15 @@ Use **Python 3.11**, **uv** for environment/dependency management, **scikit-lear
 
 Run these commands from the repository root. Git ignores `dataset/`, so each teammate can retrieve the data their work needs. The unit tests and text smoke test run with the samples already in the repository.
 
-**ContextDP screenshots and annotations.** For OCR, visual review, or screenshot experiments, download the AidUI evaluation archive (126 MiB). The checksum verifies that everyone starts with the same release.
+**Labeled ContextDP manifest.** Download the pinned screenshots and annotations and rebuild the shared manifest with one command.
+
+```sh
+uv run --locked python scripts/prepare_contextdp_manifest.py --download
+```
+
+The manifest covers all 501 screenshots and 546 reference boxes. It includes image checksums, cue labels, and a mask for cues each platform omits. [Manifest](benchmark/contextdp/manifest.jsonl) · [Schema, category mapping, and counts](benchmark/contextdp/README.md)
+
+**ContextDP release archive.** For the standalone screenshots and annotations, download the AidUI evaluation archive (126 MiB). The checksum verifies that everyone starts with the same release.
 
 ```sh
 mkdir -p dataset
@@ -133,8 +141,8 @@ batch uses `[B,0,256]` tokens. MiniLM remains frozen and in evaluation mode when
 the adapter is switched to training; train the adapter's projection alongside
 the fusion model.
 
-All 18 automated tests run without model downloads and cover sample integration,
-grouped splitting, duplicate handling, metrics, pooling, geometry, variable-length
+The automated tests run without model downloads and check manifest coverage, platform-specific labels,
+sample integration, grouped splitting, duplicate handling, metrics, pooling, geometry, variable-length
 batches, empty UI, padding invariance, and gradient isolation.
 
 ## Research objective
@@ -195,11 +203,11 @@ The source contains two related transformer designs: one combines element tokens
 
 - **Access:** See [Retrieving the datasets](#retrieving-the-datasets) for the release archive and annotation files.
 - **Size:** The authors report 162 web and 339 mobile screenshots, depicting 301 dark-pattern and 243 non-dark-pattern instances. These are instance counts, not counts of positive and negative screenshots; a screenshot can contain multiple instances.
-- **Annotations:** The JSON files contain image metadata, category IDs, and instance bounding boxes. Categories differ between the web and mobile subsets; both include `NO DP`. Review how instance annotations should become screenshot-level labels before training.
+- **Annotations:** The manifest resolves category IDs separately for web and mobile. Each positive cue has one screenshot-level label and retains every associated reference box.
 - **Text:** The inspected annotation files do not include transcribed UI text. Extract it from screenshots with OCR or OmniParser for the text baseline and review extraction quality.
 - **Scope and limitations:** ContextDP is small and consists of static screenshots. It cannot establish behavior across a user journey, such as whether cancellation succeeds. Check category frequencies and source identities before creating splits; group related screenshots by website or app where that information is available. Confirm dataset reuse terms before redistribution or publication; the repository's code license does not by itself establish rights to every screenshot.
 
-The source README reports 544 instances, while the two annotation files contain 546 annotation records in total. Resolve this discrepancy before dataset-wide evaluation. This milestone verified `NO DP`-only labels for four negative web examples, transcribed eight screenshots, and processed one screenshot through OmniParser and CLIP. A full dataset audit remains pending.
+Two web screenshots each have a second box for the same cue. The 303 positive boxes therefore correspond to 301 distinct positive screenshot–cue pairs, matching AidUI's classification count. The remaining 243 annotations are `NO DP`. [Manifest audit](benchmark/contextdp/README.md#why-aidui-reports-301-positives)
 
 Track the screenshot benchmark, model comparisons, and detector release in the [project milestones](https://github.com/CornellDataScience/dark-pattern-detector/milestones).
 
