@@ -151,15 +151,26 @@ def valid_arrays(clip, minilm, elements):
             and np.isfinite(clip).all() and np.isfinite(minilm).all())
 
 
+def read_features(source, metadata, elements):
+    """Read frozen arrays only when they match this screenshot and its ordered parse."""
+    try:
+        with np.load(source, allow_pickle=False) as data:
+            if json.loads(data["metadata"].item()) == metadata:
+                clip, minilm = data["clip"], data["minilm"]
+                if valid_arrays(clip, minilm, elements):
+                    return clip, minilm
+    except (OSError, EOFError, TypeError, ValueError, KeyError, BadZipFile):
+        pass
+    return None
+
+
 def matching_feature_sha(path, metadata, elements):
     try:
         raw = path.read_bytes()
-        with np.load(BytesIO(raw), allow_pickle=False) as data:
-            if (json.loads(data["metadata"].item()) == metadata
-                    and valid_arrays(data["clip"], data["minilm"], elements)):
-                return hashlib.sha256(raw).hexdigest()
-    except (OSError, EOFError, TypeError, ValueError, KeyError, BadZipFile):
-        pass
+    except OSError:
+        return None
+    if read_features(BytesIO(raw), metadata, elements) is not None:
+        return hashlib.sha256(raw).hexdigest()
     return None
 
 

@@ -54,13 +54,13 @@ def extract_image_features(
 
 
 class FusionClassifier(nn.Module):
-    """Fuse UI tokens [B,N,256] and screenshot features [B,512] into logits [B,1].
+    """Fuse UI tokens [B,N,256] and screenshot features [B,512] into per-cue logits.
 
     ui_padding_mask is boolean [B,N], with True marking ignored UI tokens.
     The prepended image token is always valid, including for empty UI records.
     """
 
-    def __init__(self) -> None:
+    def __init__(self, num_cues: int = 1) -> None:
         super().__init__()
         self.image_projection = nn.Linear(512, 256)
         self.transformer = nn.TransformerEncoderLayer(
@@ -69,7 +69,7 @@ class FusionClassifier(nn.Module):
             dim_feedforward=512,
             batch_first=True,
         )
-        self.classifier = nn.Linear(256, 1)
+        self.classifier = nn.Linear(256, num_cues)
 
     def forward(
         self, ui_tokens: torch.Tensor, image_features: torch.Tensor,
@@ -87,6 +87,36 @@ class FusionClassifier(nn.Module):
             padding_mask = torch.cat((image_mask, ui_padding_mask), dim=1)
         encoded = self.transformer(tokens, src_key_padding_mask=padding_mask)
         return self.classifier(encoded[:, 0])
+
+
+class PooledFusionMLP(nn.Module):
+    """Combine the mean of the valid UI tokens with a projected screenshot."""
+
+    def __init__(self, num_cues: int) -> None:
+        super().__init__()
+        self.image_projection = nn.Linear(512, 256)
+        self.classifier = nn.Sequential(nn.Linear(512, 256), nn.ReLU(), nn.Linear(256, num_cues))
+
+    def forward(self, ui_tokens: torch.Tensor, image_features: torch.Tensor,
+                ui_padding_mask: torch.Tensor) -> torch.Tensor:
+        counts = (~ui_padding_mask).sum(1, keepdim=True).clamp_min(1)
+        pooled = ui_tokens.relu().masked_fill(ui_padding_mask.unsqueeze(-1), 0).sum(1) / counts
+        image = self.image_projection(image_features).relu()
+        return self.classifier(torch.cat((image, pooled), dim=1))
+
+
+class CachedFusionClassifier(nn.Module):
+    """Train the UI projection and fusion head on frozen CLIP, MiniLM and xyxy inputs."""
+
+    def __init__(self, architecture: str, num_cues: int) -> None:
+        super().__init__()
+        self.ui_projection = nn.Linear(384 + 4, 256)
+        head = {"pooled_mlp": PooledFusionMLP, "transformer": FusionClassifier}[architecture]
+        self.fusion = head(num_cues)
+
+    def forward(self, elements: torch.Tensor, image_features: torch.Tensor,
+                padding_mask: torch.Tensor) -> torch.Tensor:
+        return self.fusion(self.ui_projection(elements), image_features, padding_mask)
 
 
 def main() -> None:
