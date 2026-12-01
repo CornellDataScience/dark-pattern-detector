@@ -36,16 +36,21 @@ def load_clip_encoder() -> tuple[CLIPImageProcessor, CLIPVisionModelWithProjecti
 
 
 @torch.no_grad()
+def encode_images(images, processor, encoder) -> torch.Tensor:
+    """Return one frozen, projected CLIP row per RGB screenshot, in input order."""
+    encoder.eval()
+    inputs = processor(images=images, return_tensors="pt")
+    return encoder(**inputs).image_embeds
+
+
 def extract_image_features(
     image_path: str | Path,
     processor: CLIPImageProcessor,
     encoder: CLIPVisionModelWithProjection,
 ) -> torch.Tensor:
     """Return projected CLIP features [1,512], preserving the source image file."""
-    encoder.eval()
     with Image.open(image_path) as image:
-        inputs = processor(images=image.convert("RGB"), return_tensors="pt")
-    return encoder(**inputs).image_embeds
+        return encode_images([image.convert("RGB")], processor, encoder)
 
 
 class FusionClassifier(nn.Module):

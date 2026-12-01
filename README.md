@@ -6,7 +6,7 @@ Based on [Misleading Patterns — CDS Onboarding](https://docs.google.com/docume
 
 ## Status and scope
 
-The TF-IDF/logistic-regression baseline reached 94.16% accuracy and 0.9414 macro-F1 on a page-grouped holdout of 565 e-commerce texts. The screenshot prototype combines CLIP image features with MiniLM embeddings and OmniParser boxes. Its forward and backward passes work on a real screenshot. The fusion classifier still needs training and evaluation. [Baseline results](reports/baseline_progress.md) · [Screenshot experiment](reports/weekly_summary_2026-11-14.md)
+The TF-IDF/logistic-regression baseline reached 94.16% accuracy and 0.9414 macro-F1 on a page-grouped holdout of 565 e-commerce texts. All 501 ContextDP screenshots now have cached OmniParser regions, CLIP image vectors, and MiniLM element embeddings. The fusion classifier passes a forward and backward check on a real screenshot and still needs training and evaluation. [Baseline results](reports/baseline_progress.md) · [Screenshot cache and coverage](benchmark/contextdp/cache/README.md) · [Fusion experiment](reports/weekly_summary_2026-11-14.md)
 
 ## Development setup
 
@@ -35,6 +35,8 @@ uv run --locked python scripts/prepare_contextdp_manifest.py --download
 The manifest covers all 501 screenshots and 546 reference boxes. It includes image checksums, cue labels, and a mask for cues each platform omits. [Manifest](benchmark/contextdp/manifest.jsonl) · [Schema, category mapping, and counts](benchmark/contextdp/README.md)
 
 Use the frozen split for screenshot experiments. It assigns 299 images to training, 99 to validation, and 103 to test, keeping known sites, apps, and reviewed duplicates together. The protocol includes the per-cue counts, threshold and model-selection rules, and a command to validate a prediction file. [Grouped splits and scoring protocol](benchmark/contextdp/splits/README.md)
+
+The screenshot input cache contains raw OCR, generated captions, normalized boxes, and frozen CLIP and MiniLM features keyed by ContextDP ID. The batch commands resume after interruption and audit coverage against both upstream image tables. [Rebuild the cache and inspect the development images](benchmark/contextdp/cache/README.md) · [Per-image coverage](benchmark/contextdp/cache/coverage.csv)
 
 **ContextDP release archive.** For the standalone screenshots and annotations, download the AidUI evaluation archive (126 MiB). The checksum verifies that everyone starts with the same release.
 
