@@ -1,0 +1,25 @@
+{
+  "recipe_sha256": "227e8fd70b0468c31b854b7e4563e457caf909e3ebe1b6165ef69d508817525e",
+  "split_sha256": {
+    "train": "2bb2afd86d7eb5f73d4fc4d2a3240cb2ebcad7509582c47def390b60c6b2dfe7",
+    "validation": "a61b3332ccefbd8eca5e2431b0f2da37bf9273718bdb5202b948230d99a799ab"
+  },
+  "thresholds": {
+    "web": {
+      "ACTIVITY MESSAGE": 0.55,
+      "ATTENTION DISTRACTION": 0.5,
+      "COUNTDOWN TIMER": 0.95,
+      "DEFAULT CHOICE": 0.95,
+      "HIGH DEMAND MESSAGE": 0.5,
+      "LIMITED TIME MESSAGE": 0.95,
+      "LOW STOCK MESSAGE": 0.5
+    },
+    "mobile": {
+      "ATTENTION DISTRACTION": 0.75,
+      "DEFAULT CHOICE": 0.85,
+      "DISGUISED ADS": 0.4,
+      "GAMIFICATION": 0.5,
+      "NAGGING": 0.3
+    }
+  }
+}

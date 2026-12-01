@@ -18,7 +18,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
 from baseline import text_pipeline
-from scripts.cache_contextdp import Screenshot, atomic_output, decode_image, encoder_recipe, read_parse
+from scripts.cache_contextdp import Screenshot, atomic_output, decode_image, encoder_recipe, ocr_text, read_parse
 from scripts.prepare_contextdp_manifest import MANIFEST
 from scripts.prepare_contextdp_splits import PARTITIONS, SPLITS
 from scripts.validate_contextdp_predictions import expected_pairs, validate_predictions
@@ -88,7 +88,7 @@ def load_sample(row, data_dir):
         reason = "missing_or_stale_parse" if record is None else "parser_failed"
         missing["ocr"] = missing["geometry"] = reason
     else:
-        text = " ".join(region["text"].strip() for region in record["ocr"]).strip()
+        text = ocr_text(record)
         if text:
             inputs["ocr"] = text
         else:
