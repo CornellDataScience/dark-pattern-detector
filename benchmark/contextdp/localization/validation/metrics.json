@@ -1,0 +1,22 @@
+{
+  "verified": {
+    "web": {
+      "positives": 21,
+      "detected": 19,
+      "with_region": 8,
+      "top1_hits": 5,
+      "parser_reachable": 7,
+      "top1_recall": 0.23809523809523808,
+      "parser_ceiling": 0.3333333333333333
+    },
+    "mobile": {
+      "positives": 39,
+      "detected": 25,
+      "with_region": 9,
+      "top1_hits": 1,
+      "parser_reachable": 6,
+      "top1_recall": 0.02564102564102564,
+      "parser_ceiling": 0.15384615384615385
+    }
+  }
+}

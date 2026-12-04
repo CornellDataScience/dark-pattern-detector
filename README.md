@@ -14,6 +14,8 @@ The fusion transformer averaged 0.4511 macro-F1 across web and mobile on the sam
 
 Frozen Qwen3-VL-2B-Instruct scored all 557 supported validation pairs using the screenshots and their cached OCR. It reached 0.6909 macro-F1 on web and 0.4141 on mobile, for a platform average of 0.5525. [Vision-language results, frozen prompt, and reproduction command](benchmark/contextdp/vlm/README.md)
 
+The release detector pairs Qwen with a trained ranker for supporting UI regions. At IoU ≥ 0.50, it localized 5 of 21 annotated web screenshot–cue pairs and 1 of 39 mobile pairs on validation. The parser produced a box that could reach that threshold for 7 web pairs and 6 mobile pairs. [Localization results, mapped examples, and frozen inference command](benchmark/contextdp/localization/README.md)
+
 ## Development setup
 
 Use **Python 3.11**, **uv** for environment/dependency management, **scikit-learn** for TF-IDF and logistic regression, and **PyTorch** for the UI encoder and transformer. The prototype runs on CPU.

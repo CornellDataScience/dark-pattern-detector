@@ -81,11 +81,12 @@ class FrozenVLM:
         return answer_score(output.logits[0, -1, self.answer_ids])
 
 
-def collect_scores(model, rows, ids, data_dir):
+def collect_scores(model, rows, ids, data_dir, platform_cues=None):
     scores = {}
     for i, key in enumerate(ids, 1):
         row = rows[key]
-        cues = [cue for cue, label in row["cue_labels"].items() if label is not None]
+        cues = (list(platform_cues[row["platform"]]) if platform_cues is not None else
+                [cue for cue, label in row["cue_labels"].items() if label is not None])
         inputs, reason = load_inputs(row, data_dir)
         if inputs is None:
             scores.update({(key, cue): (None, reason) for cue in cues})
@@ -119,8 +120,7 @@ def fit_thresholds(rows, train_ids, validation_ids, scores):
     return thresholds
 
 
-def write_predictions(path, rows, ids, scores, thresholds):
-    lines = []
+def prediction_rows(rows, scores, thresholds):
     for (key, cue), (score, reason) in scores.items():
         prediction = {"id": key, "cue": cue, "score": score}
         if score is None:
@@ -128,7 +128,11 @@ def write_predictions(path, rows, ids, scores, thresholds):
         else:
             threshold = thresholds[rows[key]["platform"]][cue]
             prediction["decision"] = "detected" if score >= threshold else "not_detected"
-        lines.append(json.dumps(prediction, allow_nan=False))
+        yield prediction
+
+
+def write_predictions(path, rows, ids, scores, thresholds):
+    lines = [json.dumps(r, allow_nan=False) for r in prediction_rows(rows, scores, thresholds)]
     validate_predictions(lines, expected_pairs(rows.values(), set(ids)))
     with atomic_output(path) as dest:
         dest.write(("\n".join(lines) + "\n").encode())
