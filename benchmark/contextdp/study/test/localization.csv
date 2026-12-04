@@ -1,0 +1,5 @@
+source_status,platform,positives,detected,with_region,top1_hits,parser_reachable,top1_recall,parser_ceiling
+verified,web,20,16,4,0,16,0.0,0.8
+verified,mobile,39,18,12,5,32,0.1282051282051282,0.8205128205128205
+unverified,web,2,2,0,0,2,0.0,1.0
+unverified,mobile,2,2,0,0,2,0.0,1.0

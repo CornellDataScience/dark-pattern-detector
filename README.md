@@ -6,6 +6,8 @@ Based on [Misleading Patterns — CDS Onboarding](https://docs.google.com/docume
 
 ## Status and scope
 
+On the held-out ContextDP study, Qwen led web cue detection (0.5268 macro-F1 on 33 source-verified screenshots) and OCR logistic regression led mobile (0.4209 on 66). Qwen's top region matched 0 of 20 annotated web cues and 5 of 39 mobile cues at IoU ≥ 0.50. [Final research report, per-image evidence, and reproduction command](reports/contextdp_held_out_study.md)
+
 The TF-IDF/logistic-regression baseline reached 94.16% accuracy and 0.9414 macro-F1 on a page-grouped holdout of 565 e-commerce texts. All 501 ContextDP screenshots have cached OmniParser regions, CLIP image vectors, and MiniLM element embeddings. [Baseline results](reports/baseline_progress.md) · [Screenshot cache and coverage](benchmark/contextdp/cache/README.md)
 
 On the 99 ContextDP validation screenshots, OCR logistic regression led the single-input models with a platform-averaged macro-F1 of 0.4120. Parser geometry scored highest on mobile at 0.4525. [Screenshot baselines, predictions, and reproduction commands](benchmark/contextdp/baselines/README.md)

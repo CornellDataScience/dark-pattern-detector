@@ -1,0 +1,585 @@
+{"id": "web:1", "cue": "ACTIVITY MESSAGE", "score": 0.9964063763618469, "decision": "detected", "regions": [{"parser_id": "padded:27", "score": 0.6518712078387068, "bbox_xyxy": [905.6000093221664, 505.60002404451376, 1198.3999403715134, 546.3999668955803], "text": "95 users viewed this product in last", "text_source": "ocr", "member_ids": ["ocr:15"]}, {"parser_id": "padded:17", "score": 0.6468999024301563, "bbox_xyxy": [900.5605637133121, 507.31175646185875, 1247.5933786332607, 541.0969443619251], "text": "95 users viewed this product in last", "text_source": "ocr", "member_ids": ["elements:17"]}]}
+{"id": "web:1", "cue": "ATTENTION DISTRACTION", "score": 0.10669060051441193, "decision": "not_detected", "regions": []}
+{"id": "web:1", "cue": "COUNTDOWN TIMER", "score": 0.00012339458044152707, "decision": "not_detected", "regions": []}
+{"id": "web:1", "cue": "DEFAULT CHOICE", "score": 0.16451646387577057, "decision": "not_detected", "regions": []}
+{"id": "web:1", "cue": "HIGH DEMAND MESSAGE", "score": 0.9998205304145813, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:1", "cue": "LIMITED TIME MESSAGE", "score": 0.006692850962281227, "decision": "not_detected", "regions": []}
+{"id": "web:1", "cue": "LOW STOCK MESSAGE", "score": 6.144174221844878e-06, "decision": "not_detected", "regions": []}
+{"id": "web:10", "cue": "ACTIVITY MESSAGE", "score": 1.8925147742265835e-05, "decision": "not_detected", "regions": []}
+{"id": "web:10", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected", "regions": []}
+{"id": "web:10", "cue": "COUNTDOWN TIMER", "score": 0.04742587357759476, "decision": "not_detected", "regions": []}
+{"id": "web:10", "cue": "DEFAULT CHOICE", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "web:10", "cue": "HIGH DEMAND MESSAGE", "score": 0.0015011822106316686, "decision": "not_detected", "regions": []}
+{"id": "web:10", "cue": "LIMITED TIME MESSAGE", "score": 0.07585818320512772, "decision": "not_detected", "regions": []}
+{"id": "web:10", "cue": "LOW STOCK MESSAGE", "score": 4.785094461112749e-06, "decision": "not_detected", "regions": []}
+{"id": "web:21", "cue": "ACTIVITY MESSAGE", "score": 0.8354835510253906, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:21", "cue": "ATTENTION DISTRACTION", "score": 0.06008664891123772, "decision": "not_detected", "regions": []}
+{"id": "web:21", "cue": "COUNTDOWN TIMER", "score": 1.9947297005273867e-06, "decision": "not_detected", "regions": []}
+{"id": "web:21", "cue": "DEFAULT CHOICE", "score": 0.00970847625285387, "decision": "not_detected", "regions": []}
+{"id": "web:21", "cue": "HIGH DEMAND MESSAGE", "score": 0.9998205304145813, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:21", "cue": "LIMITED TIME MESSAGE", "score": 0.0035936026833951473, "decision": "not_detected", "regions": []}
+{"id": "web:21", "cue": "LOW STOCK MESSAGE", "score": 1.473898100812221e-05, "decision": "not_detected", "regions": []}
+{"id": "web:26", "cue": "ACTIVITY MESSAGE", "score": 3.120191104244441e-05, "decision": "not_detected", "regions": []}
+{"id": "web:26", "cue": "ATTENTION DISTRACTION", "score": 0.012431650422513485, "decision": "not_detected", "regions": []}
+{"id": "web:26", "cue": "COUNTDOWN TIMER", "score": 2.2603242086915998e-06, "decision": "not_detected", "regions": []}
+{"id": "web:26", "cue": "DEFAULT CHOICE", "score": 0.957912266254425, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:26", "cue": "HIGH DEMAND MESSAGE", "score": 1.3007128472963814e-05, "decision": "not_detected", "regions": []}
+{"id": "web:26", "cue": "LIMITED TIME MESSAGE", "score": 0.0015011822106316686, "decision": "not_detected", "regions": []}
+{"id": "web:26", "cue": "LOW STOCK MESSAGE", "score": 0.06754668802022934, "decision": "not_detected", "regions": []}
+{"id": "web:28", "cue": "ACTIVITY MESSAGE", "score": 0.0001398220774717629, "decision": "not_detected", "regions": []}
+{"id": "web:28", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "web:28", "cue": "COUNTDOWN TIMER", "score": 3.288748985141865e-06, "decision": "not_detected", "regions": []}
+{"id": "web:28", "cue": "DEFAULT CHOICE", "score": 0.008577484637498856, "decision": "not_detected", "regions": []}
+{"id": "web:28", "cue": "HIGH DEMAND MESSAGE", "score": 0.0013250223128125072, "decision": "not_detected", "regions": []}
+{"id": "web:28", "cue": "LIMITED TIME MESSAGE", "score": 1.3007128472963814e-05, "decision": "not_detected", "regions": []}
+{"id": "web:28", "cue": "LOW STOCK MESSAGE", "score": 3.288748985141865e-06, "decision": "not_detected", "regions": []}
+{"id": "web:30", "cue": "ACTIVITY MESSAGE", "score": 0.6513549089431763, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:30", "cue": "ATTENTION DISTRACTION", "score": 0.010986942797899246, "decision": "not_detected", "regions": []}
+{"id": "web:30", "cue": "COUNTDOWN TIMER", "score": 2.4300239601871e-05, "decision": "not_detected", "regions": []}
+{"id": "web:30", "cue": "DEFAULT CHOICE", "score": 0.2689414322376251, "decision": "not_detected", "regions": []}
+{"id": "web:30", "cue": "HIGH DEMAND MESSAGE", "score": 0.005220125894993544, "decision": "not_detected", "regions": []}
+{"id": "web:30", "cue": "LIMITED TIME MESSAGE", "score": 1.0129991096619051e-05, "decision": "not_detected", "regions": []}
+{"id": "web:30", "cue": "LOW STOCK MESSAGE", "score": 0.0001795279822545126, "decision": "not_detected", "regions": []}
+{"id": "web:32", "cue": "ACTIVITY MESSAGE", "score": 5.144221358932555e-05, "decision": "not_detected", "regions": []}
+{"id": "web:32", "cue": "ATTENTION DISTRACTION", "score": 0.22270014882087708, "decision": "not_detected", "regions": []}
+{"id": "web:32", "cue": "COUNTDOWN TIMER", "score": 2.2603242086915998e-06, "decision": "not_detected", "regions": []}
+{"id": "web:32", "cue": "DEFAULT CHOICE", "score": 0.04208773002028465, "decision": "not_detected", "regions": []}
+{"id": "web:32", "cue": "HIGH DEMAND MESSAGE", "score": 0.0019267345778644085, "decision": "not_detected", "regions": []}
+{"id": "web:32", "cue": "LIMITED TIME MESSAGE", "score": 0.005220125894993544, "decision": "not_detected", "regions": []}
+{"id": "web:32", "cue": "LOW STOCK MESSAGE", "score": 0.004609571769833565, "decision": "not_detected", "regions": []}
+{"id": "web:45", "cue": "ACTIVITY MESSAGE", "score": 0.0031726828310638666, "decision": "not_detected", "regions": []}
+{"id": "web:45", "cue": "ATTENTION DISTRACTION", "score": 0.005911069456487894, "decision": "not_detected", "regions": []}
+{"id": "web:45", "cue": "COUNTDOWN TIMER", "score": 0.8933094143867493, "decision": "not_detected", "regions": []}
+{"id": "web:45", "cue": "DEFAULT CHOICE", "score": 0.9740425944328308, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:45", "cue": "HIGH DEMAND MESSAGE", "score": 0.2689414322376251, "decision": "not_detected", "regions": []}
+{"id": "web:45", "cue": "LIMITED TIME MESSAGE", "score": 0.9999687671661377, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:45", "cue": "LOW STOCK MESSAGE", "score": 0.006692850962281227, "decision": "not_detected", "regions": []}
+{"id": "web:47", "cue": "ACTIVITY MESSAGE", "score": 0.01798621006309986, "decision": "not_detected", "regions": []}
+{"id": "web:47", "cue": "ATTENTION DISTRACTION", "score": 0.08509904891252518, "decision": "not_detected", "regions": []}
+{"id": "web:47", "cue": "COUNTDOWN TIMER", "score": 0.002800926798954606, "decision": "not_detected", "regions": []}
+{"id": "web:47", "cue": "DEFAULT CHOICE", "score": 0.22270014882087708, "decision": "not_detected", "regions": []}
+{"id": "web:47", "cue": "HIGH DEMAND MESSAGE", "score": 0.11920291185379028, "decision": "not_detected", "regions": []}
+{"id": "web:47", "cue": "LIMITED TIME MESSAGE", "score": 0.3208213150501251, "decision": "not_detected", "regions": []}
+{"id": "web:47", "cue": "LOW STOCK MESSAGE", "score": 0.022977370768785477, "decision": "not_detected", "regions": []}
+{"id": "web:48", "cue": "ACTIVITY MESSAGE", "score": 6.144174221844878e-06, "decision": "not_detected", "regions": []}
+{"id": "web:48", "cue": "ATTENTION DISTRACTION", "score": 0.04742587357759476, "decision": "not_detected", "regions": []}
+{"id": "web:48", "cue": "COUNTDOWN TIMER", "score": 2.902311962316162e-06, "decision": "not_detected", "regions": []}
+{"id": "web:48", "cue": "DEFAULT CHOICE", "score": 0.9149009585380554, "decision": "not_detected", "regions": []}
+{"id": "web:48", "cue": "HIGH DEMAND MESSAGE", "score": 2.7535690605873242e-05, "decision": "not_detected", "regions": []}
+{"id": "web:48", "cue": "LIMITED TIME MESSAGE", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "web:48", "cue": "LOW STOCK MESSAGE", "score": 2.1444948288262822e-05, "decision": "not_detected", "regions": []}
+{"id": "web:49", "cue": "ACTIVITY MESSAGE", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "web:49", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "web:49", "cue": "COUNTDOWN TIMER", "score": 1.473898100812221e-05, "decision": "not_detected", "regions": []}
+{"id": "web:49", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected", "regions": []}
+{"id": "web:49", "cue": "HIGH DEMAND MESSAGE", "score": 0.06754668802022934, "decision": "not_detected", "regions": []}
+{"id": "web:49", "cue": "LIMITED TIME MESSAGE", "score": 2.7535690605873242e-05, "decision": "not_detected", "regions": []}
+{"id": "web:49", "cue": "LOW STOCK MESSAGE", "score": 0.00015843621804378927, "decision": "not_detected", "regions": []}
+{"id": "web:52", "cue": "ACTIVITY MESSAGE", "score": 0.0013250223128125072, "decision": "not_detected", "regions": []}
+{"id": "web:52", "cue": "ATTENTION DISTRACTION", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "web:52", "cue": "COUNTDOWN TIMER", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "web:52", "cue": "DEFAULT CHOICE", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "web:52", "cue": "HIGH DEMAND MESSAGE", "score": 0.24508501589298248, "decision": "not_detected", "regions": []}
+{"id": "web:52", "cue": "LIMITED TIME MESSAGE", "score": 0.9875683188438416, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:52", "cue": "LOW STOCK MESSAGE", "score": 0.9999938011169434, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:56", "cue": "ACTIVITY MESSAGE", "score": 0.00023050671734381467, "decision": "not_detected", "regions": []}
+{"id": "web:56", "cue": "ATTENTION DISTRACTION", "score": 0.03308597952127457, "decision": "not_detected", "regions": []}
+{"id": "web:56", "cue": "COUNTDOWN TIMER", "score": 1.5534977819697815e-06, "decision": "not_detected", "regions": []}
+{"id": "web:56", "cue": "DEFAULT CHOICE", "score": 0.022977370768785477, "decision": "not_detected", "regions": []}
+{"id": "web:56", "cue": "HIGH DEMAND MESSAGE", "score": 0.014063626527786255, "decision": "not_detected", "regions": []}
+{"id": "web:56", "cue": "LIMITED TIME MESSAGE", "score": 6.475948453044111e-07, "decision": "not_detected", "regions": []}
+{"id": "web:56", "cue": "LOW STOCK MESSAGE", "score": 0.00012339458044152707, "decision": "not_detected", "regions": []}
+{"id": "web:57", "cue": "ACTIVITY MESSAGE", "score": 8.481104305246845e-05, "decision": "not_detected", "regions": []}
+{"id": "web:57", "cue": "ATTENTION DISTRACTION", "score": 0.622459352016449, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:57", "cue": "COUNTDOWN TIMER", "score": 1.9947297005273867e-06, "decision": "not_detected", "regions": []}
+{"id": "web:57", "cue": "DEFAULT CHOICE", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "web:57", "cue": "HIGH DEMAND MESSAGE", "score": 0.9859364032745361, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:57", "cue": "LIMITED TIME MESSAGE", "score": 5.043474402555148e-07, "decision": "not_detected", "regions": []}
+{"id": "web:57", "cue": "LOW STOCK MESSAGE", "score": 0.00012339458044152707, "decision": "not_detected", "regions": []}
+{"id": "web:60", "cue": "ACTIVITY MESSAGE", "score": 0.00010889690020121634, "decision": "not_detected", "regions": []}
+{"id": "web:60", "cue": "ATTENTION DISTRACTION", "score": 0.04742587357759476, "decision": "not_detected", "regions": []}
+{"id": "web:60", "cue": "COUNTDOWN TIMER", "score": 3.7266393064783188e-06, "decision": "not_detected", "regions": []}
+{"id": "web:60", "cue": "DEFAULT CHOICE", "score": 0.0011695101857185364, "decision": "not_detected", "regions": []}
+{"id": "web:60", "cue": "HIGH DEMAND MESSAGE", "score": 0.18242551386356354, "decision": "not_detected", "regions": []}
+{"id": "web:60", "cue": "LIMITED TIME MESSAGE", "score": 0.04742587357759476, "decision": "not_detected", "regions": []}
+{"id": "web:60", "cue": "LOW STOCK MESSAGE", "score": 2.1444948288262822e-05, "decision": "not_detected", "regions": []}
+{"id": "web:76", "cue": "ACTIVITY MESSAGE", "score": 0.002800926798954606, "decision": "not_detected", "regions": []}
+{"id": "web:76", "cue": "ATTENTION DISTRACTION", "score": 0.8933094143867493, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:76", "cue": "COUNTDOWN TIMER", "score": 1.3007128472963814e-05, "decision": "not_detected", "regions": []}
+{"id": "web:76", "cue": "DEFAULT CHOICE", "score": 0.6513549089431763, "decision": "not_detected", "regions": []}
+{"id": "web:76", "cue": "HIGH DEMAND MESSAGE", "score": 0.01590639166533947, "decision": "not_detected", "regions": []}
+{"id": "web:76", "cue": "LIMITED TIME MESSAGE", "score": 0.0015011822106316686, "decision": "not_detected", "regions": []}
+{"id": "web:76", "cue": "LOW STOCK MESSAGE", "score": 1.1478769010864198e-05, "decision": "not_detected", "regions": []}
+{"id": "web:77", "cue": "ACTIVITY MESSAGE", "score": 6.605214002775028e-05, "decision": "not_detected", "regions": []}
+{"id": "web:77", "cue": "ATTENTION DISTRACTION", "score": 0.00247262348420918, "decision": "not_detected", "regions": []}
+{"id": "web:77", "cue": "COUNTDOWN TIMER", "score": 1.4449800289639825e-07, "decision": "not_detected", "regions": []}
+{"id": "web:77", "cue": "DEFAULT CHOICE", "score": 0.002182716503739357, "decision": "not_detected", "regions": []}
+{"id": "web:77", "cue": "HIGH DEMAND MESSAGE", "score": 0.037326883524656296, "decision": "not_detected", "regions": []}
+{"id": "web:77", "cue": "LIMITED TIME MESSAGE", "score": 1.8553909342244879e-07, "decision": "not_detected", "regions": []}
+{"id": "web:77", "cue": "LOW STOCK MESSAGE", "score": 0.00970847625285387, "decision": "not_detected", "regions": []}
+{"id": "web:85", "cue": "ACTIVITY MESSAGE", "score": 0.0004305570910219103, "decision": "not_detected", "regions": []}
+{"id": "web:85", "cue": "ATTENTION DISTRACTION", "score": 0.18242551386356354, "decision": "not_detected", "regions": []}
+{"id": "web:85", "cue": "COUNTDOWN TIMER", "score": 0.9046505093574524, "decision": "not_detected", "regions": []}
+{"id": "web:85", "cue": "DEFAULT CHOICE", "score": 0.11920291185379028, "decision": "not_detected", "regions": []}
+{"id": "web:85", "cue": "HIGH DEMAND MESSAGE", "score": 0.01798621006309986, "decision": "not_detected", "regions": []}
+{"id": "web:85", "cue": "LIMITED TIME MESSAGE", "score": 0.6513549089431763, "decision": "not_detected", "regions": []}
+{"id": "web:85", "cue": "LOW STOCK MESSAGE", "score": 0.0035936026833951473, "decision": "not_detected", "regions": []}
+{"id": "web:92", "cue": "ACTIVITY MESSAGE", "score": 5.144221358932555e-05, "decision": "not_detected", "regions": []}
+{"id": "web:92", "cue": "ATTENTION DISTRACTION", "score": 0.005911069456487894, "decision": "not_detected", "regions": []}
+{"id": "web:92", "cue": "COUNTDOWN TIMER", "score": 0.00023050671734381467, "decision": "not_detected", "regions": []}
+{"id": "web:92", "cue": "DEFAULT CHOICE", "score": 0.08509904891252518, "decision": "not_detected", "regions": []}
+{"id": "web:92", "cue": "HIGH DEMAND MESSAGE", "score": 0.4378235340118408, "decision": "not_detected", "regions": []}
+{"id": "web:92", "cue": "LIMITED TIME MESSAGE", "score": 0.9820137619972229, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:92", "cue": "LOW STOCK MESSAGE", "score": 0.9999998807907104, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:94", "cue": "ACTIVITY MESSAGE", "score": 0.9046505093574524, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:94", "cue": "ATTENTION DISTRACTION", "score": 0.6791787147521973, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:94", "cue": "COUNTDOWN TIMER", "score": 4.785094461112749e-06, "decision": "not_detected", "regions": []}
+{"id": "web:94", "cue": "DEFAULT CHOICE", "score": 0.9988304972648621, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:94", "cue": "HIGH DEMAND MESSAGE", "score": 0.9999997615814209, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:94", "cue": "LIMITED TIME MESSAGE", "score": 0.00033535013790242374, "decision": "not_detected", "regions": []}
+{"id": "web:94", "cue": "LOW STOCK MESSAGE", "score": 9.422445828022319e-07, "decision": "not_detected", "regions": []}
+{"id": "web:100", "cue": "ACTIVITY MESSAGE", "score": 0.0010322310263291001, "decision": "not_detected", "regions": []}
+{"id": "web:100", "cue": "ATTENTION DISTRACTION", "score": 0.037326883524656296, "decision": "not_detected", "regions": []}
+{"id": "web:100", "cue": "COUNTDOWN TIMER", "score": 0.9998766183853149, "decision": "detected", "regions": [{"parser_id": "padded:8", "score": 0.819131394034466, "bbox_xyxy": [1030.5000414773822, 324.50002055615187, 1257.4999885633588, 409.49998585134745], "text": "82,591-99", "text_source": "ocr", "member_ids": ["elements:8"]}]}
+{"id": "web:100", "cue": "DEFAULT CHOICE", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "web:100", "cue": "HIGH DEMAND MESSAGE", "score": 0.4073334336280823, "decision": "not_detected", "regions": []}
+{"id": "web:100", "cue": "LIMITED TIME MESSAGE", "score": 0.9999998807907104, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:100", "cue": "LOW STOCK MESSAGE", "score": 0.0035936026833951473, "decision": "not_detected", "regions": []}
+{"id": "web:101", "cue": "ACTIVITY MESSAGE", "score": 1.760343138812459e-06, "decision": "not_detected", "regions": []}
+{"id": "web:101", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "web:101", "cue": "COUNTDOWN TIMER", "score": 3.9278620533877984e-07, "decision": "not_detected", "regions": []}
+{"id": "web:101", "cue": "DEFAULT CHOICE", "score": 0.9525741338729858, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:101", "cue": "HIGH DEMAND MESSAGE", "score": 3.535625000949949e-05, "decision": "not_detected", "regions": []}
+{"id": "web:101", "cue": "LIMITED TIME MESSAGE", "score": 5.043474402555148e-07, "decision": "not_detected", "regions": []}
+{"id": "web:101", "cue": "LOW STOCK MESSAGE", "score": 0.9994471669197083, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:103", "cue": "ACTIVITY MESSAGE", "score": 6.962256520637311e-06, "decision": "not_detected", "regions": []}
+{"id": "web:103", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "web:103", "cue": "COUNTDOWN TIMER", "score": 5.715004363082699e-07, "decision": "not_detected", "regions": []}
+{"id": "web:103", "cue": "DEFAULT CHOICE", "score": 0.8519527316093445, "decision": "not_detected", "regions": []}
+{"id": "web:103", "cue": "HIGH DEMAND MESSAGE", "score": 0.00033535013790242374, "decision": "not_detected", "regions": []}
+{"id": "web:103", "cue": "LIMITED TIME MESSAGE", "score": 0.008577484637498856, "decision": "not_detected", "regions": []}
+{"id": "web:103", "cue": "LOW STOCK MESSAGE", "score": 0.9999898672103882, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:110", "cue": "ACTIVITY MESSAGE", "score": 5.422219146566931e-06, "decision": "not_detected", "regions": []}
+{"id": "web:110", "cue": "ATTENTION DISTRACTION", "score": 0.622459352016449, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:110", "cue": "COUNTDOWN TIMER", "score": 0.9999991655349731, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:110", "cue": "DEFAULT CHOICE", "score": 0.00247262348420918, "decision": "not_detected", "regions": []}
+{"id": "web:110", "cue": "HIGH DEMAND MESSAGE", "score": 4.539786823443137e-05, "decision": "not_detected", "regions": []}
+{"id": "web:110", "cue": "LIMITED TIME MESSAGE", "score": 1.0, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:110", "cue": "LOW STOCK MESSAGE", "score": 2.902311962316162e-06, "decision": "not_detected", "regions": []}
+{"id": "web:114", "cue": "ACTIVITY MESSAGE", "score": 0.00012339458044152707, "decision": "not_detected", "regions": []}
+{"id": "web:114", "cue": "ATTENTION DISTRACTION", "score": 0.3208213150501251, "decision": "not_detected", "regions": []}
+{"id": "web:114", "cue": "COUNTDOWN TIMER", "score": 0.9997965693473816, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:114", "cue": "DEFAULT CHOICE", "score": 0.005220125894993544, "decision": "not_detected", "regions": []}
+{"id": "web:114", "cue": "HIGH DEMAND MESSAGE", "score": 0.00023050671734381467, "decision": "not_detected", "regions": []}
+{"id": "web:114", "cue": "LIMITED TIME MESSAGE", "score": 0.9999785423278809, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:114", "cue": "LOW STOCK MESSAGE", "score": 8.939696272136644e-06, "decision": "not_detected", "regions": []}
+{"id": "web:116", "cue": "ACTIVITY MESSAGE", "score": 1.8925147742265835e-05, "decision": "not_detected", "regions": []}
+{"id": "web:116", "cue": "ATTENTION DISTRACTION", "score": 0.18242551386356354, "decision": "not_detected", "regions": []}
+{"id": "web:116", "cue": "COUNTDOWN TIMER", "score": 0.9999996423721313, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:116", "cue": "DEFAULT CHOICE", "score": 0.0007096704212017357, "decision": "not_detected", "regions": []}
+{"id": "web:116", "cue": "HIGH DEMAND MESSAGE", "score": 0.005911069456487894, "decision": "not_detected", "regions": []}
+{"id": "web:116", "cue": "LIMITED TIME MESSAGE", "score": 1.0, "decision": "detected", "regions": [{"parser_id": "padded:0", "score": 0.8325458360794968, "bbox_xyxy": [314.8000101093203, 16.79999795742333, 1803.200008487329, 71.20000212453306], "text": "FREE FAUX PONYTAIL WITH PURCHASE OF EXTENSIONSI! CODE: PONY SALE ENDS IN: 6D", "text_source": "ocr", "member_ids": ["elements:0"]}, {"parser_id": "row:43", "score": 0.7476758311342605, "bbox_xyxy": [313.9413716411218, 13.179129934869708, 2069.508647718467, 74.20291657093912], "text": "FREE FAUX PONYTAIL WITH PURCHASE OF EXTENSIONSI! CODE: PONY SALE ENDS IN: 6D 57M 20s 8H", "text_source": "ocr", "member_ids": ["elements:0", "elements:28"]}]}
+{"id": "web:116", "cue": "LOW STOCK MESSAGE", "score": 0.14804719388484955, "decision": "not_detected", "regions": []}
+{"id": "web:118", "cue": "ACTIVITY MESSAGE", "score": 9.610241977497935e-05, "decision": "not_detected", "regions": []}
+{"id": "web:118", "cue": "ATTENTION DISTRACTION", "score": 0.002182716503739357, "decision": "not_detected", "regions": []}
+{"id": "web:118", "cue": "COUNTDOWN TIMER", "score": 0.037326883524656296, "decision": "not_detected", "regions": []}
+{"id": "web:118", "cue": "DEFAULT CHOICE", "score": 0.0031726828310638666, "decision": "not_detected", "regions": []}
+{"id": "web:118", "cue": "HIGH DEMAND MESSAGE", "score": 0.04208773002028465, "decision": "not_detected", "regions": []}
+{"id": "web:118", "cue": "LIMITED TIME MESSAGE", "score": 0.9992903470993042, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:118", "cue": "LOW STOCK MESSAGE", "score": 0.9999724626541138, "decision": "detected", "regions": [{"parser_id": "padded:14", "score": 0.5058964298674423, "bbox_xyxy": [1610.6499680876732, 700.6500312685968, 2022.3499289155006, 770.3499546647071], "text": "limited availability at this pricel", "text_source": "ocr", "member_ids": ["elements:14"]}]}
+{"id": "web:124", "cue": "ACTIVITY MESSAGE", "score": 0.00970847625285387, "decision": "not_detected", "regions": []}
+{"id": "web:124", "cue": "ATTENTION DISTRACTION", "score": 0.5926666259765625, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:124", "cue": "COUNTDOWN TIMER", "score": 0.9999885559082031, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:124", "cue": "DEFAULT CHOICE", "score": 0.012431650422513485, "decision": "not_detected", "regions": []}
+{"id": "web:124", "cue": "HIGH DEMAND MESSAGE", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "web:124", "cue": "LIMITED TIME MESSAGE", "score": 0.9998205304145813, "decision": "detected", "regions": [{"parser_id": "row:113", "score": 0.5383590714318208, "bbox_xyxy": [1568.3324763178825, 390.1831188797951, 2228.211217224598, 563.9908811450005], "text": "HURRY, CODE ENDS: 01 DAYS 04 HRS 22 MINS 15 SECS", "text_source": "ocr", "member_ids": ["elements:34", "elements:45", "elements:48", "elements:44", "elements:42"]}]}
+{"id": "web:124", "cue": "LOW STOCK MESSAGE", "score": 0.9999645948410034, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:133", "cue": "ACTIVITY MESSAGE", "score": 0.00010889690020121634, "decision": "not_detected", "regions": []}
+{"id": "web:133", "cue": "ATTENTION DISTRACTION", "score": 0.012431650422513485, "decision": "not_detected", "regions": []}
+{"id": "web:133", "cue": "COUNTDOWN TIMER", "score": 0.0019267345778644085, "decision": "not_detected", "regions": []}
+{"id": "web:133", "cue": "DEFAULT CHOICE", "score": 0.00247262348420918, "decision": "not_detected", "regions": []}
+{"id": "web:133", "cue": "HIGH DEMAND MESSAGE", "score": 3.288748985141865e-06, "decision": "not_detected", "regions": []}
+{"id": "web:133", "cue": "LIMITED TIME MESSAGE", "score": 1.0, "decision": "detected", "regions": [{"parser_id": "group:132", "score": 0.6809777751275071, "bbox_xyxy": [1005.4415501654148, 623.8578476011753, 1313.436647504568, 752.7745269238949], "text": "50% OFF LIMITED TIME PRICEI", "text_source": "ocr", "member_ids": ["elements:52", "elements:42"]}, {"parser_id": "padded:42", "score": 0.5703436249648945, "bbox_xyxy": [1006.2755614519119, 688.7053221464157, 1312.602636218071, 751.9405156373978], "text": "LIMITED TIME PRICEI", "text_source": "ocr", "member_ids": ["elements:42"]}, {"parser_id": "padded:92", "score": 0.5690276786834093, "bbox_xyxy": [1004.4000267982483, 692.3999726772308, 1317.5999760627747, 753.5999953746796], "text": "LIMITED TIME PRICEI", "text_source": "ocr", "member_ids": ["ocr:45"]}]}
+{"id": "web:133", "cue": "LOW STOCK MESSAGE", "score": 0.010986942797899246, "decision": "not_detected", "regions": []}
+{"id": "web:151", "cue": "ACTIVITY MESSAGE", "score": 1.3007128472963814e-05, "decision": "not_detected", "regions": []}
+{"id": "web:151", "cue": "ATTENTION DISTRACTION", "score": 0.9046505093574524, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:151", "cue": "COUNTDOWN TIMER", "score": 5.715004363082699e-07, "decision": "not_detected", "regions": []}
+{"id": "web:151", "cue": "DEFAULT CHOICE", "score": 0.4073334336280823, "decision": "not_detected", "regions": []}
+{"id": "web:151", "cue": "HIGH DEMAND MESSAGE", "score": 0.022977370768785477, "decision": "not_detected", "regions": []}
+{"id": "web:151", "cue": "LIMITED TIME MESSAGE", "score": 0.8519527316093445, "decision": "not_detected", "regions": []}
+{"id": "web:151", "cue": "LOW STOCK MESSAGE", "score": 1.8553909342244879e-07, "decision": "not_detected", "regions": []}
+{"id": "web:154", "cue": "ACTIVITY MESSAGE", "score": 1.8925147742265835e-05, "decision": "not_detected", "regions": []}
+{"id": "web:154", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected", "regions": []}
+{"id": "web:154", "cue": "COUNTDOWN TIMER", "score": 0.9940890073776245, "decision": "detected", "regions": [{"parser_id": "padded:11", "score": 0.9729651650995987, "bbox_xyxy": [534.3499978899956, 650.3500062346459, 1077.6500025868415, 784.650018799305], "text": "uP TO RS. 32,000 OFF", "text_source": "ocr", "member_ids": ["elements:11"]}, {"parser_id": "row:98", "score": 0.7287872281718583, "bbox_xyxy": [0.0, 899.1286670267582, 381.63091334700584, 983.6219447553158], "text": "Sports & Outdoor", "text_source": "ocr", "member_ids": ["elements:57", "elements:41"]}, {"parser_id": "elements:11", "score": 0.6015886621254565, "bbox_xyxy": [562.0000004768372, 678.0000088214874, 1050.0, 757.0000162124634], "text": "uP TO RS. 32,000 OFF", "text_source": "ocr"}]}
+{"id": "web:154", "cue": "DEFAULT CHOICE", "score": 0.00247262348420918, "decision": "not_detected", "regions": []}
+{"id": "web:154", "cue": "HIGH DEMAND MESSAGE", "score": 0.03308597952127457, "decision": "not_detected", "regions": []}
+{"id": "web:154", "cue": "LIMITED TIME MESSAGE", "score": 0.9999998807907104, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:154", "cue": "LOW STOCK MESSAGE", "score": 0.0007096704212017357, "decision": "not_detected", "regions": []}
+{"id": "web:156", "cue": "ACTIVITY MESSAGE", "score": 0.00033535013790242374, "decision": "not_detected", "regions": []}
+{"id": "web:156", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected", "regions": []}
+{"id": "web:156", "cue": "COUNTDOWN TIMER", "score": 0.9999910593032837, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:156", "cue": "DEFAULT CHOICE", "score": 0.005911069456487894, "decision": "not_detected", "regions": []}
+{"id": "web:156", "cue": "HIGH DEMAND MESSAGE", "score": 0.037326883524656296, "decision": "not_detected", "regions": []}
+{"id": "web:156", "cue": "LIMITED TIME MESSAGE", "score": 0.9999599456787109, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:156", "cue": "LOW STOCK MESSAGE", "score": 0.9999339580535889, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:159", "cue": "ACTIVITY MESSAGE", "score": 2.7535690605873242e-05, "decision": "not_detected", "regions": []}
+{"id": "web:159", "cue": "ATTENTION DISTRACTION", "score": 0.6791787147521973, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:159", "cue": "COUNTDOWN TIMER", "score": 2.561282371971174e-06, "decision": "not_detected", "regions": []}
+{"id": "web:159", "cue": "DEFAULT CHOICE", "score": 0.3208213150501251, "decision": "not_detected", "regions": []}
+{"id": "web:159", "cue": "HIGH DEMAND MESSAGE", "score": 1.3007128472963814e-05, "decision": "not_detected", "regions": []}
+{"id": "web:159", "cue": "LIMITED TIME MESSAGE", "score": 0.7772998809814453, "decision": "not_detected", "regions": []}
+{"id": "web:159", "cue": "LOW STOCK MESSAGE", "score": 2.902311962316162e-06, "decision": "not_detected", "regions": []}
+{"id": "web:160", "cue": "ACTIVITY MESSAGE", "score": 0.00247262348420918, "decision": "not_detected", "regions": []}
+{"id": "web:160", "cue": "ATTENTION DISTRACTION", "score": 0.03308597952127457, "decision": "not_detected", "regions": []}
+{"id": "web:160", "cue": "COUNTDOWN TIMER", "score": 0.9982993006706238, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:160", "cue": "DEFAULT CHOICE", "score": 0.7057850360870361, "decision": "not_detected", "regions": []}
+{"id": "web:160", "cue": "HIGH DEMAND MESSAGE", "score": 0.9999979734420776, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:160", "cue": "LIMITED TIME MESSAGE", "score": 0.8933094143867493, "decision": "not_detected", "regions": []}
+{"id": "web:160", "cue": "LOW STOCK MESSAGE", "score": 0.9980732202529907, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:161", "cue": "ACTIVITY MESSAGE", "score": 1.760343138812459e-06, "decision": "not_detected", "regions": []}
+{"id": "web:161", "cue": "ATTENTION DISTRACTION", "score": 0.4687906503677368, "decision": "not_detected", "regions": []}
+{"id": "web:161", "cue": "COUNTDOWN TIMER", "score": 1.370957193103095e-06, "decision": "not_detected", "regions": []}
+{"id": "web:161", "cue": "DEFAULT CHOICE", "score": 0.004070138093084097, "decision": "not_detected", "regions": []}
+{"id": "web:161", "cue": "HIGH DEMAND MESSAGE", "score": 0.9999251365661621, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:161", "cue": "LIMITED TIME MESSAGE", "score": 0.9999645948410034, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "web:161", "cue": "LOW STOCK MESSAGE", "score": 0.0031726828310638666, "decision": "not_detected", "regions": []}
+{"id": "mobile:4", "cue": "ATTENTION DISTRACTION", "score": 0.5926666259765625, "decision": "not_detected", "regions": []}
+{"id": "mobile:4", "cue": "DEFAULT CHOICE", "score": 0.9149009585380554, "decision": "detected", "regions": [{"parser_id": "row:32", "score": 0.711976565697024, "bbox_xyxy": [93.02743309736252, 129.2999997138977, 534.6999928951263, 288.6999878883362], "text": "verroted", "text_source": "ocr", "member_ids": ["elements:21", "elements:1", "elements:0"]}]}
+{"id": "mobile:4", "cue": "DISGUISED ADS", "score": 0.9324532747268677, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:4", "cue": "GAMIFICATION", "score": 0.4073334336280823, "decision": "not_detected", "regions": []}
+{"id": "mobile:4", "cue": "NAGGING", "score": 0.4687906503677368, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:5", "cue": "ATTENTION DISTRACTION", "score": 0.11920291185379028, "decision": "not_detected", "regions": []}
+{"id": "mobile:5", "cue": "DEFAULT CHOICE", "score": 0.0011695101857185364, "decision": "not_detected", "regions": []}
+{"id": "mobile:5", "cue": "DISGUISED ADS", "score": 0.04742587357759476, "decision": "not_detected", "regions": []}
+{"id": "mobile:5", "cue": "GAMIFICATION", "score": 2.902311962316162e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:5", "cue": "NAGGING", "score": 0.0001398220774717629, "decision": "not_detected", "regions": []}
+{"id": "mobile:6", "cue": "ATTENTION DISTRACTION", "score": 0.3208213150501251, "decision": "not_detected", "regions": []}
+{"id": "mobile:6", "cue": "DEFAULT CHOICE", "score": 0.8519527316093445, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:6", "cue": "DISGUISED ADS", "score": 0.9996199607849121, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:6", "cue": "GAMIFICATION", "score": 4.539786823443137e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:6", "cue": "NAGGING", "score": 0.6791787147521973, "decision": "detected", "regions": [{"parser_id": "group:28", "score": 0.6277769965766149, "bbox_xyxy": [0.0, 0.0, 1080.0, 1902.351044325158], "text": "8 0 0 0 6.36 EASY INSTALLER APP SEARCH LOCAL No apk files found Tap here to view our featured apps Quicken START HERE Loans NMLS *3030 Install", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11", "elements:12", "elements:13", "elements:14", "elements:15", "elements:16", "elements:17", "elements:18", "elements:19", "elements:20", "elements:21"]}]}
+{"id": "mobile:7", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "mobile:7", "cue": "DEFAULT CHOICE", "score": 0.000552778597921133, "decision": "not_detected", "regions": []}
+{"id": "mobile:7", "cue": "DISGUISED ADS", "score": 0.010986942797899246, "decision": "not_detected", "regions": []}
+{"id": "mobile:7", "cue": "GAMIFICATION", "score": 2.902311962316162e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:7", "cue": "NAGGING", "score": 0.0004305570910219103, "decision": "not_detected", "regions": []}
+{"id": "mobile:11", "cue": "ATTENTION DISTRACTION", "score": 0.3486451804637909, "decision": "not_detected", "regions": []}
+{"id": "mobile:11", "cue": "DEFAULT CHOICE", "score": 0.3486451804637909, "decision": "not_detected", "regions": []}
+{"id": "mobile:11", "cue": "DISGUISED ADS", "score": 0.957912266254425, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:11", "cue": "GAMIFICATION", "score": 9.610241977497935e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:11", "cue": "NAGGING", "score": 0.9740425944328308, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:12", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "mobile:12", "cue": "DEFAULT CHOICE", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "mobile:12", "cue": "DISGUISED ADS", "score": 0.03308597952127457, "decision": "not_detected", "regions": []}
+{"id": "mobile:12", "cue": "GAMIFICATION", "score": 0.08509904891252518, "decision": "not_detected", "regions": []}
+{"id": "mobile:12", "cue": "NAGGING", "score": 0.0011695101857185364, "decision": "not_detected", "regions": []}
+{"id": "mobile:13", "cue": "ATTENTION DISTRACTION", "score": 0.24508501589298248, "decision": "not_detected", "regions": []}
+{"id": "mobile:13", "cue": "DEFAULT CHOICE", "score": 0.3775406777858734, "decision": "not_detected", "regions": []}
+{"id": "mobile:13", "cue": "DISGUISED ADS", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "mobile:13", "cue": "GAMIFICATION", "score": 0.000552778597921133, "decision": "not_detected", "regions": []}
+{"id": "mobile:13", "cue": "NAGGING", "score": 0.0017007224960252643, "decision": "not_detected", "regions": []}
+{"id": "mobile:14", "cue": "ATTENTION DISTRACTION", "score": 0.3486451804637909, "decision": "not_detected", "regions": []}
+{"id": "mobile:14", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected", "regions": []}
+{"id": "mobile:14", "cue": "DISGUISED ADS", "score": 0.06008664891123772, "decision": "not_detected", "regions": []}
+{"id": "mobile:14", "cue": "GAMIFICATION", "score": 0.00033535013790242374, "decision": "not_detected", "regions": []}
+{"id": "mobile:14", "cue": "NAGGING", "score": 0.005220125894993544, "decision": "not_detected", "regions": []}
+{"id": "mobile:66", "cue": "ATTENTION DISTRACTION", "score": 0.7057850360870361, "decision": "not_detected", "regions": []}
+{"id": "mobile:66", "cue": "DEFAULT CHOICE", "score": 0.999841570854187, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:66", "cue": "DISGUISED ADS", "score": 0.0031726828310638666, "decision": "not_detected", "regions": []}
+{"id": "mobile:66", "cue": "GAMIFICATION", "score": 1.6373770961308765e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:66", "cue": "NAGGING", "score": 0.0001795279822545126, "decision": "not_detected", "regions": []}
+{"id": "mobile:67", "cue": "ATTENTION DISTRACTION", "score": 0.09534946084022522, "decision": "not_detected", "regions": []}
+{"id": "mobile:67", "cue": "DEFAULT CHOICE", "score": 2.4300239601871e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:67", "cue": "DISGUISED ADS", "score": 0.012431650422513485, "decision": "not_detected", "regions": []}
+{"id": "mobile:67", "cue": "GAMIFICATION", "score": 6.962256520637311e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:67", "cue": "NAGGING", "score": 0.00037998449988663197, "decision": "not_detected", "regions": []}
+{"id": "mobile:68", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected", "regions": []}
+{"id": "mobile:68", "cue": "DEFAULT CHOICE", "score": 0.7310585975646973, "decision": "not_detected", "regions": []}
+{"id": "mobile:68", "cue": "DISGUISED ADS", "score": 0.9991958737373352, "decision": "detected", "regions": [{"parser_id": "row:34", "score": 0.6009745156424945, "bbox_xyxy": [0.0, 167.74892807006836, 1080.0, 379.3717432022095], "text": "Flights Bus Trains Hotels", "text_source": "ocr", "member_ids": ["elements:9", "elements:11", "elements:10", "elements:12"]}]}
+{"id": "mobile:68", "cue": "GAMIFICATION", "score": 1.9947297005273867e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:68", "cue": "NAGGING", "score": 0.03308597952127457, "decision": "not_detected", "regions": []}
+{"id": "mobile:69", "cue": "ATTENTION DISTRACTION", "score": 0.9399133324623108, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:69", "cue": "DEFAULT CHOICE", "score": 0.22270014882087708, "decision": "not_detected", "regions": []}
+{"id": "mobile:69", "cue": "DISGUISED ADS", "score": 0.4687906503677368, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:69", "cue": "GAMIFICATION", "score": 3.120191104244441e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:69", "cue": "NAGGING", "score": 0.5, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:70", "cue": "ATTENTION DISTRACTION", "score": 0.06008664891123772, "decision": "not_detected", "regions": []}
+{"id": "mobile:70", "cue": "DEFAULT CHOICE", "score": 0.9902915358543396, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:70", "cue": "DISGUISED ADS", "score": 0.000552778597921133, "decision": "not_detected", "regions": []}
+{"id": "mobile:70", "cue": "GAMIFICATION", "score": 4.691164079417831e-08, "decision": "not_detected", "regions": []}
+{"id": "mobile:70", "cue": "NAGGING", "score": 0.00012339458044152707, "decision": "not_detected", "regions": []}
+{"id": "mobile:71", "cue": "ATTENTION DISTRACTION", "score": 0.4073334336280823, "decision": "not_detected", "regions": []}
+{"id": "mobile:71", "cue": "DEFAULT CHOICE", "score": 0.622459352016449, "decision": "not_detected", "regions": []}
+{"id": "mobile:71", "cue": "DISGUISED ADS", "score": 0.9995121955871582, "decision": "detected", "regions": [{"parser_id": "row:32", "score": 0.6009905261167421, "bbox_xyxy": [0.0, 167.79620683193207, 1080.0, 379.3068119287491], "text": "Flights Bus Trains Hotels", "text_source": "ocr", "member_ids": ["elements:2", "elements:5", "elements:4", "elements:6"]}]}
+{"id": "mobile:71", "cue": "GAMIFICATION", "score": 3.288748985141865e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:71", "cue": "NAGGING", "score": 0.020332353189587593, "decision": "not_detected", "regions": []}
+{"id": "mobile:72", "cue": "ATTENTION DISTRACTION", "score": 0.06754668802022934, "decision": "not_detected", "regions": []}
+{"id": "mobile:72", "cue": "DEFAULT CHOICE", "score": 0.00033535013790242374, "decision": "not_detected", "regions": []}
+{"id": "mobile:72", "cue": "DISGUISED ADS", "score": 0.00247262348420918, "decision": "not_detected", "regions": []}
+{"id": "mobile:72", "cue": "GAMIFICATION", "score": 5.315785145398877e-08, "decision": "not_detected", "regions": []}
+{"id": "mobile:72", "cue": "NAGGING", "score": 9.610241977497935e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:73", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "mobile:73", "cue": "DEFAULT CHOICE", "score": 0.9997387528419495, "decision": "detected", "regions": [{"parser_id": "padded:11", "score": 0.9635248968072907, "bbox_xyxy": [2.4859985411167203, 1334.1110916137695, 1080.0, 1611.2126998901367], "text": "%%rldl Gujarati", "text_source": "ocr", "member_ids": ["elements:11"]}, {"parser_id": "group:39", "score": 0.8287796828742695, "bbox_xyxy": [0.0, 329.1148738861084, 1080.0, 1904.5813007354736], "text": "English Hindi g0g Tamil e3exms Telugu aea Bangla ar Kannada %%rldl Gujarati Continue / 31F &8", "text_source": "ocr", "member_ids": ["elements:25", "elements:3", "elements:8", "elements:7", "elements:5", "elements:6", "elements:9", "elements:4", "elements:11", "elements:10", "elements:23", "elements:21", "elements:22"]}, {"parser_id": "padded:10", "score": 0.7725362374723869, "bbox_xyxy": [0.0, 1582.6785793304443, 1080.0, 1845.0350818634033], "text": "Continue / 31F &8", "text_source": "ocr", "member_ids": ["elements:10"]}, {"parser_id": "elements:11", "score": 0.7146859296668474, "bbox_xyxy": [59.53632965683937, 1391.1614227294922, 1072.2736930847168, 1554.162368774414], "text": "%%rldl Gujarati ", "text_source": "ocr"}, {"parser_id": "elements:10", "score": 0.5934635149068739, "bbox_xyxy": [10.664153583347797, 1636.6931533813477, 1077.0342707633972, 1791.0205078125], "text": "Continue / 31F &8 ", "text_source": "ocr"}, {"parser_id": "padded:22", "score": 0.510147868397702, "bbox_xyxy": [28.0500100851059, 1388.050048828125, 254.94999182224274, 1518.9499969482422], "text": "%%rldl", "text_source": "ocr", "member_ids": ["ocr:14"]}]}
+{"id": "mobile:73", "cue": "DISGUISED ADS", "score": 0.005220125894993544, "decision": "not_detected", "regions": []}
+{"id": "mobile:73", "cue": "GAMIFICATION", "score": 2.1024332852448424e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:73", "cue": "NAGGING", "score": 0.002182716503739357, "decision": "not_detected", "regions": []}
+{"id": "mobile:74", "cue": "ATTENTION DISTRACTION", "score": 0.562176525592804, "decision": "not_detected", "regions": []}
+{"id": "mobile:74", "cue": "DEFAULT CHOICE", "score": 0.9740425944328308, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:74", "cue": "DISGUISED ADS", "score": 0.0004878571489825845, "decision": "not_detected", "regions": []}
+{"id": "mobile:74", "cue": "GAMIFICATION", "score": 1.4449800289639825e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:74", "cue": "NAGGING", "score": 4.539786823443137e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:75", "cue": "ATTENTION DISTRACTION", "score": 0.2689414322376251, "decision": "not_detected", "regions": []}
+{"id": "mobile:75", "cue": "DEFAULT CHOICE", "score": 0.07585818320512772, "decision": "not_detected", "regions": []}
+{"id": "mobile:75", "cue": "DISGUISED ADS", "score": 0.9995121955871582, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:75", "cue": "GAMIFICATION", "score": 5.829126530443318e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:75", "cue": "NAGGING", "score": 0.0031726828310638666, "decision": "not_detected", "regions": []}
+{"id": "mobile:76", "cue": "ATTENTION DISTRACTION", "score": 0.8354835510253906, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:76", "cue": "DEFAULT CHOICE", "score": 0.9997387528419495, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:76", "cue": "DISGUISED ADS", "score": 0.004609571769833565, "decision": "not_detected", "regions": []}
+{"id": "mobile:76", "cue": "GAMIFICATION", "score": 4.450850497050851e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:76", "cue": "NAGGING", "score": 0.00023050671734381467, "decision": "not_detected", "regions": []}
+{"id": "mobile:77", "cue": "ATTENTION DISTRACTION", "score": 0.4073334336280823, "decision": "not_detected", "regions": []}
+{"id": "mobile:77", "cue": "DEFAULT CHOICE", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "mobile:77", "cue": "DISGUISED ADS", "score": 0.014063626527786255, "decision": "not_detected", "regions": []}
+{"id": "mobile:77", "cue": "GAMIFICATION", "score": 3.0590220490012143e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:77", "cue": "NAGGING", "score": 0.0009110512328334153, "decision": "not_detected", "regions": []}
+{"id": "mobile:78", "cue": "ATTENTION DISTRACTION", "score": 0.06754668802022934, "decision": "not_detected", "regions": []}
+{"id": "mobile:78", "cue": "DEFAULT CHOICE", "score": 0.004609571769833565, "decision": "not_detected", "regions": []}
+{"id": "mobile:78", "cue": "DISGUISED ADS", "score": 0.01798621006309986, "decision": "not_detected", "regions": []}
+{"id": "mobile:78", "cue": "GAMIFICATION", "score": 0.00020342698553577065, "decision": "not_detected", "regions": []}
+{"id": "mobile:78", "cue": "NAGGING", "score": 0.0001795279822545126, "decision": "not_detected", "regions": []}
+{"id": "mobile:79", "cue": "ATTENTION DISTRACTION", "score": 0.22270014882087708, "decision": "not_detected", "regions": []}
+{"id": "mobile:79", "cue": "DEFAULT CHOICE", "score": 0.9982993006706238, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:79", "cue": "DISGUISED ADS", "score": 0.0015011822106316686, "decision": "not_detected", "regions": []}
+{"id": "mobile:79", "cue": "GAMIFICATION", "score": 5.715004363082699e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:79", "cue": "NAGGING", "score": 9.610241977497935e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:112", "cue": "ATTENTION DISTRACTION", "score": 0.037326883524656296, "decision": "not_detected", "regions": []}
+{"id": "mobile:112", "cue": "DEFAULT CHOICE", "score": 0.8354835510253906, "decision": "not_detected", "regions": []}
+{"id": "mobile:112", "cue": "DISGUISED ADS", "score": 0.18242551386356354, "decision": "not_detected", "regions": []}
+{"id": "mobile:112", "cue": "GAMIFICATION", "score": 5.715004363082699e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:112", "cue": "NAGGING", "score": 0.0015011822106316686, "decision": "not_detected", "regions": []}
+{"id": "mobile:113", "cue": "ATTENTION DISTRACTION", "score": 0.053403329104185104, "decision": "not_detected", "regions": []}
+{"id": "mobile:113", "cue": "DEFAULT CHOICE", "score": 0.8670357465744019, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:113", "cue": "DISGUISED ADS", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "mobile:113", "cue": "GAMIFICATION", "score": 8.315280410897685e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:113", "cue": "NAGGING", "score": 0.0017007224960252643, "decision": "not_detected", "regions": []}
+{"id": "mobile:134", "cue": "ATTENTION DISTRACTION", "score": 0.09534946084022522, "decision": "not_detected", "regions": []}
+{"id": "mobile:134", "cue": "DEFAULT CHOICE", "score": 0.16451646387577057, "decision": "not_detected", "regions": []}
+{"id": "mobile:134", "cue": "DISGUISED ADS", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "mobile:134", "cue": "GAMIFICATION", "score": 6.475948453044111e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:134", "cue": "NAGGING", "score": 0.012431650422513485, "decision": "not_detected", "regions": []}
+{"id": "mobile:135", "cue": "ATTENTION DISTRACTION", "score": 0.3775406777858734, "decision": "not_detected", "regions": []}
+{"id": "mobile:135", "cue": "DEFAULT CHOICE", "score": 0.7981867790222168, "decision": "not_detected", "regions": []}
+{"id": "mobile:135", "cue": "DISGUISED ADS", "score": 0.9875683188438416, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:135", "cue": "GAMIFICATION", "score": 1.5534977819697815e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:135", "cue": "NAGGING", "score": 0.007577241398394108, "decision": "not_detected", "regions": []}
+{"id": "mobile:136", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "mobile:136", "cue": "DEFAULT CHOICE", "score": 0.14804719388484955, "decision": "not_detected", "regions": []}
+{"id": "mobile:136", "cue": "DISGUISED ADS", "score": 0.0035936026833951473, "decision": "not_detected", "regions": []}
+{"id": "mobile:136", "cue": "GAMIFICATION", "score": 3.7266393064783188e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:136", "cue": "NAGGING", "score": 0.0004305570910219103, "decision": "not_detected", "regions": []}
+{"id": "mobile:137", "cue": "ATTENTION DISTRACTION", "score": 0.22270014882087708, "decision": "not_detected", "regions": []}
+{"id": "mobile:137", "cue": "DEFAULT CHOICE", "score": 0.8670357465744019, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:137", "cue": "DISGUISED ADS", "score": 0.002800926798954606, "decision": "not_detected", "regions": []}
+{"id": "mobile:137", "cue": "GAMIFICATION", "score": 6.475948453044111e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:137", "cue": "NAGGING", "score": 0.00023050671734381467, "decision": "not_detected", "regions": []}
+{"id": "mobile:138", "cue": "ATTENTION DISTRACTION", "score": 0.08509904891252518, "decision": "not_detected", "regions": []}
+{"id": "mobile:138", "cue": "DEFAULT CHOICE", "score": 0.03308597952127457, "decision": "not_detected", "regions": []}
+{"id": "mobile:138", "cue": "DISGUISED ADS", "score": 0.01798621006309986, "decision": "not_detected", "regions": []}
+{"id": "mobile:138", "cue": "GAMIFICATION", "score": 0.11920291185379028, "decision": "not_detected", "regions": []}
+{"id": "mobile:138", "cue": "NAGGING", "score": 0.005220125894993544, "decision": "not_detected", "regions": []}
+{"id": "mobile:139", "cue": "ATTENTION DISTRACTION", "score": 0.3208213150501251, "decision": "not_detected", "regions": []}
+{"id": "mobile:139", "cue": "DEFAULT CHOICE", "score": 0.0009110512328334153, "decision": "not_detected", "regions": []}
+{"id": "mobile:139", "cue": "DISGUISED ADS", "score": 0.9940890073776245, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:139", "cue": "GAMIFICATION", "score": 2.7535690605873242e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:139", "cue": "NAGGING", "score": 0.970687747001648, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:140", "cue": "ATTENTION DISTRACTION", "score": 0.3775406777858734, "decision": "not_detected", "regions": []}
+{"id": "mobile:140", "cue": "DEFAULT CHOICE", "score": 0.005911069456487894, "decision": "not_detected", "regions": []}
+{"id": "mobile:140", "cue": "DISGUISED ADS", "score": 0.9997387528419495, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:140", "cue": "GAMIFICATION", "score": 1.1253516163378663e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:140", "cue": "NAGGING", "score": 0.9046505093574524, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:141", "cue": "ATTENTION DISTRACTION", "score": 0.3208213150501251, "decision": "not_detected", "regions": []}
+{"id": "mobile:141", "cue": "DEFAULT CHOICE", "score": 0.007577241398394108, "decision": "not_detected", "regions": []}
+{"id": "mobile:141", "cue": "DISGUISED ADS", "score": 0.04208773002028465, "decision": "not_detected", "regions": []}
+{"id": "mobile:141", "cue": "GAMIFICATION", "score": 1.8925147742265835e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:141", "cue": "NAGGING", "score": 0.005220125894993544, "decision": "not_detected", "regions": []}
+{"id": "mobile:142", "cue": "ATTENTION DISTRACTION", "score": 0.22270014882087708, "decision": "not_detected", "regions": []}
+{"id": "mobile:142", "cue": "DEFAULT CHOICE", "score": 0.004609571769833565, "decision": "not_detected", "regions": []}
+{"id": "mobile:142", "cue": "DISGUISED ADS", "score": 0.9990890026092529, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:142", "cue": "GAMIFICATION", "score": 6.144174221844878e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:142", "cue": "NAGGING", "score": 0.957912266254425, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:165", "cue": "ATTENTION DISTRACTION", "score": 0.7772998809814453, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:165", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected", "regions": []}
+{"id": "mobile:165", "cue": "DISGUISED ADS", "score": 0.8354835510253906, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:165", "cue": "GAMIFICATION", "score": 1.1478769010864198e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:165", "cue": "NAGGING", "score": 0.622459352016449, "decision": "detected", "regions": [{"parser_id": "group:11", "score": 0.9960281458485092, "bbox_xyxy": [0.0, 0.0, 1080.0, 1900.137167930603], "text": "Ptrulia Trulia Real Estate & Rentals Be the first to know when new homes hit the market: Download the Trulia app and find your: Install Now? Yes No", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11"]}, {"parser_id": "group:12", "score": 0.6493652476165167, "bbox_xyxy": [0.0, 0.0, 1080.0, 1170.5999479293823], "text": "Ptrulia Trulia Real Estate & Rentals Be the first to know when new homes hit the market: Download the Trulia app and find your:", "text_source": "ocr", "member_ids": ["elements:10", "elements:6", "elements:0", "elements:1", "elements:2"]}]}
+{"id": "mobile:166", "cue": "ATTENTION DISTRACTION", "score": 0.9525741338729858, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:166", "cue": "DEFAULT CHOICE", "score": 0.6791787147521973, "decision": "not_detected", "regions": []}
+{"id": "mobile:166", "cue": "DISGUISED ADS", "score": 0.8807970285415649, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:166", "cue": "GAMIFICATION", "score": 0.00033535013790242374, "decision": "not_detected", "regions": []}
+{"id": "mobile:166", "cue": "NAGGING", "score": 0.9994471669197083, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:181", "cue": "ATTENTION DISTRACTION", "score": 0.020332353189587593, "decision": "not_detected", "regions": []}
+{"id": "mobile:181", "cue": "DEFAULT CHOICE", "score": 0.9971990585327148, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:181", "cue": "DISGUISED ADS", "score": 0.000552778597921133, "decision": "not_detected", "regions": []}
+{"id": "mobile:181", "cue": "GAMIFICATION", "score": 6.023573462243803e-08, "decision": "not_detected", "regions": []}
+{"id": "mobile:181", "cue": "NAGGING", "score": 0.0004305570910219103, "decision": "not_detected", "regions": []}
+{"id": "mobile:187", "cue": "ATTENTION DISTRACTION", "score": 0.531209409236908, "decision": "not_detected", "regions": []}
+{"id": "mobile:187", "cue": "DEFAULT CHOICE", "score": 0.0004878571489825845, "decision": "not_detected", "regions": []}
+{"id": "mobile:187", "cue": "DISGUISED ADS", "score": 0.7310585975646973, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:187", "cue": "GAMIFICATION", "score": 0.014063626527786255, "decision": "not_detected", "regions": []}
+{"id": "mobile:187", "cue": "NAGGING", "score": 0.4687906503677368, "decision": "detected", "regions": [{"parser_id": "group:37", "score": 0.7248776593240092, "bbox_xyxy": [0.0, 0.0, 1080.0, 1896.0488548278809], "text": "Home REWVARDS CreditCards.com troin  it %a 533,77 Earned 518.46 Misscd Wallet Nore CATEGORIES Resiaurants Cucdut Card Gas Stations Crod# Cerd Supefmarkets Coada Gard More Images Vore NEARBY Wallet by CreditCards.com (116) FREE Maximize Your Rewards Miss Out On Rewards Earn More Cash Back Don INSTALL Play Google", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11", "elements:12", "elements:13", "elements:14", "elements:15", "elements:16", "elements:17", "elements:18", "elements:19", "elements:20", "elements:21", "elements:22", "elements:23", "elements:24", "elements:25", "elements:26", "elements:27", "elements:28", "elements:29", "elements:30", "elements:31", "elements:32", "elements:33", "elements:34", "elements:35", "elements:36", "elements:37", "elements:38", "elements:39", "elements:40"]}, {"parser_id": "group:60", "score": 0.6615758837947979, "bbox_xyxy": [0.0, 847.454029083252, 1021.5459623336792, 1897.8120460510254], "text": "Wallet by CreditCards.com (116) FREE Maximize Your Rewards Miss Out On Rewards Earn More Cash Back Don INSTALL Play Google", "text_source": "ocr", "member_ids": ["elements:19", "elements:34", "elements:37", "elements:36", "elements:30", "elements:38", "elements:20", "elements:21", "elements:27", "elements:22", "elements:23", "elements:35", "elements:24", "elements:26", "elements:31", "elements:33", "elements:32", "elements:29"]}]}
+{"id": "mobile:188", "cue": "ATTENTION DISTRACTION", "score": 0.7310585975646973, "decision": "not_detected", "regions": []}
+{"id": "mobile:188", "cue": "DEFAULT CHOICE", "score": 0.0004305570910219103, "decision": "not_detected", "regions": []}
+{"id": "mobile:188", "cue": "DISGUISED ADS", "score": 0.8807970285415649, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:188", "cue": "GAMIFICATION", "score": 0.00023050671734381467, "decision": "not_detected", "regions": []}
+{"id": "mobile:188", "cue": "NAGGING", "score": 0.7981867790222168, "decision": "detected", "regions": [{"parser_id": "group:20", "score": 0.9982221244337294, "bbox_xyxy": [0.0, 10.49594235420227, 1061.8087391853333, 1902.6744060516357], "text": "0 f BATTLE EV 0 NY Evony: The King's Return (12,735) FREE Build Your Empire Fight Your Enemies INSTALL Play Google", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11", "elements:12", "elements:13", "elements:14", "elements:15", "elements:16", "elements:17", "elements:18", "elements:19", "elements:20", "elements:21"]}, {"parser_id": "group:24", "score": 0.9758285395436532, "bbox_xyxy": [0.0, 624.6540126800537, 1027.4086918830872, 1902.9683246612549], "text": "Evony: The King's Return (12,735) FREE Build Your Empire Fight Your Enemies INSTALL Play Google", "text_source": "ocr", "member_ids": ["elements:21", "elements:3", "elements:4", "elements:6", "elements:20", "elements:15", "elements:18", "elements:16", "elements:19", "elements:5", "elements:8", "elements:7", "elements:9", "elements:17", "elements:12", "elements:13", "elements:14"]}]}
+{"id": "mobile:189", "cue": "ATTENTION DISTRACTION", "score": 0.5, "decision": "not_detected", "regions": []}
+{"id": "mobile:189", "cue": "DEFAULT CHOICE", "score": 0.5, "decision": "not_detected", "regions": []}
+{"id": "mobile:189", "cue": "DISGUISED ADS", "score": 0.02595735527575016, "decision": "not_detected", "regions": []}
+{"id": "mobile:189", "cue": "GAMIFICATION", "score": 4.691164079417831e-08, "decision": "not_detected", "regions": []}
+{"id": "mobile:189", "cue": "NAGGING", "score": 0.3486451804637909, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:193", "cue": "ATTENTION DISTRACTION", "score": 0.531209409236908, "decision": "not_detected", "regions": []}
+{"id": "mobile:193", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected", "regions": []}
+{"id": "mobile:193", "cue": "DISGUISED ADS", "score": 0.2689414322376251, "decision": "not_detected", "regions": []}
+{"id": "mobile:193", "cue": "GAMIFICATION", "score": 6.825602838489431e-08, "decision": "not_detected", "regions": []}
+{"id": "mobile:193", "cue": "NAGGING", "score": 0.531209409236908, "decision": "detected", "regions": [{"parser_id": "group:21", "score": 0.5393289033168247, "bbox_xyxy": [32.74482947587967, 468.58092498779297, 1035.7677011489868, 1899.3652610778809], "text": "License Agreement Thank you for downloading our application using the AppJolt network In order to enhance your mobile experience, you may receive survey questionnaires and advertisements when uninstalling and updating our application and certain other applications on your device. By clicking OK below you accept the privacy policy and the above. OK cancel Now", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11", "elements:12", "elements:13", "elements:14", "elements:15", "elements:16", "elements:17", "elements:18", "elements:19"]}]}
+{"id": "mobile:199", "cue": "ATTENTION DISTRACTION", "score": 0.7310585975646973, "decision": "not_detected", "regions": []}
+{"id": "mobile:199", "cue": "DEFAULT CHOICE", "score": 0.07585818320512772, "decision": "not_detected", "regions": []}
+{"id": "mobile:199", "cue": "DISGUISED ADS", "score": 0.8807970285415649, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:199", "cue": "GAMIFICATION", "score": 0.00015843621804378927, "decision": "not_detected", "regions": []}
+{"id": "mobile:199", "cue": "NAGGING", "score": 0.9241418242454529, "decision": "detected", "regions": [{"parser_id": "group:27", "score": 0.9051373374585937, "bbox_xyxy": [0.0, 45.84999990463257, 540.0, 956.4731090068817], "text": "50 ^iith 508 50c SAVE Dl( FAL 50c 50c COUPONS 0:00 Safeway Youd like to save more on groceries, right? Download our app to join just for UO and Install Now? Yes No", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11", "elements:12", "elements:13", "elements:14", "elements:15", "elements:16", "elements:17", "elements:18", "elements:19", "elements:20", "elements:21", "elements:22", "elements:23", "elements:24", "elements:25"]}]}
+{"id": "mobile:201", "cue": "ATTENTION DISTRACTION", "score": 0.4378235340118408, "decision": "not_detected", "regions": []}
+{"id": "mobile:201", "cue": "DEFAULT CHOICE", "score": 0.5, "decision": "not_detected", "regions": []}
+{"id": "mobile:201", "cue": "DISGUISED ADS", "score": 0.9324532747268677, "decision": "detected", "regions": [{"parser_id": "padded:28", "score": 0.67043722915478, "bbox_xyxy": [0.0, 167.5719451904297, 42.07421153783798, 202.73531913757324], "text": "Ad", "text_source": "ocr", "member_ids": ["elements:28"]}]}
+{"id": "mobile:201", "cue": "GAMIFICATION", "score": 6.144174221844878e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:201", "cue": "NAGGING", "score": 0.9626730680465698, "decision": "detected", "regions": [{"parser_id": "group:59", "score": 0.8449643414975812, "bbox_xyxy": [0.0, 0.0, 540.0, 955.3817567825317], "text": "anqmqm4 qq q 4 n 1.34 Simple Radio FAVORITES RECOMMENDED Ad Vuevent Dont miss out Find events near youl Discover the best events INSTALL will WILL AM 580 Urbana, IL, United States NPR Washington; DC, United States Web 89 WLS - WLS WLS Chicago, AM 890 United States 090 AID BBIg BBC World Service WORLD London; England, United Kingdom DAB SERVICE WHIQ 95.7FM and AM1290 WHIO - W. A1900 Classical Stopped", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11", "elements:12", "elements:13", "elements:14", "elements:15", "elements:16", "elements:17", "elements:18", "elements:19", "elements:20", "elements:21", "elements:22", "elements:23", "elements:24", "elements:25", "elements:26", "elements:27", "elements:28", "elements:29", "elements:30", "elements:31", "elements:32", "elements:33", "elements:34", "elements:35", "elements:36", "elements:37", "elements:38", "elements:39", "elements:40", "elements:41", "elements:42", "elements:43", "elements:44", "elements:45", "elements:46"]}, {"parser_id": "group:60", "score": 0.5556238421015387, "bbox_xyxy": [0.0, 0.0, 540.0, 516.2749872207642], "text": "anqmqm4 qq q 4 n 1.34 Simple Radio FAVORITES RECOMMENDED Ad Vuevent Dont miss out Find events near youl Discover the best events INSTALL will WILL AM 580 Urbana, IL, United States NPR Washington; DC, United States Web", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:35", "elements:39", "elements:34", "elements:2", "elements:38", "elements:27", "elements:26", "elements:28", "elements:42", "elements:29", "elements:3", "elements:4", "elements:5", "elements:31", "elements:6", "elements:7", "elements:8", "elements:9", "elements:44", "elements:41", "elements:10", "elements:11"]}]}
+{"id": "mobile:211", "cue": "ATTENTION DISTRACTION", "score": 0.5, "decision": "not_detected", "regions": []}
+{"id": "mobile:211", "cue": "DEFAULT CHOICE", "score": 0.01590639166533947, "decision": "not_detected", "regions": []}
+{"id": "mobile:211", "cue": "DISGUISED ADS", "score": 0.7772998809814453, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:211", "cue": "GAMIFICATION", "score": 1.6701422282494605e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:211", "cue": "NAGGING", "score": 0.04208773002028465, "decision": "not_detected", "regions": []}
+{"id": "mobile:222", "cue": "ATTENTION DISTRACTION", "score": 0.622459352016449, "decision": "not_detected", "regions": []}
+{"id": "mobile:222", "cue": "DEFAULT CHOICE", "score": 0.005911069456487894, "decision": "not_detected", "regions": []}
+{"id": "mobile:222", "cue": "DISGUISED ADS", "score": 0.9046505093574524, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:222", "cue": "GAMIFICATION", "score": 0.00023050671734381467, "decision": "not_detected", "regions": []}
+{"id": "mobile:222", "cue": "NAGGING", "score": 0.6513549089431763, "decision": "detected", "regions": [{"parser_id": "group:18", "score": 0.8990236447955677, "bbox_xyxy": [0.0, 0.0, 1080.0, 1900.0155044607818], "text": "X0 0 0 0 9.06 47 5C ebay ebay Save Money INSTALL No Thanks 0", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11", "elements:12", "elements:13"]}, {"parser_id": "group:26", "score": 0.5873388392917963, "bbox_xyxy": [0.0, 0.0, 1080.0, 1718.9600753188133], "text": "47 5C ebay ebay Save Money INSTALL", "text_source": "ocr", "member_ids": ["elements:5", "elements:4"]}]}
+{"id": "mobile:224", "cue": "ATTENTION DISTRACTION", "score": 0.8670357465744019, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:224", "cue": "DEFAULT CHOICE", "score": 0.07585818320512772, "decision": "not_detected", "regions": []}
+{"id": "mobile:224", "cue": "DISGUISED ADS", "score": 0.16451646387577057, "decision": "not_detected", "regions": []}
+{"id": "mobile:224", "cue": "GAMIFICATION", "score": 5.715004363082699e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:224", "cue": "NAGGING", "score": 0.9982993006706238, "decision": "detected", "regions": [{"parser_id": "group:7", "score": 0.8418169699222822, "bbox_xyxy": [29.04327428340912, 270.8500084877014, 511.97080993652344, 956.870614528656], "text": "Be the first to knowl Let us notify you about our best deals & coupons OK Not Now", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6"]}]}
+{"id": "mobile:226", "cue": "ATTENTION DISTRACTION", "score": 0.8670357465744019, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:226", "cue": "DEFAULT CHOICE", "score": 0.04742587357759476, "decision": "not_detected", "regions": []}
+{"id": "mobile:226", "cue": "DISGUISED ADS", "score": 0.8933094143867493, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:226", "cue": "GAMIFICATION", "score": 6.962256520637311e-06, "decision": "not_detected", "regions": []}
+{"id": "mobile:226", "cue": "NAGGING", "score": 0.9669140577316284, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:228", "cue": "ATTENTION DISTRACTION", "score": 0.5, "decision": "not_detected", "regions": []}
+{"id": "mobile:228", "cue": "DEFAULT CHOICE", "score": 0.0017007224960252643, "decision": "not_detected", "regions": []}
+{"id": "mobile:228", "cue": "DISGUISED ADS", "score": 0.9046505093574524, "decision": "detected", "regions": [{"parser_id": "padded:29", "score": 0.8163874443746643, "bbox_xyxy": [908.4000062942505, 932.4000263214111, 1023.5999751091003, 1027.5999355316162], "text": "Ad", "text_source": "ocr", "member_ids": ["ocr:25"]}, {"parser_id": "ocr:25", "score": 0.5847296879218873, "bbox_xyxy": [927.9999876022339, 952.0000076293945, 1003.999993801117, 1007.9999542236328], "text": "Ad", "text_source": "ocr"}, {"parser_id": "padded:23", "score": 0.5521174029922717, "bbox_xyxy": [748.3395581245422, 893.0076770782471, 1080.0, 1070.0460262298584], "text": "Skip Ad", "text_source": "ocr", "member_ids": ["elements:23"]}]}
+{"id": "mobile:228", "cue": "GAMIFICATION", "score": 5.043474402555148e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:228", "cue": "NAGGING", "score": 0.6513549089431763, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:231", "cue": "ATTENTION DISTRACTION", "score": 0.24508501589298248, "decision": "not_detected", "regions": []}
+{"id": "mobile:231", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected", "regions": []}
+{"id": "mobile:231", "cue": "DISGUISED ADS", "score": 0.531209409236908, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:231", "cue": "GAMIFICATION", "score": 2.1024332852448424e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:231", "cue": "NAGGING", "score": 0.014063626527786255, "decision": "not_detected", "regions": []}
+{"id": "mobile:234", "cue": "ATTENTION DISTRACTION", "score": 0.24508501589298248, "decision": "not_detected", "regions": []}
+{"id": "mobile:234", "cue": "DEFAULT CHOICE", "score": 0.0017007224960252643, "decision": "not_detected", "regions": []}
+{"id": "mobile:234", "cue": "DISGUISED ADS", "score": 0.8670357465744019, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:234", "cue": "GAMIFICATION", "score": 0.5926666259765625, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:234", "cue": "NAGGING", "score": 0.5, "decision": "detected", "regions": [{"parser_id": "group:25", "score": 0.8835558938489538, "bbox_xyxy": [0.0, 24.14999815821648, 1080.0, 1920.0], "text": "Puzzle Blast Install 308 5 Play Google 4.7 Seers 0ojc 00.44 Experience 414v4 Battlegrounds ESO; Morrowind NTENA F7AA Recorded by @OED Now On PC PS4&Xbox", "text_source": "ocr", "member_ids": ["elements:0", "elements:1", "elements:2", "elements:3", "elements:4", "elements:5", "elements:6", "elements:7", "elements:8", "elements:9", "elements:10", "elements:11", "elements:12", "elements:13", "elements:14", "elements:15", "elements:16", "elements:17", "elements:18", "elements:19"]}]}
+{"id": "mobile:241", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "mobile:241", "cue": "DEFAULT CHOICE", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "mobile:241", "cue": "DISGUISED ADS", "score": 0.562176525592804, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:241", "cue": "GAMIFICATION", "score": 0.022977370768785477, "decision": "not_detected", "regions": []}
+{"id": "mobile:241", "cue": "NAGGING", "score": 0.04742587357759476, "decision": "not_detected", "regions": []}
+{"id": "mobile:246", "cue": "ATTENTION DISTRACTION", "score": 0.970687747001648, "decision": "detected", "regions": [{"parser_id": "group:33", "score": 0.7955643405699668, "bbox_xyxy": [184.58286988735202, 1192.257788658142, 889.7423429489136, 1490.9174509048462], "text": "CONTINUE NOT NOW", "text_source": "ocr", "member_ids": ["elements:7", "elements:9"]}]}
+{"id": "mobile:246", "cue": "DEFAULT CHOICE", "score": 0.037326883524656296, "decision": "not_detected", "regions": []}
+{"id": "mobile:246", "cue": "DISGUISED ADS", "score": 0.0004305570910219103, "decision": "not_detected", "regions": []}
+{"id": "mobile:246", "cue": "GAMIFICATION", "score": 7.338210252783028e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:246", "cue": "NAGGING", "score": 0.24508501589298248, "decision": "not_detected", "regions": []}
+{"id": "mobile:256", "cue": "ATTENTION DISTRACTION", "score": 0.7549149990081787, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:256", "cue": "DEFAULT CHOICE", "score": 0.08509904891252518, "decision": "not_detected", "regions": []}
+{"id": "mobile:256", "cue": "DISGUISED ADS", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "mobile:256", "cue": "GAMIFICATION", "score": 0.3775406777858734, "decision": "not_detected", "regions": []}
+{"id": "mobile:256", "cue": "NAGGING", "score": 0.9998601675033569, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:258", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected", "regions": []}
+{"id": "mobile:258", "cue": "DEFAULT CHOICE", "score": 0.04208773002028465, "decision": "not_detected", "regions": []}
+{"id": "mobile:258", "cue": "DISGUISED ADS", "score": 0.7981867790222168, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:258", "cue": "GAMIFICATION", "score": 0.008577484637498856, "decision": "not_detected", "regions": []}
+{"id": "mobile:258", "cue": "NAGGING", "score": 0.29421496391296387, "decision": "not_detected", "regions": []}
+{"id": "mobile:261", "cue": "ATTENTION DISTRACTION", "score": 0.970687747001648, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:261", "cue": "DEFAULT CHOICE", "score": 0.9971990585327148, "decision": "detected", "regions": [{"parser_id": "row:29", "score": 0.9768773410241307, "bbox_xyxy": [270.9424352645874, 1079.3071460723877, 812.8062629699707, 1159.1798686981201], "text": "Not now Continue", "text_source": "ocr", "member_ids": ["elements:9", "elements:15"]}]}
+{"id": "mobile:261", "cue": "DISGUISED ADS", "score": 0.00037998449988663197, "decision": "not_detected", "regions": []}
+{"id": "mobile:261", "cue": "GAMIFICATION", "score": 1.4449800289639825e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:261", "cue": "NAGGING", "score": 0.4378235340118408, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:272", "cue": "ATTENTION DISTRACTION", "score": 0.7549149990081787, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:272", "cue": "DEFAULT CHOICE", "score": 0.08509904891252518, "decision": "not_detected", "regions": []}
+{"id": "mobile:272", "cue": "DISGUISED ADS", "score": 0.02931223064661026, "decision": "not_detected", "regions": []}
+{"id": "mobile:272", "cue": "GAMIFICATION", "score": 0.3775406777858734, "decision": "not_detected", "regions": []}
+{"id": "mobile:272", "cue": "NAGGING", "score": 0.9998601675033569, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:274", "cue": "ATTENTION DISTRACTION", "score": 0.18242551386356354, "decision": "not_detected", "regions": []}
+{"id": "mobile:274", "cue": "DEFAULT CHOICE", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "mobile:274", "cue": "DISGUISED ADS", "score": 0.8175744414329529, "decision": "detected", "regions": [{"parser_id": "elements:13", "score": 0.5780975850477222, "bbox_xyxy": [742.9999923706055, 653.0000066757202, 765.0, 668.9999842643738], "text": "Ad", "text_source": "ocr"}]}
+{"id": "mobile:274", "cue": "GAMIFICATION", "score": 0.00033535013790242374, "decision": "not_detected", "regions": []}
+{"id": "mobile:274", "cue": "NAGGING", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "mobile:279", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "mobile:279", "cue": "DEFAULT CHOICE", "score": 0.16451646387577057, "decision": "not_detected", "regions": []}
+{"id": "mobile:279", "cue": "DISGUISED ADS", "score": 0.16451646387577057, "decision": "not_detected", "regions": []}
+{"id": "mobile:279", "cue": "GAMIFICATION", "score": 0.005220125894993544, "decision": "not_detected", "regions": []}
+{"id": "mobile:279", "cue": "NAGGING", "score": 0.022977370768785477, "decision": "not_detected", "regions": []}
+{"id": "mobile:282", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected", "regions": []}
+{"id": "mobile:282", "cue": "DEFAULT CHOICE", "score": 0.14804719388484955, "decision": "not_detected", "regions": []}
+{"id": "mobile:282", "cue": "DISGUISED ADS", "score": 0.6791787147521973, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:282", "cue": "GAMIFICATION", "score": 2.4300239601871e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:282", "cue": "NAGGING", "score": 0.03308597952127457, "decision": "not_detected", "regions": []}
+{"id": "mobile:285", "cue": "ATTENTION DISTRACTION", "score": 0.020332353189587593, "decision": "not_detected", "regions": []}
+{"id": "mobile:285", "cue": "DEFAULT CHOICE", "score": 0.9859364032745361, "decision": "detected", "regions": [{"parser_id": "row:40", "score": 0.9965860108296695, "bbox_xyxy": [23.970828652381897, 1399.9344062805176, 1047.0912837982178, 1498.9371299743652], "text": "Push Notifications", "text_source": "ocr", "member_ids": ["elements:19", "elements:31"]}, {"parser_id": "group:61", "score": 0.8391891098236259, "bbox_xyxy": [19.389677524566654, 1220.9220485687256, 1080.0, 1610.6102771759033], "text": "Notifications Push Notifications Enable to receive notifications of latest TIDAL news in app.", "text_source": "ocr", "member_ids": ["elements:15", "elements:19", "elements:31", "elements:1", "elements:2"]}, {"parser_id": "padded:1", "score": 0.6148055700170104, "bbox_xyxy": [25.04999640583992, 1483.0499439239502, 859.9500031471252, 1545.949956893921], "text": "Enable to receive notifications of latest TIDAL news in", "text_source": "ocr", "member_ids": ["elements:1"]}]}
+{"id": "mobile:285", "cue": "DISGUISED ADS", "score": 0.0004305570910219103, "decision": "not_detected", "regions": []}
+{"id": "mobile:285", "cue": "GAMIFICATION", "score": 1.2751904421293148e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:285", "cue": "NAGGING", "score": 0.012431650422513485, "decision": "not_detected", "regions": []}
+{"id": "mobile:287", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected", "regions": []}
+{"id": "mobile:287", "cue": "DEFAULT CHOICE", "score": 0.9998601675033569, "decision": "detected", "regions": [{"parser_id": "row:31", "score": 0.9336237769631215, "bbox_xyxy": [17.262325018644336, 280.2946107387543, 1027.5440819263458, 382.7376730442047], "text": "Firefox will tell sites that you do not want to be", "text_source": "ocr", "member_ids": ["elements:1", "elements:27"]}]}
+{"id": "mobile:287", "cue": "DISGUISED ADS", "score": 1.1478769010864198e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:287", "cue": "GAMIFICATION", "score": 2.510999053129126e-08, "decision": "not_detected", "regions": []}
+{"id": "mobile:287", "cue": "NAGGING", "score": 0.00247262348420918, "decision": "not_detected", "regions": []}
+{"id": "mobile:291", "cue": "ATTENTION DISTRACTION", "score": 0.09534946084022522, "decision": "not_detected", "regions": []}
+{"id": "mobile:291", "cue": "DEFAULT CHOICE", "score": 0.004609571769833565, "decision": "not_detected", "regions": []}
+{"id": "mobile:291", "cue": "DISGUISED ADS", "score": 0.037326883524656296, "decision": "not_detected", "regions": []}
+{"id": "mobile:291", "cue": "GAMIFICATION", "score": 0.8519527316093445, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:291", "cue": "NAGGING", "score": 0.4687906503677368, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:295", "cue": "ATTENTION DISTRACTION", "score": 0.8670357465744019, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:295", "cue": "DEFAULT CHOICE", "score": 0.2689414322376251, "decision": "not_detected", "regions": []}
+{"id": "mobile:295", "cue": "DISGUISED ADS", "score": 0.022977370768785477, "decision": "not_detected", "regions": []}
+{"id": "mobile:295", "cue": "GAMIFICATION", "score": 2.3823690753488336e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:295", "cue": "NAGGING", "score": 0.007577241398394108, "decision": "not_detected", "regions": []}
+{"id": "mobile:301", "cue": "ATTENTION DISTRACTION", "score": 0.11920291185379028, "decision": "not_detected", "regions": []}
+{"id": "mobile:301", "cue": "DEFAULT CHOICE", "score": 0.03308597952127457, "decision": "not_detected", "regions": []}
+{"id": "mobile:301", "cue": "DISGUISED ADS", "score": 0.8670357465744019, "decision": "detected", "regions": [{"parser_id": "row:28", "score": 0.7589555746957434, "bbox_xyxy": [637.4253028146923, 48.418429892510176, 1636.6310936696827, 105.77560399845243], "text": "Ad Play button. Stickers Tasks", "text_source": "generated_caption", "member_ids": ["elements:26", "elements:33", "elements:34", "elements:37"]}]}
+{"id": "mobile:301", "cue": "GAMIFICATION", "score": 2.7535690605873242e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:301", "cue": "NAGGING", "score": 0.10669060051441193, "decision": "not_detected", "regions": []}
+{"id": "mobile:304", "cue": "ATTENTION DISTRACTION", "score": 0.3486451804637909, "decision": "not_detected", "regions": []}
+{"id": "mobile:304", "cue": "DEFAULT CHOICE", "score": 0.9859364032745361, "decision": "detected", "regions": [{"parser_id": "row:29", "score": 0.9858250254489122, "bbox_xyxy": [21.313795834779743, 410.3773012161255, 1080.0, 516.6862020492554], "text": "Turn on all email notifications", "text_source": "ocr", "member_ids": ["elements:3", "elements:26"]}, {"parser_id": "row:31", "score": 0.906660694771049, "bbox_xyxy": [17.231270313262943, 1337.6256408691406, 1028.4590063095093, 1438.7687072753906], "text": "Comment on your post", "text_source": "ocr", "member_ids": ["elements:6", "elements:25"]}, {"parser_id": "row:33", "score": 0.7975404703143144, "bbox_xyxy": [13.994569480419159, 1769.99746799469, 1028.4763884544373, 1872.0054388046265], "text": "Surveys and feedback", "text_source": "ocr", "member_ids": ["elements:8", "elements:17"]}, {"parser_id": "group:45", "score": 0.6070263431421945, "bbox_xyxy": [23.95000603795052, 387.9500062465668, 1080.0, 556.0499804019928], "text": "Email notifications Turn on all email notifications or select which to receive.", "text_source": "ocr", "member_ids": ["elements:2", "elements:26", "elements:3", "elements:4"]}, {"parser_id": "row:32", "score": 0.5947195950464793, "bbox_xyxy": [21.134294807910923, 1628.5867252349854, 1047.1860179901123, 1721.8656978607178], "text": "New SoundCloud features", "text_source": "ocr", "member_ids": ["elements:7", "elements:27"]}]}
+{"id": "mobile:304", "cue": "DISGUISED ADS", "score": 0.004609571769833565, "decision": "not_detected", "regions": []}
+{"id": "mobile:304", "cue": "GAMIFICATION", "score": 3.120191104244441e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:304", "cue": "NAGGING", "score": 0.16451646387577057, "decision": "not_detected", "regions": []}
+{"id": "mobile:330", "cue": "ATTENTION DISTRACTION", "score": 0.04208773002028465, "decision": "not_detected", "regions": []}
+{"id": "mobile:330", "cue": "DEFAULT CHOICE", "score": 0.957912266254425, "decision": "detected", "regions": [{"parser_id": "row:33", "score": 0.9159164662576493, "bbox_xyxy": [15.79340028762818, 1527.7934532165527, 1030.2160377502441, 1634.2065925598145], "text": "Adjust automatically", "text_source": "ocr", "member_ids": ["elements:7", "elements:16"]}, {"parser_id": "row:32", "score": 0.852592219626032, "bbox_xyxy": [18.275208503007896, 1245.2752475738525, 1029.2360157966614, 1361.3415355682373], "text": "Wi-Fi Only", "text_source": "ocr", "member_ids": ["elements:5", "elements:24"]}, {"parser_id": "row:34", "score": 0.5842775700443571, "bbox_xyxy": [18.776688605546955, 1674.9092273712158, 1028.5374898910522, 1771.2033290863037], "text": "Dark theme", "text_source": "ocr", "member_ids": ["elements:8", "elements:17"]}]}
+{"id": "mobile:330", "cue": "DISGUISED ADS", "score": 9.610241977497935e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:330", "cue": "GAMIFICATION", "score": 8.764247638737288e-08, "decision": "not_detected", "regions": []}
+{"id": "mobile:330", "cue": "NAGGING", "score": 0.0010322310263291001, "decision": "not_detected", "regions": []}
+{"id": "mobile:333", "cue": "ATTENTION DISTRACTION", "score": 0.977022647857666, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:333", "cue": "DEFAULT CHOICE", "score": 0.24508501589298248, "decision": "not_detected", "regions": []}
+{"id": "mobile:333", "cue": "DISGUISED ADS", "score": 0.0011695101857185364, "decision": "not_detected", "regions": []}
+{"id": "mobile:333", "cue": "GAMIFICATION", "score": 2.6995778057425923e-07, "decision": "not_detected", "regions": []}
+{"id": "mobile:333", "cue": "NAGGING", "score": 0.4073334336280823, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:334", "cue": "ATTENTION DISTRACTION", "score": 0.6513549089431763, "decision": "not_detected", "regions": []}
+{"id": "mobile:334", "cue": "DEFAULT CHOICE", "score": 0.09534946084022522, "decision": "not_detected", "regions": []}
+{"id": "mobile:334", "cue": "DISGUISED ADS", "score": 0.9046505093574524, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:334", "cue": "GAMIFICATION", "score": 0.4687906503677368, "decision": "not_detected", "regions": []}
+{"id": "mobile:334", "cue": "NAGGING", "score": 0.9820137619972229, "decision": "detected", "regions": [{"parser_id": "group:16", "score": 0.5449350931873046, "bbox_xyxy": [109.18506288528444, 0.0, 1080.0, 1404.9171695709229], "text": "03.21 1 Get Readyl Time for a short sponsored session OK (2)", "text_source": "ocr", "member_ids": ["elements:10", "elements:12", "elements:6", "elements:5", "elements:0", "elements:1", "elements:4"]}]}
+{"id": "mobile:336", "cue": "ATTENTION DISTRACTION", "score": 0.11920291185379028, "decision": "not_detected", "regions": []}
+{"id": "mobile:336", "cue": "DEFAULT CHOICE", "score": 0.9999599456787109, "decision": "detected", "regions": [], "region_reason": "no_supporting_region"}
+{"id": "mobile:336", "cue": "DISGUISED ADS", "score": 2.7535690605873242e-05, "decision": "not_detected", "regions": []}
+{"id": "mobile:336", "cue": "GAMIFICATION", "score": 3.6534821390432626e-08, "decision": "not_detected", "regions": []}
+{"id": "mobile:336", "cue": "NAGGING", "score": 9.610241977497935e-05, "decision": "not_detected", "regions": []}

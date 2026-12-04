@@ -17,7 +17,7 @@ from scripts.cache_contextdp import Screenshot, encoder_recipe, feature_metadata
 from scripts.prepare_contextdp_manifest import MANIFEST
 from scripts.prepare_contextdp_splits import SPLITS
 from scripts.train_contextdp_fusion import (
-    ARCHITECTURES, PUBLISHED, Sample, batch_inputs, load_checkpoint, load_inputs, masked_loss,
+    ABLATIONS, ARCHITECTURES, PUBLISHED, Sample, batch_inputs, load_checkpoint, load_inputs, masked_loss,
     predict_scores, write_predictions,
 )
 from scripts.validate_contextdp_predictions import expected_pairs, validate_predictions
@@ -73,6 +73,12 @@ class FusionTrainingTests(unittest.TestCase):
         torch.testing.assert_close(image, torch.ones(512))
         torch.testing.assert_close(ui[0, :384], torch.ones(384))
         torch.testing.assert_close(ui[0, 384:], torch.tensor(element["bbox"]))
+        for omitted in ("image", "text", "geometry"):
+            (clip, elements), reason = load_inputs(row, root, omitted)
+            self.assertIsNone(reason)
+            for before, after, block in ((image, clip, "image"), (ui[:, :384], elements[:, :384], "text"),
+                                         (ui[:, 384:], elements[:, 384:], "geometry")):
+                torch.testing.assert_close(after, torch.zeros_like(before) if block == omitted else before)
         element["text"] = "basket"
         parse.write_text(json.dumps(record))
         self.assertEqual(load_inputs(row, root), (None, "missing_or_invalid_features"))
@@ -82,6 +88,9 @@ class FusionTrainingTests(unittest.TestCase):
         encode()
         inputs, reason = load_inputs(row, root)
         self.assertEqual(inputs[1].shape, (0, 388))
+        self.assertEqual(load_inputs(row, root, "image"), (None, "no_regions"))
+        for omitted in ("text", "geometry"):
+            self.assertIsNone(load_inputs(row, root, omitted)[1])
         record.update(status="failed", reason="bad crop")
         parse.write_text(json.dumps(record))
         failed = load_inputs(row, root)
@@ -147,13 +156,18 @@ class FusionTrainingTests(unittest.TestCase):
         output = Path(self.enterContext(tempfile.TemporaryDirectory()))
         subprocess.run([sys.executable, "-m", "scripts.train_contextdp_fusion", "--predict-split", "validation",
                         "--output-dir", str(output)], check=True)
+        for omit in ABLATIONS:
+            subprocess.run([sys.executable, "-m", "scripts.train_contextdp_fusion", "--omit", omit,
+                            "--predict-split", "validation", "--output-dir", str(output)], check=True)
 
         def by_pair(path):
             return {(r["id"], r["cue"]): r for r in map(json.loads, path.read_text().splitlines())}
 
-        for name in ARCHITECTURES:
+        published = {name: PUBLISHED for name in ARCHITECTURES}
+        published.update({f"without_{omit}": MANIFEST.parent / "ablations" for omit in ABLATIONS})
+        for name, directory in published.items():
             file = Path("validation") / f"{name}.jsonl"
-            actual, expected = by_pair(output / file), by_pair(PUBLISHED / file)
+            actual, expected = by_pair(output / file), by_pair(directory / file)
             self.assertEqual(actual.keys(), expected.keys())
             for key, row in expected.items():
                 self.assertEqual(actual[key]["decision"], row["decision"], key)
