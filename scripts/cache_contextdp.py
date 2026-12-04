@@ -155,12 +155,14 @@ def valid_arrays(clip, minilm, elements):
             and np.isfinite(clip).all() and np.isfinite(minilm).all())
 
 
-def read_features(source, metadata, elements):
+def read_features(source, metadata, elements, *, omit=None):
     """Read frozen arrays only when they match this screenshot and its ordered parse."""
     try:
         with np.load(source, allow_pickle=False) as data:
             if json.loads(data["metadata"].item()) == metadata:
-                clip, minilm = data["clip"], data["minilm"]
+                clip = np.zeros(512, dtype=np.float32) if omit == "image" else data["clip"]
+                minilm = (np.zeros((elements, 384), dtype=np.float32) if omit == "text"
+                          else data["minilm"])
                 if valid_arrays(clip, minilm, elements):
                     return clip, minilm
     except (OSError, EOFError, TypeError, ValueError, KeyError, BadZipFile):

@@ -2,6 +2,8 @@
 
 The transformer at epoch 5 was selected for the modality ablations. Both models trained on the same 299 screenshots (96 web and 203 mobile). Each scored all 557 supported screenshot–cue pairs across 31 web and 68 mobile validation screenshots.
 
+The three retrained transformer ablations and all baseline comparisons are available in the [classification validation report](../classification/README.md).
+
 | Model | Selected epoch | Web macro-F1 | Mobile macro-F1 | Mean of platforms | Weights | Validation predictions |
 | --- | ---: | ---: | ---: | ---: | --- | --- |
 | Pooled MLP | 8 | 0.5089 | 0.3526 | 0.4308 | [Checkpoint](checkpoints/pooled_mlp.pt) | [Scores and decisions](validation/pooled_mlp.jsonl) |

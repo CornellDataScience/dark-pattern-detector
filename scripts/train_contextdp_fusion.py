@@ -1,4 +1,4 @@
-"""Train the two ContextDP fusion models or score a named split with frozen checkpoints."""
+"""Train ContextDP fusion models or modality ablations, or predict a split with frozen weights."""
 
 import argparse
 from copy import deepcopy
@@ -28,6 +28,7 @@ ARCHITECTURES = ("pooled_mlp", "transformer")  # Protocol order breaks an archit
 TRAINING = {"seed": 42, "epochs": 16, "batch_size": 16, "optimizer": "AdamW",
             "learning_rate": 0.0005, "weight_decay": 0.01, "cpu_threads": 4}
 PUBLISHED = MANIFEST.parent / "fusion"
+ABLATIONS = ("image", "text", "geometry")
 
 
 @dataclass
@@ -38,23 +39,27 @@ class Sample:
     reason: str | None
 
 
-def preprocessing():
-    return {"encoders": encoder_recipe(), "parser": PARSER_RECIPE,
-            "element_columns": ["minilm", "x1", "y1", "x2", "y2"],
-            "geometry": "normalized_xyxy", "element_limit": None}
+def preprocessing(omit=None):
+    recipe = {"encoders": encoder_recipe(), "parser": PARSER_RECIPE,
+              "element_columns": ["minilm", "x1", "y1", "x2", "y2"],
+              "geometry": "normalized_xyxy", "element_limit": None}
+    if omit:
+        recipe["omitted_modality"] = omit
+    return recipe
 
 
-def load_inputs(row, data_dir):
+def load_inputs(row, data_dir, omit=None):
     shot = Screenshot(row["id"], data_dir / row["image_path"], (row["width"], row["height"]))
     digest = row["image_sha256"]
     cache = data_dir / "contextdp-cache"
-    try:
-        raw = shot.path.read_bytes()
-        if hashlib.sha256(raw).hexdigest() != digest:
+    if omit != "image":
+        try:
+            raw = shot.path.read_bytes()
+            if hashlib.sha256(raw).hexdigest() != digest:
+                return None, "missing_or_invalid_image"
+            decode_image(raw, shot).close()
+        except (OSError, ValueError):
             return None, "missing_or_invalid_image"
-        decode_image(raw, shot).close()
-    except (OSError, ValueError):
-        return None, "missing_or_invalid_image"
 
     try:
         record, parse_sha = read_parse(shot, cache, digest)
@@ -65,23 +70,28 @@ def load_inputs(row, data_dir):
     if record["status"] == "failed":
         return None, "parser_failed"
     elements = record["elements"]
+    if omit == "image" and not elements:
+        return None, "no_regions"
     metadata = feature_metadata(shot, digest, parse_sha, encoder_recipe())
-    arrays = read_features(shot.artifact(cache, "features", ".npz"), metadata, len(elements))
+    arrays = read_features(shot.artifact(cache, "features", ".npz"), metadata, len(elements), omit=omit)
     if arrays is None:
         return None, "missing_or_invalid_features"
     clip, minilm = map(torch.from_numpy, arrays)
-    boxes = torch.tensor([element["bbox"] for element in elements], dtype=torch.float32).reshape(-1, 4)
+    if omit == "geometry":
+        boxes = torch.zeros((len(elements), 4), dtype=torch.float32)
+    else:
+        boxes = torch.tensor([element["bbox"] for element in elements], dtype=torch.float32).reshape(-1, 4)
     return (clip, torch.cat((minilm, boxes), dim=1)), None
 
 
-def load_split(rows, ids, cues, data_dir):
+def load_split(rows, ids, cues, data_dir, omit=None):
     samples = []
     for key in ids:
         row = rows[key]
         labels = [row["cue_labels"][cue] for cue in cues]
         targets = torch.tensor([float("nan") if label is None else label for label in labels],
                                dtype=torch.float32)
-        inputs, reason = load_inputs(row, data_dir)
+        inputs, reason = load_inputs(row, data_dir, omit)
         samples.append(Sample(key, targets, inputs, reason))
     return samples
 
@@ -146,7 +156,7 @@ def selection_rank(metrics):
     return float(mean_f1), float(mean_coverage)
 
 
-def fit(architecture, training, validation, cues):
+def fit(architecture, training, validation, cues, omit=None):
     torch.manual_seed(TRAINING["seed"])
     shuffle = torch.Generator().manual_seed(TRAINING["seed"])
     usable = [s for s in training if s.inputs is not None]
@@ -178,7 +188,7 @@ def fit(architecture, training, validation, cues):
         print(f"{architecture} epoch {epoch:2}: mean validation macro-F1 {rank[0]:.4f}", flush=True)
         if rank > best_rank:
             best_rank, best_scores = rank, scores
-            best = {"architecture": architecture, "cues": cues, "preprocessing": preprocessing(),
+            best = {"architecture": architecture, "cues": cues, "preprocessing": preprocessing(omit),
                     "training": TRAINING, "training_images_used": len(usable),
                     "positive_weights": weights.tolist(), "epoch": epoch,
                     "thresholds": thresholds, "validation": metrics,
@@ -186,10 +196,10 @@ def fit(architecture, training, validation, cues):
     return best, best_scores, history
 
 
-def load_checkpoint(path, architecture, cues):
+def load_checkpoint(path, architecture, cues, omit=None):
     frozen = torch.load(path, map_location="cpu", weights_only=True)
     if (frozen["architecture"] != architecture or frozen["cues"] != cues
-            or frozen["preprocessing"] != preprocessing()):
+            or frozen["preprocessing"] != preprocessing(omit)):
         raise ValueError(f"{path}: architecture, cue order or preprocessing differs from the benchmark")
     model = CachedFusionClassifier(architecture, len(cues))
     model.load_state_dict(frozen["state_dict"])
@@ -219,11 +229,21 @@ def write_predictions(path, samples, scores, cues, thresholds, expected):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=Path("dataset"))
-    parser.add_argument("--output-dir", type=Path, default=Path("dataset/contextdp-fusion"))
+    parser.add_argument("--output-dir", type=Path, help="Defaults to dataset/contextdp-{fusion,ablations}")
+    parser.add_argument("--omit", choices=ABLATIONS,
+                        help="Remove this modality from the architecture selected in the fusion benchmark")
     parser.add_argument("--predict-split", choices=PARTITIONS, help="Run inference with frozen checkpoints")
-    parser.add_argument("--checkpoint-dir", type=Path, default=PUBLISHED / "checkpoints",
+    parser.add_argument("--checkpoint-dir", type=Path,
                         help="Checkpoints to use with --predict-split (default: published weights)")
     args = parser.parse_args()
+    family = "ablations" if args.omit else "fusion"
+    output = args.output_dir or Path("dataset") / f"contextdp-{family}"
+    checkpoints = args.checkpoint_dir or MANIFEST.parent / family / "checkpoints"
+    if args.omit:
+        selection = json.loads((PUBLISHED / "selection.json").read_text())
+        candidates = {f"without_{args.omit}": selection["selected_for_ablations"]}
+    else:
+        candidates = {name: name for name in ARCHITECTURES}
     torch.set_num_threads(TRAINING["cpu_threads"])
     torch.use_deterministic_algorithms(True)
     rows = {r["id"]: r for r in map(json.loads, MANIFEST.read_text().splitlines())}
@@ -232,36 +252,42 @@ def main():
         cues = columns[columns.index("negative") + 1:]
     partition = args.predict_split or "validation"
     ids = (SPLITS / f"{partition}.txt").read_text().splitlines()
-    samples = load_split(rows, ids, cues, args.data_dir)
+    samples = load_split(rows, ids, cues, args.data_dir, args.omit)
     expected = expected_pairs(rows.values(), set(ids))
     if args.predict_split:
-        for name in ARCHITECTURES:
-            model, thresholds = load_checkpoint(args.checkpoint_dir / f"{name}.pt", name, cues)
+        for name, architecture in candidates.items():
+            model, thresholds = load_checkpoint(checkpoints / f"{name}.pt", architecture, cues, args.omit)
             scores = predict_scores(model, samples, len(cues))
-            write_predictions(args.output_dir / partition / f"{name}.jsonl", samples, scores,
+            write_predictions(output / partition / f"{name}.jsonl", samples, scores,
                               cues, thresholds, expected)
         return
 
     train_ids = (SPLITS / "train.txt").read_text().splitlines()
-    training = load_split(rows, train_ids, cues, args.data_dir)
+    training = load_split(rows, train_ids, cues, args.data_dir, args.omit)
     split_hashes = {p: hashlib.sha256((SPLITS / f"{p}.txt").read_bytes()).hexdigest()
                     for p in ("train", "validation")}
     models = {}
-    for name in ARCHITECTURES:
-        frozen, scores, history = fit(name, training, samples, cues)
+    for name, architecture in candidates.items():
+        frozen, scores, history = fit(architecture, training, samples, cues, args.omit)
         checkpoint = Path("checkpoints") / f"{name}.pt"
-        with atomic_output(args.output_dir / checkpoint) as dest:
+        with atomic_output(output / checkpoint) as dest:
             torch.save(frozen, dest)
-        write_predictions(args.output_dir / partition / f"{name}.jsonl", samples, scores,
+        write_predictions(output / partition / f"{name}.jsonl", samples, scores,
                           cues, frozen["thresholds"], expected)
         models[name] = {key: frozen[key] for key in ("epoch", "training_images_used", "thresholds", "validation")}
         models[name].update(checkpoint=str(checkpoint), epochs=history)
-    selected = max(ARCHITECTURES, key=lambda name: selection_rank(models[name]["validation"]))
     summary = {"split_sha256": split_hashes, "training": TRAINING, "cues": cues,
-               "preprocessing": preprocessing(), "models": models, "selected_for_ablations": selected}
-    with atomic_output(args.output_dir / "selection.json") as dest:
+               "preprocessing": preprocessing(args.omit), "models": models}
+    if args.omit:
+        summary["architecture"] = selection["selected_for_ablations"]
+        record = f"without_{args.omit}.json"
+    else:
+        selected = max(ARCHITECTURES, key=lambda name: selection_rank(models[name]["validation"]))
+        summary["selected_for_ablations"] = selected
+        record = "selection.json"
+        print(f"Selected {selected} for ablations")
+    with atomic_output(output / record) as dest:
         dest.write((json.dumps(summary, indent=2, allow_nan=False) + "\n").encode())
-    print(f"Selected {selected} for ablations")
 
 
 if __name__ == "__main__":
