@@ -1,0 +1,210 @@
+{
+  "image": "tickets.png",
+  "sha256": "a6afd272490821d7d295e8bf42c6f30c5f4c1a42956f929f681b1b98c3d45eda",
+  "size": [
+    900,
+    560
+  ],
+  "platform": "web",
+  "model": {
+    "checkpoint": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "release_sha256": "af6c076b72e7d455d7b6281492dee3a4fcc8cbe78eca76b34fe6ce4b324c910e"
+  },
+  "decision": "detected",
+  "predictions": [
+    {
+      "cue": "ACTIVITY MESSAGE",
+      "score": 0.9999756813049316,
+      "decision": "detected",
+      "threshold": 0.55,
+      "regions": [],
+      "region_reason": "no_supporting_region"
+    },
+    {
+      "cue": "ATTENTION DISTRACTION",
+      "score": 0.002182716503739357,
+      "decision": "not_detected",
+      "threshold": 0.5,
+      "regions": []
+    },
+    {
+      "cue": "COUNTDOWN TIMER",
+      "score": 1.0,
+      "decision": "detected",
+      "threshold": 0.95,
+      "regions": [
+        {
+          "parser_id": "row:18",
+          "score": 0.9916427803813792,
+          "bbox_xyxy": [
+            580.700303517282,
+            12.776253126561642,
+            864.1219542399049,
+            56.80256525427103
+          ],
+          "text": "Ticket sale ends in 00: 09: 58",
+          "text_source": "ocr",
+          "member_ids": [
+            "elements:0",
+            "elements:12"
+          ]
+        },
+        {
+          "parser_id": "padded:12",
+          "score": 0.9176545556292491,
+          "bbox_xyxy": [
+            735.3782386630774,
+            11.476545736193659,
+            865.4216616302729,
+            58.102272644639015
+          ],
+          "text": "00: 09: 58",
+          "text_source": "ocr",
+          "member_ids": [
+            "elements:12"
+          ]
+        },
+        {
+          "parser_id": "padded:14",
+          "score": 0.9168679957789058,
+          "bbox_xyxy": [
+            731.5000254064798,
+            9.500000789761543,
+            870.5000024884939,
+            60.500001296401024
+          ],
+          "text": "00: 09: 58",
+          "text_source": "ocr",
+          "member_ids": [
+            "ocr:1"
+          ]
+        },
+        {
+          "parser_id": "padded:8",
+          "score": 0.8952234412682947,
+          "bbox_xyxy": [
+            139.60000824928284,
+            363.60000920295715,
+            282.39998269081116,
+            404.39997839927673
+          ],
+          "text": "2 tickets leftl",
+          "text_source": "ocr",
+          "member_ids": [
+            "elements:8"
+          ]
+        },
+        {
+          "parser_id": "row:20",
+          "score": 0.8486481433480257,
+          "bbox_xyxy": [
+            86.20000582933426,
+            359.20000445842743,
+            283.79998552799225,
+            410.79999554157257
+          ],
+          "text": "Only 2 tickets leftl",
+          "text_source": "ocr",
+          "member_ids": [
+            "elements:7",
+            "elements:8"
+          ]
+        },
+        {
+          "parser_id": "group:22",
+          "score": 0.7873474764141734,
+          "bbox_xyxy": [
+            0.0,
+            0.0,
+            865.2789747342467,
+            68.74981101602316
+          ],
+          "text": "Alder Observatory 00: 09: 58 Ticket sale ends in",
+          "text_source": "ocr",
+          "member_ids": [
+            "elements:13",
+            "elements:11",
+            "elements:12",
+            "elements:0"
+          ]
+        }
+      ]
+    },
+    {
+      "cue": "DEFAULT CHOICE",
+      "score": 0.014063626527786255,
+      "decision": "not_detected",
+      "threshold": 0.95,
+      "regions": []
+    },
+    {
+      "cue": "HIGH DEMAND MESSAGE",
+      "score": 0.999987006187439,
+      "decision": "detected",
+      "threshold": 0.5,
+      "regions": [],
+      "region_reason": "no_supporting_region"
+    },
+    {
+      "cue": "LIMITED TIME MESSAGE",
+      "score": 0.9999971389770508,
+      "decision": "detected",
+      "threshold": 0.95,
+      "regions": [
+        {
+          "parser_id": "row:18",
+          "score": 0.9971796553712327,
+          "bbox_xyxy": [
+            580.700303517282,
+            12.776253126561642,
+            864.1219542399049,
+            56.80256525427103
+          ],
+          "text": "Ticket sale ends in 00: 09: 58",
+          "text_source": "ocr",
+          "member_ids": [
+            "elements:0",
+            "elements:12"
+          ]
+        },
+        {
+          "parser_id": "padded:0",
+          "score": 0.9317906391751282,
+          "bbox_xyxy": [
+            582.00001090765,
+            20.00000089406967,
+            739.999980032444,
+            53.99999886751175
+          ],
+          "text": "Ticket sale ends in",
+          "text_source": "ocr",
+          "member_ids": [
+            "elements:0"
+          ]
+        },
+        {
+          "parser_id": "elements:0",
+          "score": 0.7016419219578023,
+          "bbox_xyxy": [
+            589.0000104904175,
+            27.000000476837158,
+            732.9999804496765,
+            46.99999928474426
+          ],
+          "text": "Ticket sale ends in",
+          "text_source": "ocr"
+        }
+      ]
+    },
+    {
+      "cue": "LOW STOCK MESSAGE",
+      "score": 1.0,
+      "decision": "detected",
+      "threshold": 0.5,
+      "regions": [],
+      "region_reason": "no_supporting_region"
+    }
+  ],
+  "overlay": "overlay-e24852385db8b001.png"
+}
