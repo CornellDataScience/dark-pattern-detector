@@ -25,6 +25,12 @@
     "ocr_batch": 16,
     "icon_crop": 64
   },
+  "region_proposals": {
+    "version": 1,
+    "padding_line_heights": 0.35,
+    "max_row_height": 0.15,
+    "inline_gap_line_heights": 2
+  },
   "recipe": "vlm/recipe.json",
   "recipe_sha256": "227e8fd70b0468c31b854b7e4563e457caf909e3ebe1b6165ef69d508817525e",
   "thresholds": "vlm/thresholds.json",
@@ -108,48 +114,48 @@
     }
   },
   "ranker": "ranker.npz",
-  "ranker_sha256": "d7cdd227941ff87c5fccda8359972aceab52ab9428fa13ab9bd3207c3e34d661",
-  "training_match_iou": 0.25,
+  "ranker_sha256": "f5d768a27903534f06a6bc57f763c83f945c347ad9bcbcdc4f2cb15cd1a8c5db",
+  "training_match_iou": 0.5,
   "min_region_score": 0.5,
   "validation_matching_rules": {
     "0.25": {
       "web": {
         "positives": 21,
         "detected": 19,
-        "with_region": 8,
-        "top1_hits": 5,
-        "parser_reachable": 7,
-        "top1_recall": 0.23809523809523808,
-        "parser_ceiling": 0.3333333333333333
+        "with_region": 16,
+        "top1_hits": 7,
+        "parser_reachable": 17,
+        "top1_recall": 0.3333333333333333,
+        "parser_ceiling": 0.8095238095238095
       },
       "mobile": {
         "positives": 39,
         "detected": 25,
-        "with_region": 9,
-        "top1_hits": 1,
-        "parser_reachable": 6,
-        "top1_recall": 0.02564102564102564,
-        "parser_ceiling": 0.15384615384615385
+        "with_region": 17,
+        "top1_hits": 5,
+        "parser_reachable": 30,
+        "top1_recall": 0.1282051282051282,
+        "parser_ceiling": 0.7692307692307693
       }
     },
     "0.5": {
       "web": {
         "positives": 21,
         "detected": 19,
-        "with_region": 5,
-        "top1_hits": 3,
-        "parser_reachable": 7,
-        "top1_recall": 0.14285714285714285,
-        "parser_ceiling": 0.3333333333333333
+        "with_region": 12,
+        "top1_hits": 7,
+        "parser_reachable": 17,
+        "top1_recall": 0.3333333333333333,
+        "parser_ceiling": 0.8095238095238095
       },
       "mobile": {
         "positives": 39,
         "detected": 25,
-        "with_region": 3,
-        "top1_hits": 1,
-        "parser_reachable": 6,
-        "top1_recall": 0.02564102564102564,
-        "parser_ceiling": 0.15384615384615385
+        "with_region": 15,
+        "top1_hits": 5,
+        "parser_reachable": 30,
+        "top1_recall": 0.1282051282051282,
+        "parser_ceiling": 0.7692307692307693
       }
     }
   }

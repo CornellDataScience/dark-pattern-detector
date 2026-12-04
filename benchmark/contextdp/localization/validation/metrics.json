@@ -3,20 +3,20 @@
     "web": {
       "positives": 21,
       "detected": 19,
-      "with_region": 8,
-      "top1_hits": 5,
-      "parser_reachable": 7,
-      "top1_recall": 0.23809523809523808,
-      "parser_ceiling": 0.3333333333333333
+      "with_region": 12,
+      "top1_hits": 7,
+      "parser_reachable": 17,
+      "top1_recall": 0.3333333333333333,
+      "parser_ceiling": 0.8095238095238095
     },
     "mobile": {
       "positives": 39,
       "detected": 25,
-      "with_region": 9,
-      "top1_hits": 1,
-      "parser_reachable": 6,
-      "top1_recall": 0.02564102564102564,
-      "parser_ceiling": 0.15384615384615385
+      "with_region": 15,
+      "top1_hits": 5,
+      "parser_reachable": 30,
+      "top1_recall": 0.1282051282051282,
+      "parser_ceiling": 0.7692307692307693
     }
   }
 }

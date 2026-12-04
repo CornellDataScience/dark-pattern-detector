@@ -1,4 +1,4 @@
-"""Train and apply cue-specific rankers to the original parser boxes."""
+"""Train and apply cue-specific rankers to parser regions and layout proposals."""
 
 from collections import defaultdict
 import math
@@ -8,6 +8,7 @@ import numpy as np
 from sklearn.feature_extraction import FeatureHasher
 from sklearn.linear_model import LogisticRegression
 
+from scripts.contextdp_proposals import layout_proposals
 from scripts.prepare_contextdp_manifest import NO_DP
 
 
@@ -15,8 +16,8 @@ HASHER = FeatureHasher(n_features=4096, alternate_sign=False)
 EVALUATION_IOU = 0.50
 
 
-def parser_regions(record):
-    """Keep distinct merged elements and raw OCR, in stable parser order."""
+def parser_regions(record, *, platform=None, size=None):
+    """Keep native regions first. Use original image dimensions to propose layout boxes."""
     if not record or record.get("status") == "failed":
         return []
     regions, seen = [], set()
@@ -29,6 +30,10 @@ def parser_regions(record):
             seen.add(key)
             regions.append({"parser_id": f"{section}:{index}", "box": element["bbox"],
                             "text": element["text"], "text_source": source})
+    size = size or record.get("size")
+    if size and regions:
+        platform = platform or record.get("sample_id", "").partition(":")[0]
+        regions.extend(layout_proposals(regions, size, platform))
     return regions
 
 
@@ -65,6 +70,12 @@ def region_features(region):
                 "source=" + region["text_source"]: 1}
     features.update({"word=" + word: 1 for word in words})
     features.update({f"phrase={a} {b}": 1 for a, b in zip(words, words[1:])})
+    if "member_ids" in region:
+        features["proposal=" + region["parser_id"].partition(":")[0]] = 1
+        features[f"parts_bin={math.floor(math.log2(len(region['member_ids'])))}"] = 1
+        if region["icon_captions"]:
+            features["with_icon"] = 1
+            features.update({"icon=" + word: 1 for word in re.findall(r"\w+", region["icon_captions"].casefold())})
     return features
 
 
@@ -111,9 +122,12 @@ def attach_regions(predictions, platform, regions, size, weights, min_score):
                     if scores[i] < min_score:
                         break
                     r = regions[i]
-                    evidence.append({"parser_id": r["parser_id"], "score": float(scores[i]),
-                                     "bbox_xyxy": pixel_box(r, size), "text": r["text"],
-                                     "text_source": r["text_source"]})
+                    item = {"parser_id": r["parser_id"], "score": float(scores[i]),
+                            "bbox_xyxy": pixel_box(r, size), "text": r["text"],
+                            "text_source": r["text_source"]}
+                    if "member_ids" in r:
+                        item["member_ids"] = r["member_ids"]
+                    evidence.append(item)
             if not evidence:
                 row["region_reason"] = "no_supporting_region" if regions else "no_parser_regions"
         results.append(row)

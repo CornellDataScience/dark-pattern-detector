@@ -3,7 +3,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
-from scripts.contextdp_regions import attach_regions, fit_ranker, parser_regions, pixel_box, score_localization
+from scripts.contextdp_regions import attach_regions, fit_ranker, iou, parser_regions, pixel_box, score_localization
 from scripts.localize_contextdp import PUBLISHED, evaluate, load_regions, load_release, select_detector
 from scripts.prepare_contextdp_manifest import MANIFEST
 from scripts.prepare_contextdp_splits import SPLITS
@@ -23,6 +23,43 @@ class LocalizationTests(unittest.TestCase):
         self.assertEqual([r["parser_id"] for r in regions], ["elements:0", "elements:1", "ocr:1"])
         self.assertEqual([r["text_source"] for r in regions], ["ocr", "generated_caption", "ocr"])
         self.assertEqual(pixel_box(regions[0], (800, 400)), [200, 50, 600, 200])
+
+    def test_mobile_row_connects_a_label_to_its_control(self):
+        label = {"bbox": [.05, .50, .31, .54], "text": "Share data"}
+        toggle = {"bbox": [.85, .505, .95, .535], "text": "checked toggle", "source": "box_yolo_content_yolo"}
+        other = {"bbox": [.05, .75, .4, .79], "text": "Account"}
+        record = {"elements": [label, toggle, other], "ocr": [label, other]}
+        regions = parser_regions(record, platform="mobile", size=(320, 640))
+        row, = [r for r in regions if r["parser_id"].startswith("row:")]
+        self.assertEqual(row["member_ids"], ["elements:0", "elements:1"])
+        self.assertEqual((row["text"], row["text_source"], row["icon_captions"]),
+                         ("Share data", "ocr", "checked toggle"))
+        target = [0, .49, 1, .55]
+        self.assertLess(max(iou(r["box"], target) for r in regions[:3]), .5)
+        self.assertGreater(iou(row["box"], target), .8)
+        self.assertFalse(any(r["parser_id"].startswith("row:") for r in
+                             parser_regions(record, platform="web", size=(640, 320))))
+        self.assertEqual(regions, parser_regions(dict(record, sample_id="mobile:42", size=[320, 640])))
+
+    def test_multiline_group_keeps_its_members_and_clips_padding(self):
+        ocr = [{"bbox": [0, 0, .4, .04], "text": "Enable"},
+               {"bbox": [.02, .06, .35, .10], "text": "notifications"},
+               {"bbox": [.02, .80, .4, .85], "text": "Unrelated"}]
+        regions = parser_regions({"ocr": ocr, "elements": []}, platform="mobile", size=(320, 640))
+        proposals = regions[len(ocr):]
+        panel, = [r for r in proposals if r["member_ids"] == ["ocr:0", "ocr:1"]]
+        self.assertEqual((panel["text"], panel["box"][:2]), ("Enable notifications", [0., 0.]))
+        self.assertLess(panel["box"][3], ocr[2]["bbox"][1])
+        self.assertEqual(len({tuple(r["box"]) for r in regions}), len(regions))
+        self.assertEqual(len({r["parser_id"] for r in regions}), len(regions))
+
+    def test_group_with_blank_ocr_keeps_caption_provenance(self):
+        blank = {"bbox": [.05, .20, .30, .24], "text": " "}
+        icon = {"bbox": [.80, .20, .90, .24], "text": "a check mark", "source": "box_yolo_content_yolo"}
+        regions = parser_regions({"elements": [blank, icon], "ocr": [blank]},
+                                 platform="mobile", size=(300, 600))
+        row, = [r for r in regions if r["parser_id"].startswith("row:")]
+        self.assertEqual((row["text"], row["text_source"]), ("a check mark", "generated_caption"))
 
     def test_competing_cues_rank_independently_and_preserve_empty_evidence(self):
         rows, candidates = [], {}
@@ -106,6 +143,9 @@ class LocalizationTests(unittest.TestCase):
         winner, metrics = select_detector(train, valid)
         self.assertEqual((winner, metrics), (release["detector"], release["validation_candidates"]))
         _, thresholds, weights, min_score = load_release()
+        with patch("scripts.localize_contextdp.PROPOSAL_RECIPE", {"version": 0}):
+            with self.assertRaisesRegex(ValueError, "region proposal recipe"):
+                load_release()
         model_rows = read_jsonl(MANIFEST.parent / "vlm/validation" / (winner + ".jsonl"))
         ranked = read_jsonl(PUBLISHED / "validation/regions.jsonl")
         validate_predictions(map(json.dumps, ranked), expected_pairs(valid, set(ids)))

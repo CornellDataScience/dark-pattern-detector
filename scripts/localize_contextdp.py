@@ -12,6 +12,7 @@ import torch
 
 from parse_ui import PARSER_RECIPE
 from scripts.cache_contextdp import Screenshot, atomic_output, read_parse
+from scripts.contextdp_proposals import PROPOSAL_RECIPE
 from scripts.contextdp_regions import (
     attach_regions, fit_ranker, parser_regions, reference_boxes, score_localization,
 )
@@ -83,7 +84,7 @@ def load_regions(rows, data_dir, require_cache=False):
             record = None
         if require_cache and record is None:
             raise ValueError(f"{shot.id}: missing or stale training/validation parse")
-        candidates[shot.id] = parser_regions(record)
+        candidates[shot.id] = parser_regions(record, platform=row["platform"], size=shot.size)
     return candidates
 
 
@@ -129,6 +130,7 @@ def freeze(training, validation, candidates, data_dir, output):
     write_json(output / "release.json", {
         "detector": winner, "checkpoint": recipe["model"], "revision": recipe["revision"],
         "cue_order": list(recipe["descriptions"]), "parser": PARSER_RECIPE,
+        "region_proposals": PROPOSAL_RECIPE,
         "recipe": "vlm/recipe.json", "recipe_sha256": sha256(vlm / "recipe.json"),
         "thresholds": "vlm/thresholds.json", "thresholds_sha256": sha256(vlm / "thresholds.json"),
         "split_sha256": hashes, "validation_candidates": metrics,
@@ -153,6 +155,8 @@ def load_release(directory=PUBLISHED):
             or calibration["recipe_sha256"] != release["recipe_sha256"]):
         raise ValueError("Frozen calibration does not match the recipe and development splits")
     thresholds = calibration["thresholds"]
+    if release.get("region_proposals") != PROPOSAL_RECIPE:
+        raise ValueError("Frozen ranker uses a different region proposal recipe")
     if (release["checkpoint"] != recipe["model"] or release["revision"] != recipe["revision"]
             or release["cue_order"] != list(recipe["descriptions"]) or release["parser"] != PARSER_RECIPE):
         raise ValueError("Frozen checkpoint, cue order or preprocessing mismatch")

@@ -1,60 +1,60 @@
-{"id": "web:0", "cue": "ACTIVITY MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.6279070647919462, "hit": true, "best_parser_iou": 0.6279070647919462}
-{"id": "web:8", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.06743523640147571}
-{"id": "web:8", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.06711411622813536}
-{"id": "web:93", "cue": "LOW STOCK MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.49890404557722684, "hit": false, "best_parser_iou": 0.5726263081844547}
-{"id": "web:95", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.14557667595541968}
-{"id": "web:95", "cue": "LOW STOCK MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.31310689059362096}
-{"id": "web:96", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.141242651427023}
-{"id": "web:97", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": 0.8692309014789145, "hit": true, "best_parser_iou": 0.8692309014789145}
-{"id": "web:97", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.4890690506072041, "hit": false, "best_parser_iou": 0.4890690506072041}
-{"id": "web:98", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": 0.7473685344452441, "hit": true, "best_parser_iou": 0.7473685344452441}
-{"id": "web:98", "cue": "HIGH DEMAND MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.5675252392864899, "hit": true, "best_parser_iou": 0.585425670987088}
-{"id": "web:98", "cue": "ACTIVITY MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.6960630850098024}
-{"id": "web:104", "cue": "LOW STOCK MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.530973090886386, "hit": true, "best_parser_iou": 0.530973090886386}
-{"id": "web:115", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.34545518743648096}
+{"id": "web:0", "cue": "ACTIVITY MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.7912815988543878, "hit": true, "best_parser_iou": 0.7912815988543878}
+{"id": "web:8", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.8098168514261493}
+{"id": "web:8", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.11769955658435748, "hit": false, "best_parser_iou": 0.813691573203308}
+{"id": "web:93", "cue": "LOW STOCK MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.6800424166717225, "hit": true, "best_parser_iou": 0.6800424166717225}
+{"id": "web:95", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.86211322401497}
+{"id": "web:95", "cue": "LOW STOCK MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.6108389590982959, "hit": true, "best_parser_iou": 0.6108389590982959}
+{"id": "web:96", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.7098870997093788}
+{"id": "web:97", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": 0.4502545700447103, "hit": false, "best_parser_iou": 0.8692309014789145}
+{"id": "web:97", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.7826669068558382, "hit": true, "best_parser_iou": 0.7826669068558382}
+{"id": "web:98", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": 0.781052881949086, "hit": true, "best_parser_iou": 0.781052881949086}
+{"id": "web:98", "cue": "HIGH DEMAND MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.7980937400335594}
+{"id": "web:98", "cue": "ACTIVITY MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.7964270022564617}
+{"id": "web:104", "cue": "LOW STOCK MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.8861305616070638, "hit": true, "best_parser_iou": 0.8861305616070638}
+{"id": "web:115", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.6221757889506128}
 {"id": "web:120", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.35790515399840034}
 {"id": "web:120", "cue": "ATTENTION DISTRACTION", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.3741902421103029}
-{"id": "web:122", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.2703370897216752}
-{"id": "web:126", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.3649793872679755}
-{"id": "web:138", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.27382210510503285}
-{"id": "web:149", "cue": "LOW STOCK MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.3775814294467335}
-{"id": "web:150", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.13666083380327437}
-{"id": "mobile:168", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.2634961634680509}
-{"id": "mobile:168", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.06827086211070167}
-{"id": "mobile:186", "cue": "NAGGING", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.026761657919886477}
-{"id": "mobile:202", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.5184231606248279, "hit": true, "best_parser_iou": 0.5184231606248279}
-{"id": "mobile:205", "cue": "NAGGING", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.04727802680165962}
-{"id": "mobile:206", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.2951865349834659, "hit": false, "best_parser_iou": 0.2951865349834659}
-{"id": "mobile:218", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.02703004012360996}
-{"id": "mobile:230", "cue": "NAGGING", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.03233205565096902}
+{"id": "web:122", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.46900090290723373}
+{"id": "web:126", "cue": "COUNTDOWN TIMER", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.6463827982574858}
+{"id": "web:138", "cue": "LIMITED TIME MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": 0.8127655016199332, "hit": true, "best_parser_iou": 0.8127655016199332}
+{"id": "web:149", "cue": "LOW STOCK MESSAGE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.6364717647313693}
+{"id": "web:150", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.2253014842286004}
+{"id": "mobile:168", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.6980903870058118}
+{"id": "mobile:168", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.8594244139977135}
+{"id": "mobile:186", "cue": "NAGGING", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.9264337025457395}
+{"id": "mobile:202", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.34004323640632395, "hit": false, "best_parser_iou": 0.5184231606248279}
+{"id": "mobile:205", "cue": "NAGGING", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.9084950314030047}
+{"id": "mobile:206", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.5167367636725739, "hit": true, "best_parser_iou": 0.8640852589435235}
+{"id": "mobile:218", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.9336241971482562}
+{"id": "mobile:230", "cue": "NAGGING", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.9166459215429648}
 {"id": "mobile:233", "cue": "DISGUISED ADS", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.8576544982170382}
-{"id": "mobile:237", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.21481253793273355}
-{"id": "mobile:239", "cue": "NAGGING", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.020738157951495747}
-{"id": "mobile:239", "cue": "GAMIFICATION", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.024727448474633425}
-{"id": "mobile:244", "cue": "ATTENTION DISTRACTION", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.2592280397030194}
-{"id": "mobile:244", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.2573001338153744}
-{"id": "mobile:251", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.24900068284599142}
-{"id": "mobile:252", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.4130508672588367}
-{"id": "mobile:254", "cue": "DISGUISED ADS", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.08039799135110318}
-{"id": "mobile:262", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.5614992701252888}
-{"id": "mobile:268", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.2778755589340992}
-{"id": "mobile:271", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.0718006258167147}
-{"id": "mobile:278", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.27338424475802753}
-{"id": "mobile:278", "cue": "ATTENTION DISTRACTION", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.2767496530646872}
-{"id": "mobile:283", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.05440302327341134}
-{"id": "mobile:293", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.31665623568073}
-{"id": "mobile:294", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.08469296038171804}
-{"id": "mobile:296", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.13642522157611878}
-{"id": "mobile:298", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.33314099470825076}
-{"id": "mobile:302", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.22911518153665533, "hit": false, "best_parser_iou": 0.22911518153665533}
-{"id": "mobile:303", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.5245369216990211}
-{"id": "mobile:305", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.5028970720473602}
+{"id": "mobile:237", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": 0.9443615473728034, "hit": true, "best_parser_iou": 0.9443615473728034}
+{"id": "mobile:239", "cue": "NAGGING", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.9632282021604939}
+{"id": "mobile:239", "cue": "GAMIFICATION", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.9786458333333333}
+{"id": "mobile:244", "cue": "ATTENTION DISTRACTION", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.30280095863639706}
+{"id": "mobile:244", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.2826277901440142}
+{"id": "mobile:251", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.6029769216331218}
+{"id": "mobile:252", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.7584124701415009}
+{"id": "mobile:254", "cue": "DISGUISED ADS", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.401728470319589}
+{"id": "mobile:262", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.7709986118062893}
+{"id": "mobile:268", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.27957206401888496}
+{"id": "mobile:271", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.8357201145657546, "hit": true, "best_parser_iou": 0.8357201145657546}
+{"id": "mobile:278", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.7913244336084366}
+{"id": "mobile:278", "cue": "ATTENTION DISTRACTION", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.7842908000371746}
+{"id": "mobile:283", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": 0.5412386350707769, "hit": true, "best_parser_iou": 0.8415568398931327}
+{"id": "mobile:293", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.5027547153670964}
+{"id": "mobile:294", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.056086099553331915, "hit": false, "best_parser_iou": 0.507601789502357}
+{"id": "mobile:296", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": 0.2728690657741784, "hit": false, "best_parser_iou": 0.902519091571066}
+{"id": "mobile:298", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.6573756959276598}
+{"id": "mobile:302", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.6701625672954015}
+{"id": "mobile:303", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.7693511266761457}
+{"id": "mobile:305", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.4386994077777216, "hit": false, "best_parser_iou": 0.5028970720473602}
 {"id": "mobile:314", "cue": "DISGUISED ADS", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.7667972024718595}
-{"id": "mobile:315", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.13601011071232835}
-{"id": "mobile:317", "cue": "GAMIFICATION", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.3315501939017875}
-{"id": "mobile:317", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.3323150896572608}
-{"id": "mobile:318", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.16974088549613947}
-{"id": "mobile:321", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.2749367472947639}
-{"id": "mobile:323", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.2152708163864495, "hit": false, "best_parser_iou": 0.2152708163864495}
-{"id": "mobile:326", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.08854106397035752}
-{"id": "mobile:329", "cue": "DISGUISED ADS", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.1552672542102733}
+{"id": "mobile:315", "cue": "NAGGING", "source_status": "verified", "decision": "detected", "top_iou": 0.2891863374385293, "hit": false, "best_parser_iou": 0.6500966807349147}
+{"id": "mobile:317", "cue": "GAMIFICATION", "source_status": "verified", "decision": "detected", "top_iou": null, "hit": false, "best_parser_iou": 0.47544887725094914}
+{"id": "mobile:317", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.4771770018072443}
+{"id": "mobile:318", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.257227478766041, "hit": false, "best_parser_iou": 0.3998273302474339}
+{"id": "mobile:321", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.23643174862559252, "hit": false, "best_parser_iou": 0.7818885996117888}
+{"id": "mobile:323", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.7037255658454338, "hit": true, "best_parser_iou": 0.7037255658454338}
+{"id": "mobile:326", "cue": "DEFAULT CHOICE", "source_status": "verified", "decision": "detected", "top_iou": 0.0, "hit": false, "best_parser_iou": 0.3835622042271282}
+{"id": "mobile:329", "cue": "DISGUISED ADS", "source_status": "verified", "decision": "not_detected", "top_iou": null, "hit": false, "best_parser_iou": 0.45452175272272644}
