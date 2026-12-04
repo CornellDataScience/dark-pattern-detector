@@ -141,9 +141,9 @@ def cue_f1(labels, scores, threshold):
     return 2 * tp / (2 * tp + fp + fn) if tp + fp + fn else 0.0
 
 
-def scoreable(train_labels, validation_labels):
+def scoreable(train_labels, validation_labels, *other_partitions):
     return all(np.count_nonzero(y == value) >= 2
-               for y in (train_labels, validation_labels) for value in (0, 1))
+               for y in (train_labels, validation_labels, *other_partitions) for value in (0, 1))
 
 
 def choose_threshold(train_labels, validation_labels, scores):

@@ -1,0 +1,265 @@
+source_status,model,platform,cue,status,positive,negative,tp,fp,fn,tn,precision,recall,f1,auroc,scored_positive,scored_negative,scored,pairs,abstentions,coverage
+verified,ocr,mobile,ATTENTION DISTRACTION,eligible,2,64,0,0,2,64,0.0,0.0,0.0,0.96875,2,64,66,66,0,1.0
+verified,ocr,mobile,DEFAULT CHOICE,eligible,20,46,14,1,6,45,0.9333333333333333,0.7,0.8,0.9054347826086956,20,46,66,66,0,1.0
+verified,ocr,mobile,DISGUISED ADS,eligible,4,62,4,61,0,1,0.06153846153846154,1.0,0.11594202898550725,0.4193548387096774,4,62,66,66,0,1.0
+verified,ocr,mobile,GAMIFICATION,eligible,2,64,1,0,1,64,1.0,0.5,0.6666666666666666,0.9140625,2,64,66,66,0,1.0
+verified,ocr,mobile,NAGGING,eligible,11,55,6,6,5,49,0.5,0.5454545454545454,0.5217391304347826,0.8793388429752067,11,55,66,66,0,1.0
+verified,ocr,web,ACTIVITY MESSAGE,eligible,2,31,2,31,0,0,0.06060606060606061,1.0,0.11428571428571428,0.5645161290322581,2,31,33,33,0,1.0
+verified,ocr,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,0.90625,1,32,33,33,0,1.0
+verified,ocr,web,COUNTDOWN TIMER,eligible,6,27,6,23,0,4,0.20689655172413793,1.0,0.34285714285714286,0.6851851851851852,6,27,33,33,0,1.0
+verified,ocr,web,DEFAULT CHOICE,eligible,2,31,1,0,1,31,1.0,0.5,0.6666666666666666,1.0,2,31,33,33,0,1.0
+verified,ocr,web,HIGH DEMAND MESSAGE,sparse,0,33,0,0,0,33,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,ocr,web,LIMITED TIME MESSAGE,eligible,5,28,5,11,0,17,0.3125,1.0,0.47619047619047616,0.8214285714285714,5,28,33,33,0,1.0
+verified,ocr,web,LOW STOCK MESSAGE,eligible,4,29,4,28,0,1,0.125,1.0,0.2222222222222222,0.793103448275862,4,29,33,33,0,1.0
+unverified,ocr,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,mobile,DISGUISED ADS,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,mobile,NAGGING,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,ocr,web,ACTIVITY MESSAGE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,web,COUNTDOWN TIMER,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,web,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,web,HIGH DEMAND MESSAGE,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,ocr,web,LIMITED TIME MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,ocr,web,LOW STOCK MESSAGE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,clip,mobile,ATTENTION DISTRACTION,eligible,2,64,0,0,2,64,0.0,0.0,0.0,0.9765625,2,64,66,66,0,1.0
+verified,clip,mobile,DEFAULT CHOICE,eligible,20,46,19,17,1,29,0.5277777777777778,0.95,0.6785714285714286,0.8728260869565218,20,46,66,66,0,1.0
+verified,clip,mobile,DISGUISED ADS,eligible,4,62,1,5,3,57,0.16666666666666666,0.25,0.2,0.8467741935483871,4,62,66,66,0,1.0
+verified,clip,mobile,GAMIFICATION,eligible,2,64,0,0,2,64,0.0,0.0,0.0,0.8515625,2,64,66,66,0,1.0
+verified,clip,mobile,NAGGING,eligible,11,55,5,2,6,53,0.7142857142857143,0.45454545454545453,0.5555555555555556,0.7619834710743801,11,55,66,66,0,1.0
+verified,clip,web,ACTIVITY MESSAGE,eligible,2,31,0,1,2,30,0.0,0.0,0.0,0.25806451612903225,2,31,33,33,0,1.0
+verified,clip,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,1.0,1,32,33,33,0,1.0
+verified,clip,web,COUNTDOWN TIMER,eligible,6,27,1,6,5,21,0.14285714285714285,0.16666666666666666,0.15384615384615385,0.47530864197530864,6,27,33,33,0,1.0
+verified,clip,web,DEFAULT CHOICE,eligible,2,31,2,0,0,31,1.0,1.0,1.0,1.0,2,31,33,33,0,1.0
+verified,clip,web,HIGH DEMAND MESSAGE,sparse,0,33,0,0,0,33,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,clip,web,LIMITED TIME MESSAGE,eligible,5,28,0,2,5,26,0.0,0.0,0.0,0.6285714285714286,5,28,33,33,0,1.0
+verified,clip,web,LOW STOCK MESSAGE,eligible,4,29,3,0,1,29,1.0,0.75,0.8571428571428571,0.8793103448275861,4,29,33,33,0,1.0
+unverified,clip,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,mobile,NAGGING,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,clip,web,ACTIVITY MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,web,COUNTDOWN TIMER,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,web,DEFAULT CHOICE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,web,HIGH DEMAND MESSAGE,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,clip,web,LIMITED TIME MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,clip,web,LOW STOCK MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,geometry,mobile,ATTENTION DISTRACTION,eligible,2,64,0,0,2,64,0.0,0.0,0.0,0.9921875,2,64,66,66,0,1.0
+verified,geometry,mobile,DEFAULT CHOICE,eligible,20,46,18,11,2,35,0.6206896551724138,0.9,0.7346938775510204,0.9184782608695652,20,46,66,66,0,1.0
+verified,geometry,mobile,DISGUISED ADS,eligible,4,62,0,3,4,59,0.0,0.0,0.0,0.7741935483870968,4,62,66,66,0,1.0
+verified,geometry,mobile,GAMIFICATION,eligible,2,64,0,2,2,62,0.0,0.0,0.0,0.7890625,2,64,66,66,0,1.0
+verified,geometry,mobile,NAGGING,eligible,11,55,5,4,6,51,0.5555555555555556,0.45454545454545453,0.5,0.7388429752066116,11,55,66,66,0,1.0
+verified,geometry,web,ACTIVITY MESSAGE,eligible,2,31,0,0,2,31,0.0,0.0,0.0,0.6290322580645161,2,31,33,33,0,1.0
+verified,geometry,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,0.21875,1,32,33,33,0,1.0
+verified,geometry,web,COUNTDOWN TIMER,eligible,6,27,2,15,4,12,0.11764705882352941,0.3333333333333333,0.17391304347826086,0.2962962962962963,6,27,33,33,0,1.0
+verified,geometry,web,DEFAULT CHOICE,eligible,2,31,2,7,0,24,0.2222222222222222,1.0,0.36363636363636365,0.9193548387096775,2,31,33,33,0,1.0
+verified,geometry,web,HIGH DEMAND MESSAGE,sparse,0,33,0,0,0,33,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,geometry,web,LIMITED TIME MESSAGE,eligible,5,28,1,6,4,22,0.14285714285714285,0.2,0.16666666666666666,0.5,5,28,33,33,0,1.0
+verified,geometry,web,LOW STOCK MESSAGE,eligible,4,29,1,3,3,26,0.25,0.25,0.25,0.5689655172413792,4,29,33,33,0,1.0
+unverified,geometry,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,mobile,NAGGING,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,geometry,web,ACTIVITY MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,web,ATTENTION DISTRACTION,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,web,COUNTDOWN TIMER,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,web,DEFAULT CHOICE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,web,HIGH DEMAND MESSAGE,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,geometry,web,LIMITED TIME MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,geometry,web,LOW STOCK MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,majority,mobile,ATTENTION DISTRACTION,eligible,2,64,0,0,2,64,0.0,0.0,0.0,0.5,2,64,66,66,0,1.0
+verified,majority,mobile,DEFAULT CHOICE,eligible,20,46,0,0,20,46,0.0,0.0,0.0,0.5,20,46,66,66,0,1.0
+verified,majority,mobile,DISGUISED ADS,eligible,4,62,0,0,4,62,0.0,0.0,0.0,0.5,4,62,66,66,0,1.0
+verified,majority,mobile,GAMIFICATION,eligible,2,64,0,0,2,64,0.0,0.0,0.0,0.5,2,64,66,66,0,1.0
+verified,majority,mobile,NAGGING,eligible,11,55,0,0,11,55,0.0,0.0,0.0,0.5,11,55,66,66,0,1.0
+verified,majority,web,ACTIVITY MESSAGE,eligible,2,31,0,0,2,31,0.0,0.0,0.0,0.5,2,31,33,33,0,1.0
+verified,majority,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,0.5,1,32,33,33,0,1.0
+verified,majority,web,COUNTDOWN TIMER,eligible,6,27,0,0,6,27,0.0,0.0,0.0,0.5,6,27,33,33,0,1.0
+verified,majority,web,DEFAULT CHOICE,eligible,2,31,0,0,2,31,0.0,0.0,0.0,0.5,2,31,33,33,0,1.0
+verified,majority,web,HIGH DEMAND MESSAGE,sparse,0,33,0,0,0,33,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,majority,web,LIMITED TIME MESSAGE,eligible,5,28,0,0,5,28,0.0,0.0,0.0,0.5,5,28,33,33,0,1.0
+verified,majority,web,LOW STOCK MESSAGE,eligible,4,29,0,0,4,29,0.0,0.0,0.0,0.5,4,29,33,33,0,1.0
+unverified,majority,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,mobile,NAGGING,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,majority,web,ACTIVITY MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,web,COUNTDOWN TIMER,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,web,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,web,HIGH DEMAND MESSAGE,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,majority,web,LIMITED TIME MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,majority,web,LOW STOCK MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,dimensions,mobile,ATTENTION DISTRACTION,eligible,2,64,0,0,2,64,0.0,0.0,0.0,0.96875,2,64,66,66,0,1.0
+verified,dimensions,mobile,DEFAULT CHOICE,eligible,20,46,17,44,3,2,0.2786885245901639,0.85,0.41975308641975306,0.4576086956521739,20,46,66,66,0,1.0
+verified,dimensions,mobile,DISGUISED ADS,eligible,4,62,1,59,3,3,0.016666666666666666,0.25,0.03125,0.2600806451612903,4,62,66,66,0,1.0
+verified,dimensions,mobile,GAMIFICATION,eligible,2,64,0,0,2,64,0.0,0.0,0.0,0.73046875,2,64,66,66,0,1.0
+verified,dimensions,mobile,NAGGING,eligible,11,55,11,55,0,0,0.16666666666666666,1.0,0.2857142857142857,0.5917355371900826,11,55,66,66,0,1.0
+verified,dimensions,web,ACTIVITY MESSAGE,eligible,2,31,0,0,2,31,0.0,0.0,0.0,0.46774193548387094,2,31,33,33,0,1.0
+verified,dimensions,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,0.453125,1,32,33,33,0,1.0
+verified,dimensions,web,COUNTDOWN TIMER,eligible,6,27,1,6,5,21,0.14285714285714285,0.16666666666666666,0.15384615384615385,0.7006172839506173,6,27,33,33,0,1.0
+verified,dimensions,web,DEFAULT CHOICE,eligible,2,31,1,1,1,30,0.5,0.5,0.5,0.9112903225806451,2,31,33,33,0,1.0
+verified,dimensions,web,HIGH DEMAND MESSAGE,sparse,0,33,0,0,0,33,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,dimensions,web,LIMITED TIME MESSAGE,eligible,5,28,5,7,0,21,0.4166666666666667,1.0,0.5882352941176471,0.9357142857142857,5,28,33,33,0,1.0
+verified,dimensions,web,LOW STOCK MESSAGE,eligible,4,29,4,11,0,18,0.26666666666666666,1.0,0.42105263157894735,0.8663793103448276,4,29,33,33,0,1.0
+unverified,dimensions,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,mobile,DEFAULT CHOICE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,mobile,DISGUISED ADS,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,mobile,NAGGING,sparse,2,0,2,0,0,0,1.0,1.0,1.0,,2,0,2,2,0,1.0
+unverified,dimensions,web,ACTIVITY MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,web,COUNTDOWN TIMER,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,web,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,web,HIGH DEMAND MESSAGE,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,dimensions,web,LIMITED TIME MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,dimensions,web,LOW STOCK MESSAGE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,pooled_mlp,mobile,ATTENTION DISTRACTION,eligible,2,64,2,8,0,56,0.2,1.0,0.3333333333333333,0.9921875,2,64,66,66,0,1.0
+verified,pooled_mlp,mobile,DEFAULT CHOICE,eligible,20,46,18,5,2,41,0.782608695652174,0.9,0.8372093023255814,0.9369565217391304,20,46,66,66,0,1.0
+verified,pooled_mlp,mobile,DISGUISED ADS,eligible,4,62,3,21,1,41,0.125,0.75,0.21428571428571427,0.7016129032258065,4,62,66,66,0,1.0
+verified,pooled_mlp,mobile,GAMIFICATION,eligible,2,64,2,33,0,31,0.05714285714285714,1.0,0.10810810810810811,0.9296875,2,64,66,66,0,1.0
+verified,pooled_mlp,mobile,NAGGING,eligible,11,55,8,19,3,36,0.2962962962962963,0.7272727272727273,0.42105263157894735,0.7652892561983471,11,55,66,66,0,1.0
+verified,pooled_mlp,web,ACTIVITY MESSAGE,eligible,2,31,0,5,2,26,0.0,0.0,0.0,0.3064516129032258,2,31,33,33,0,1.0
+verified,pooled_mlp,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,1.0,1,32,33,33,0,1.0
+verified,pooled_mlp,web,COUNTDOWN TIMER,eligible,6,27,1,0,5,27,1.0,0.16666666666666666,0.2857142857142857,0.5925925925925926,6,27,33,33,0,1.0
+verified,pooled_mlp,web,DEFAULT CHOICE,eligible,2,31,2,1,0,30,0.6666666666666666,1.0,0.8,1.0,2,31,33,33,0,1.0
+verified,pooled_mlp,web,HIGH DEMAND MESSAGE,sparse,0,33,0,0,0,33,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,pooled_mlp,web,LIMITED TIME MESSAGE,eligible,5,28,3,7,2,21,0.3,0.6,0.4,0.6857142857142857,5,28,33,33,0,1.0
+verified,pooled_mlp,web,LOW STOCK MESSAGE,eligible,4,29,4,18,0,11,0.18181818181818182,1.0,0.3076923076923077,0.9310344827586207,4,29,33,33,0,1.0
+unverified,pooled_mlp,mobile,ATTENTION DISTRACTION,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,mobile,GAMIFICATION,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,mobile,NAGGING,sparse,2,0,2,0,0,0,1.0,1.0,1.0,,2,0,2,2,0,1.0
+unverified,pooled_mlp,web,ACTIVITY MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,web,COUNTDOWN TIMER,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,web,DEFAULT CHOICE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,web,HIGH DEMAND MESSAGE,sparse,2,0,1,0,1,0,1.0,0.5,0.6666666666666666,,2,0,2,2,0,1.0
+unverified,pooled_mlp,web,LIMITED TIME MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,pooled_mlp,web,LOW STOCK MESSAGE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,transformer,mobile,ATTENTION DISTRACTION,eligible,2,64,0,3,2,61,0.0,0.0,0.0,0.9375,2,64,66,66,0,1.0
+verified,transformer,mobile,DEFAULT CHOICE,eligible,20,46,14,5,6,41,0.7368421052631579,0.7,0.717948717948718,0.9163043478260869,20,46,66,66,0,1.0
+verified,transformer,mobile,DISGUISED ADS,eligible,4,62,0,17,4,45,0.0,0.0,0.0,0.6048387096774193,4,62,66,66,0,1.0
+verified,transformer,mobile,GAMIFICATION,eligible,2,64,2,3,0,61,0.4,1.0,0.5714285714285714,0.984375,2,64,66,66,0,1.0
+verified,transformer,mobile,NAGGING,eligible,11,55,6,9,5,46,0.4,0.5454545454545454,0.46153846153846156,0.775206611570248,11,55,66,66,0,1.0
+verified,transformer,web,ACTIVITY MESSAGE,eligible,2,31,0,4,2,27,0.0,0.0,0.0,0.6129032258064516,2,31,33,33,0,1.0
+verified,transformer,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,1.0,1,32,33,33,0,1.0
+verified,transformer,web,COUNTDOWN TIMER,eligible,6,27,1,8,5,19,0.1111111111111111,0.16666666666666666,0.13333333333333333,0.5987654320987654,6,27,33,33,0,1.0
+verified,transformer,web,DEFAULT CHOICE,eligible,2,31,2,1,0,30,0.6666666666666666,1.0,0.8,1.0,2,31,33,33,0,1.0
+verified,transformer,web,HIGH DEMAND MESSAGE,sparse,0,33,0,1,0,32,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,transformer,web,LIMITED TIME MESSAGE,eligible,5,28,3,13,2,15,0.1875,0.6,0.2857142857142857,0.5428571428571429,5,28,33,33,0,1.0
+verified,transformer,web,LOW STOCK MESSAGE,eligible,4,29,4,24,0,5,0.14285714285714285,1.0,0.25,0.939655172413793,4,29,33,33,0,1.0
+unverified,transformer,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,mobile,NAGGING,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,transformer,web,ACTIVITY MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,web,COUNTDOWN TIMER,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,web,DEFAULT CHOICE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,web,HIGH DEMAND MESSAGE,sparse,2,0,1,0,1,0,1.0,0.5,0.6666666666666666,,2,0,2,2,0,1.0
+unverified,transformer,web,LIMITED TIME MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,transformer,web,LOW STOCK MESSAGE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,qwen3_vl_2b,mobile,ATTENTION DISTRACTION,eligible,2,64,0,10,2,54,0.0,0.0,0.0,0.26171875,2,64,66,66,0,1.0
+verified,qwen3_vl_2b,mobile,DEFAULT CHOICE,eligible,20,46,7,10,13,36,0.4117647058823529,0.35,0.3783783783783784,0.6456521739130435,20,46,66,66,0,1.0
+verified,qwen3_vl_2b,mobile,DISGUISED ADS,eligible,4,62,3,26,1,36,0.10344827586206896,0.75,0.18181818181818182,0.6653225806451614,4,62,66,66,0,1.0
+verified,qwen3_vl_2b,mobile,GAMIFICATION,eligible,2,64,0,2,2,62,0.0,0.0,0.0,0.9296875,2,64,66,66,0,1.0
+verified,qwen3_vl_2b,mobile,NAGGING,eligible,11,55,8,16,3,39,0.3333333333333333,0.7272727272727273,0.45714285714285713,0.7958677685950413,11,55,66,66,0,1.0
+verified,qwen3_vl_2b,web,ACTIVITY MESSAGE,eligible,2,31,2,2,0,29,0.5,1.0,0.6666666666666666,1.0,2,31,33,33,0,1.0
+verified,qwen3_vl_2b,web,ATTENTION DISTRACTION,sparse,1,32,1,6,0,26,0.14285714285714285,1.0,0.25,0.921875,1,32,33,33,0,1.0
+verified,qwen3_vl_2b,web,COUNTDOWN TIMER,eligible,6,27,5,2,1,25,0.7142857142857143,0.8333333333333334,0.7692307692307693,0.9691358024691358,6,27,33,33,0,1.0
+verified,qwen3_vl_2b,web,DEFAULT CHOICE,eligible,2,31,0,4,2,27,0.0,0.0,0.0,0.7741935483870968,2,31,33,33,0,1.0
+verified,qwen3_vl_2b,web,HIGH DEMAND MESSAGE,sparse,0,33,0,4,0,29,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,qwen3_vl_2b,web,LIMITED TIME MESSAGE,eligible,5,28,4,8,1,20,0.3333333333333333,0.8,0.47058823529411764,0.8928571428571429,5,28,33,33,0,1.0
+verified,qwen3_vl_2b,web,LOW STOCK MESSAGE,eligible,4,29,4,3,0,26,0.5714285714285714,1.0,0.7272727272727273,0.9568965517241379,4,29,33,33,0,1.0
+unverified,qwen3_vl_2b,mobile,ATTENTION DISTRACTION,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,mobile,NAGGING,sparse,2,0,2,0,0,0,1.0,1.0,1.0,,2,0,2,2,0,1.0
+unverified,qwen3_vl_2b,web,ACTIVITY MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,web,COUNTDOWN TIMER,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,web,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,web,HIGH DEMAND MESSAGE,sparse,2,0,2,0,0,0,1.0,1.0,1.0,,2,0,2,2,0,1.0
+unverified,qwen3_vl_2b,web,LIMITED TIME MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,qwen3_vl_2b,web,LOW STOCK MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,without_image,mobile,ATTENTION DISTRACTION,eligible,2,64,2,16,0,48,0.1111111111111111,1.0,0.2,0.8984375,2,64,66,66,0,1.0
+verified,without_image,mobile,DEFAULT CHOICE,eligible,20,46,17,2,3,44,0.8947368421052632,0.85,0.8717948717948718,0.9771739130434782,20,46,66,66,0,1.0
+verified,without_image,mobile,DISGUISED ADS,eligible,4,62,0,7,4,55,0.0,0.0,0.0,0.5524193548387097,4,62,66,66,0,1.0
+verified,without_image,mobile,GAMIFICATION,eligible,2,64,1,2,1,62,0.3333333333333333,0.5,0.4,0.8515625,2,64,66,66,0,1.0
+verified,without_image,mobile,NAGGING,eligible,11,55,6,5,5,50,0.5454545454545454,0.5454545454545454,0.5454545454545454,0.8033057851239669,11,55,66,66,0,1.0
+verified,without_image,web,ACTIVITY MESSAGE,eligible,2,31,1,8,1,23,0.1111111111111111,0.5,0.18181818181818182,0.596774193548387,2,31,33,33,0,1.0
+verified,without_image,web,ATTENTION DISTRACTION,sparse,1,32,0,1,1,31,0.0,0.0,0.0,0.46875,1,32,33,33,0,1.0
+verified,without_image,web,COUNTDOWN TIMER,eligible,6,27,5,11,1,16,0.3125,0.8333333333333334,0.45454545454545453,0.7839506172839507,6,27,33,33,0,1.0
+verified,without_image,web,DEFAULT CHOICE,eligible,2,31,1,1,1,30,0.5,0.5,0.5,0.9838709677419355,2,31,33,33,0,1.0
+verified,without_image,web,HIGH DEMAND MESSAGE,sparse,0,33,0,0,0,33,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,without_image,web,LIMITED TIME MESSAGE,eligible,5,28,3,18,2,10,0.14285714285714285,0.6,0.23076923076923078,0.4714285714285714,5,28,33,33,0,1.0
+verified,without_image,web,LOW STOCK MESSAGE,eligible,4,29,3,13,1,16,0.1875,0.75,0.3,0.7155172413793104,4,29,33,33,0,1.0
+unverified,without_image,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,mobile,NAGGING,sparse,2,0,2,0,0,0,1.0,1.0,1.0,,2,0,2,2,0,1.0
+unverified,without_image,web,ACTIVITY MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,web,COUNTDOWN TIMER,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,web,DEFAULT CHOICE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,web,HIGH DEMAND MESSAGE,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,without_image,web,LIMITED TIME MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_image,web,LOW STOCK MESSAGE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,without_text,mobile,ATTENTION DISTRACTION,eligible,2,64,0,1,2,63,0.0,0.0,0.0,0.9140625,2,64,66,66,0,1.0
+verified,without_text,mobile,DEFAULT CHOICE,eligible,20,46,17,10,3,36,0.6296296296296297,0.85,0.723404255319149,0.9271739130434782,20,46,66,66,0,1.0
+verified,without_text,mobile,DISGUISED ADS,eligible,4,62,0,22,4,40,0.0,0.0,0.0,0.564516129032258,4,62,66,66,0,1.0
+verified,without_text,mobile,GAMIFICATION,eligible,2,64,2,3,0,61,0.4,1.0,0.5714285714285714,0.984375,2,64,66,66,0,1.0
+verified,without_text,mobile,NAGGING,eligible,11,55,8,19,3,36,0.2962962962962963,0.7272727272727273,0.42105263157894735,0.8082644628099174,11,55,66,66,0,1.0
+verified,without_text,web,ACTIVITY MESSAGE,eligible,2,31,0,4,2,27,0.0,0.0,0.0,0.5967741935483871,2,31,33,33,0,1.0
+verified,without_text,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,1.0,1,32,33,33,0,1.0
+verified,without_text,web,COUNTDOWN TIMER,eligible,6,27,4,10,2,17,0.2857142857142857,0.6666666666666666,0.4,0.6419753086419754,6,27,33,33,0,1.0
+verified,without_text,web,DEFAULT CHOICE,eligible,2,31,2,1,0,30,0.6666666666666666,1.0,0.8,1.0,2,31,33,33,0,1.0
+verified,without_text,web,HIGH DEMAND MESSAGE,sparse,0,33,0,1,0,32,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,without_text,web,LIMITED TIME MESSAGE,eligible,5,28,3,8,2,20,0.2727272727272727,0.6,0.375,0.5071428571428571,5,28,33,33,0,1.0
+verified,without_text,web,LOW STOCK MESSAGE,eligible,4,29,4,20,0,9,0.16666666666666666,1.0,0.2857142857142857,0.9827586206896551,4,29,33,33,0,1.0
+unverified,without_text,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,mobile,GAMIFICATION,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,mobile,NAGGING,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,without_text,web,ACTIVITY MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,web,COUNTDOWN TIMER,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,web,DEFAULT CHOICE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,web,HIGH DEMAND MESSAGE,sparse,2,0,1,0,1,0,1.0,0.5,0.6666666666666666,,2,0,2,2,0,1.0
+unverified,without_text,web,LIMITED TIME MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_text,web,LOW STOCK MESSAGE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+verified,without_geometry,mobile,ATTENTION DISTRACTION,eligible,2,64,1,7,1,57,0.125,0.5,0.2,0.921875,2,64,66,66,0,1.0
+verified,without_geometry,mobile,DEFAULT CHOICE,eligible,20,46,15,6,5,40,0.7142857142857143,0.75,0.7317073170731707,0.892391304347826,20,46,66,66,0,1.0
+verified,without_geometry,mobile,DISGUISED ADS,eligible,4,62,0,14,4,48,0.0,0.0,0.0,0.6088709677419354,4,62,66,66,0,1.0
+verified,without_geometry,mobile,GAMIFICATION,eligible,2,64,2,5,0,59,0.2857142857142857,1.0,0.4444444444444444,0.96875,2,64,66,66,0,1.0
+verified,without_geometry,mobile,NAGGING,eligible,11,55,5,8,6,47,0.38461538461538464,0.45454545454545453,0.4166666666666667,0.7785123966942149,11,55,66,66,0,1.0
+verified,without_geometry,web,ACTIVITY MESSAGE,eligible,2,31,0,4,2,27,0.0,0.0,0.0,0.5806451612903225,2,31,33,33,0,1.0
+verified,without_geometry,web,ATTENTION DISTRACTION,sparse,1,32,0,0,1,32,0.0,0.0,0.0,0.96875,1,32,33,33,0,1.0
+verified,without_geometry,web,COUNTDOWN TIMER,eligible,6,27,1,6,5,21,0.14285714285714285,0.16666666666666666,0.15384615384615385,0.5432098765432098,6,27,33,33,0,1.0
+verified,without_geometry,web,DEFAULT CHOICE,eligible,2,31,2,1,0,30,0.6666666666666666,1.0,0.8,1.0,2,31,33,33,0,1.0
+verified,without_geometry,web,HIGH DEMAND MESSAGE,sparse,0,33,0,1,0,32,0.0,0.0,0.0,,0,33,33,33,0,1.0
+verified,without_geometry,web,LIMITED TIME MESSAGE,eligible,5,28,2,15,3,13,0.11764705882352941,0.4,0.18181818181818182,0.5142857142857142,5,28,33,33,0,1.0
+verified,without_geometry,web,LOW STOCK MESSAGE,eligible,4,29,4,16,0,13,0.2,1.0,0.3333333333333333,0.9310344827586207,4,29,33,33,0,1.0
+unverified,without_geometry,mobile,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,mobile,DEFAULT CHOICE,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,mobile,DISGUISED ADS,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,mobile,GAMIFICATION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,mobile,NAGGING,sparse,2,0,0,0,2,0,0.0,0.0,0.0,,2,0,2,2,0,1.0
+unverified,without_geometry,web,ACTIVITY MESSAGE,sparse,0,2,0,1,0,1,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,web,ATTENTION DISTRACTION,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,web,COUNTDOWN TIMER,sparse,0,2,0,0,0,2,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,web,DEFAULT CHOICE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,web,HIGH DEMAND MESSAGE,sparse,2,0,1,0,1,0,1.0,0.5,0.6666666666666666,,2,0,2,2,0,1.0
+unverified,without_geometry,web,LIMITED TIME MESSAGE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0
+unverified,without_geometry,web,LOW STOCK MESSAGE,sparse,0,2,0,2,0,0,0.0,0.0,0.0,,0,2,2,2,0,1.0

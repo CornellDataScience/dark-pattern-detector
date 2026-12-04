@@ -1,0 +1,585 @@
+{"id": "web:1", "cue": "ACTIVITY MESSAGE", "score": 0.9964063763618469, "decision": "detected"}
+{"id": "web:1", "cue": "ATTENTION DISTRACTION", "score": 0.10669060051441193, "decision": "not_detected"}
+{"id": "web:1", "cue": "COUNTDOWN TIMER", "score": 0.00012339458044152707, "decision": "not_detected"}
+{"id": "web:1", "cue": "DEFAULT CHOICE", "score": 0.16451646387577057, "decision": "not_detected"}
+{"id": "web:1", "cue": "HIGH DEMAND MESSAGE", "score": 0.9998205304145813, "decision": "detected"}
+{"id": "web:1", "cue": "LIMITED TIME MESSAGE", "score": 0.006692850962281227, "decision": "not_detected"}
+{"id": "web:1", "cue": "LOW STOCK MESSAGE", "score": 6.144174221844878e-06, "decision": "not_detected"}
+{"id": "web:10", "cue": "ACTIVITY MESSAGE", "score": 1.8925147742265835e-05, "decision": "not_detected"}
+{"id": "web:10", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected"}
+{"id": "web:10", "cue": "COUNTDOWN TIMER", "score": 0.04742587357759476, "decision": "not_detected"}
+{"id": "web:10", "cue": "DEFAULT CHOICE", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "web:10", "cue": "HIGH DEMAND MESSAGE", "score": 0.0015011822106316686, "decision": "not_detected"}
+{"id": "web:10", "cue": "LIMITED TIME MESSAGE", "score": 0.07585818320512772, "decision": "not_detected"}
+{"id": "web:10", "cue": "LOW STOCK MESSAGE", "score": 4.785094461112749e-06, "decision": "not_detected"}
+{"id": "web:21", "cue": "ACTIVITY MESSAGE", "score": 0.8354835510253906, "decision": "detected"}
+{"id": "web:21", "cue": "ATTENTION DISTRACTION", "score": 0.06008664891123772, "decision": "not_detected"}
+{"id": "web:21", "cue": "COUNTDOWN TIMER", "score": 1.9947297005273867e-06, "decision": "not_detected"}
+{"id": "web:21", "cue": "DEFAULT CHOICE", "score": 0.00970847625285387, "decision": "not_detected"}
+{"id": "web:21", "cue": "HIGH DEMAND MESSAGE", "score": 0.9998205304145813, "decision": "detected"}
+{"id": "web:21", "cue": "LIMITED TIME MESSAGE", "score": 0.0035936026833951473, "decision": "not_detected"}
+{"id": "web:21", "cue": "LOW STOCK MESSAGE", "score": 1.473898100812221e-05, "decision": "not_detected"}
+{"id": "web:26", "cue": "ACTIVITY MESSAGE", "score": 3.120191104244441e-05, "decision": "not_detected"}
+{"id": "web:26", "cue": "ATTENTION DISTRACTION", "score": 0.012431650422513485, "decision": "not_detected"}
+{"id": "web:26", "cue": "COUNTDOWN TIMER", "score": 2.2603242086915998e-06, "decision": "not_detected"}
+{"id": "web:26", "cue": "DEFAULT CHOICE", "score": 0.957912266254425, "decision": "detected"}
+{"id": "web:26", "cue": "HIGH DEMAND MESSAGE", "score": 1.3007128472963814e-05, "decision": "not_detected"}
+{"id": "web:26", "cue": "LIMITED TIME MESSAGE", "score": 0.0015011822106316686, "decision": "not_detected"}
+{"id": "web:26", "cue": "LOW STOCK MESSAGE", "score": 0.06754668802022934, "decision": "not_detected"}
+{"id": "web:28", "cue": "ACTIVITY MESSAGE", "score": 0.0001398220774717629, "decision": "not_detected"}
+{"id": "web:28", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "web:28", "cue": "COUNTDOWN TIMER", "score": 3.288748985141865e-06, "decision": "not_detected"}
+{"id": "web:28", "cue": "DEFAULT CHOICE", "score": 0.008577484637498856, "decision": "not_detected"}
+{"id": "web:28", "cue": "HIGH DEMAND MESSAGE", "score": 0.0013250223128125072, "decision": "not_detected"}
+{"id": "web:28", "cue": "LIMITED TIME MESSAGE", "score": 1.3007128472963814e-05, "decision": "not_detected"}
+{"id": "web:28", "cue": "LOW STOCK MESSAGE", "score": 3.288748985141865e-06, "decision": "not_detected"}
+{"id": "web:30", "cue": "ACTIVITY MESSAGE", "score": 0.6513549089431763, "decision": "detected"}
+{"id": "web:30", "cue": "ATTENTION DISTRACTION", "score": 0.010986942797899246, "decision": "not_detected"}
+{"id": "web:30", "cue": "COUNTDOWN TIMER", "score": 2.4300239601871e-05, "decision": "not_detected"}
+{"id": "web:30", "cue": "DEFAULT CHOICE", "score": 0.2689414322376251, "decision": "not_detected"}
+{"id": "web:30", "cue": "HIGH DEMAND MESSAGE", "score": 0.005220125894993544, "decision": "not_detected"}
+{"id": "web:30", "cue": "LIMITED TIME MESSAGE", "score": 1.0129991096619051e-05, "decision": "not_detected"}
+{"id": "web:30", "cue": "LOW STOCK MESSAGE", "score": 0.0001795279822545126, "decision": "not_detected"}
+{"id": "web:32", "cue": "ACTIVITY MESSAGE", "score": 5.144221358932555e-05, "decision": "not_detected"}
+{"id": "web:32", "cue": "ATTENTION DISTRACTION", "score": 0.22270014882087708, "decision": "not_detected"}
+{"id": "web:32", "cue": "COUNTDOWN TIMER", "score": 2.2603242086915998e-06, "decision": "not_detected"}
+{"id": "web:32", "cue": "DEFAULT CHOICE", "score": 0.04208773002028465, "decision": "not_detected"}
+{"id": "web:32", "cue": "HIGH DEMAND MESSAGE", "score": 0.0019267345778644085, "decision": "not_detected"}
+{"id": "web:32", "cue": "LIMITED TIME MESSAGE", "score": 0.005220125894993544, "decision": "not_detected"}
+{"id": "web:32", "cue": "LOW STOCK MESSAGE", "score": 0.004609571769833565, "decision": "not_detected"}
+{"id": "web:45", "cue": "ACTIVITY MESSAGE", "score": 0.0031726828310638666, "decision": "not_detected"}
+{"id": "web:45", "cue": "ATTENTION DISTRACTION", "score": 0.005911069456487894, "decision": "not_detected"}
+{"id": "web:45", "cue": "COUNTDOWN TIMER", "score": 0.8933094143867493, "decision": "not_detected"}
+{"id": "web:45", "cue": "DEFAULT CHOICE", "score": 0.9740425944328308, "decision": "detected"}
+{"id": "web:45", "cue": "HIGH DEMAND MESSAGE", "score": 0.2689414322376251, "decision": "not_detected"}
+{"id": "web:45", "cue": "LIMITED TIME MESSAGE", "score": 0.9999687671661377, "decision": "detected"}
+{"id": "web:45", "cue": "LOW STOCK MESSAGE", "score": 0.006692850962281227, "decision": "not_detected"}
+{"id": "web:47", "cue": "ACTIVITY MESSAGE", "score": 0.01798621006309986, "decision": "not_detected"}
+{"id": "web:47", "cue": "ATTENTION DISTRACTION", "score": 0.08509904891252518, "decision": "not_detected"}
+{"id": "web:47", "cue": "COUNTDOWN TIMER", "score": 0.002800926798954606, "decision": "not_detected"}
+{"id": "web:47", "cue": "DEFAULT CHOICE", "score": 0.22270014882087708, "decision": "not_detected"}
+{"id": "web:47", "cue": "HIGH DEMAND MESSAGE", "score": 0.11920291185379028, "decision": "not_detected"}
+{"id": "web:47", "cue": "LIMITED TIME MESSAGE", "score": 0.3208213150501251, "decision": "not_detected"}
+{"id": "web:47", "cue": "LOW STOCK MESSAGE", "score": 0.022977370768785477, "decision": "not_detected"}
+{"id": "web:48", "cue": "ACTIVITY MESSAGE", "score": 6.144174221844878e-06, "decision": "not_detected"}
+{"id": "web:48", "cue": "ATTENTION DISTRACTION", "score": 0.04742587357759476, "decision": "not_detected"}
+{"id": "web:48", "cue": "COUNTDOWN TIMER", "score": 2.902311962316162e-06, "decision": "not_detected"}
+{"id": "web:48", "cue": "DEFAULT CHOICE", "score": 0.9149009585380554, "decision": "not_detected"}
+{"id": "web:48", "cue": "HIGH DEMAND MESSAGE", "score": 2.7535690605873242e-05, "decision": "not_detected"}
+{"id": "web:48", "cue": "LIMITED TIME MESSAGE", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "web:48", "cue": "LOW STOCK MESSAGE", "score": 2.1444948288262822e-05, "decision": "not_detected"}
+{"id": "web:49", "cue": "ACTIVITY MESSAGE", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "web:49", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "web:49", "cue": "COUNTDOWN TIMER", "score": 1.473898100812221e-05, "decision": "not_detected"}
+{"id": "web:49", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected"}
+{"id": "web:49", "cue": "HIGH DEMAND MESSAGE", "score": 0.06754668802022934, "decision": "not_detected"}
+{"id": "web:49", "cue": "LIMITED TIME MESSAGE", "score": 2.7535690605873242e-05, "decision": "not_detected"}
+{"id": "web:49", "cue": "LOW STOCK MESSAGE", "score": 0.00015843621804378927, "decision": "not_detected"}
+{"id": "web:52", "cue": "ACTIVITY MESSAGE", "score": 0.0013250223128125072, "decision": "not_detected"}
+{"id": "web:52", "cue": "ATTENTION DISTRACTION", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "web:52", "cue": "COUNTDOWN TIMER", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "web:52", "cue": "DEFAULT CHOICE", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "web:52", "cue": "HIGH DEMAND MESSAGE", "score": 0.24508501589298248, "decision": "not_detected"}
+{"id": "web:52", "cue": "LIMITED TIME MESSAGE", "score": 0.9875683188438416, "decision": "detected"}
+{"id": "web:52", "cue": "LOW STOCK MESSAGE", "score": 0.9999938011169434, "decision": "detected"}
+{"id": "web:56", "cue": "ACTIVITY MESSAGE", "score": 0.00023050671734381467, "decision": "not_detected"}
+{"id": "web:56", "cue": "ATTENTION DISTRACTION", "score": 0.03308597952127457, "decision": "not_detected"}
+{"id": "web:56", "cue": "COUNTDOWN TIMER", "score": 1.5534977819697815e-06, "decision": "not_detected"}
+{"id": "web:56", "cue": "DEFAULT CHOICE", "score": 0.022977370768785477, "decision": "not_detected"}
+{"id": "web:56", "cue": "HIGH DEMAND MESSAGE", "score": 0.014063626527786255, "decision": "not_detected"}
+{"id": "web:56", "cue": "LIMITED TIME MESSAGE", "score": 6.475948453044111e-07, "decision": "not_detected"}
+{"id": "web:56", "cue": "LOW STOCK MESSAGE", "score": 0.00012339458044152707, "decision": "not_detected"}
+{"id": "web:57", "cue": "ACTIVITY MESSAGE", "score": 8.481104305246845e-05, "decision": "not_detected"}
+{"id": "web:57", "cue": "ATTENTION DISTRACTION", "score": 0.622459352016449, "decision": "detected"}
+{"id": "web:57", "cue": "COUNTDOWN TIMER", "score": 1.9947297005273867e-06, "decision": "not_detected"}
+{"id": "web:57", "cue": "DEFAULT CHOICE", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "web:57", "cue": "HIGH DEMAND MESSAGE", "score": 0.9859364032745361, "decision": "detected"}
+{"id": "web:57", "cue": "LIMITED TIME MESSAGE", "score": 5.043474402555148e-07, "decision": "not_detected"}
+{"id": "web:57", "cue": "LOW STOCK MESSAGE", "score": 0.00012339458044152707, "decision": "not_detected"}
+{"id": "web:60", "cue": "ACTIVITY MESSAGE", "score": 0.00010889690020121634, "decision": "not_detected"}
+{"id": "web:60", "cue": "ATTENTION DISTRACTION", "score": 0.04742587357759476, "decision": "not_detected"}
+{"id": "web:60", "cue": "COUNTDOWN TIMER", "score": 3.7266393064783188e-06, "decision": "not_detected"}
+{"id": "web:60", "cue": "DEFAULT CHOICE", "score": 0.0011695101857185364, "decision": "not_detected"}
+{"id": "web:60", "cue": "HIGH DEMAND MESSAGE", "score": 0.18242551386356354, "decision": "not_detected"}
+{"id": "web:60", "cue": "LIMITED TIME MESSAGE", "score": 0.04742587357759476, "decision": "not_detected"}
+{"id": "web:60", "cue": "LOW STOCK MESSAGE", "score": 2.1444948288262822e-05, "decision": "not_detected"}
+{"id": "web:76", "cue": "ACTIVITY MESSAGE", "score": 0.002800926798954606, "decision": "not_detected"}
+{"id": "web:76", "cue": "ATTENTION DISTRACTION", "score": 0.8933094143867493, "decision": "detected"}
+{"id": "web:76", "cue": "COUNTDOWN TIMER", "score": 1.3007128472963814e-05, "decision": "not_detected"}
+{"id": "web:76", "cue": "DEFAULT CHOICE", "score": 0.6513549089431763, "decision": "not_detected"}
+{"id": "web:76", "cue": "HIGH DEMAND MESSAGE", "score": 0.01590639166533947, "decision": "not_detected"}
+{"id": "web:76", "cue": "LIMITED TIME MESSAGE", "score": 0.0015011822106316686, "decision": "not_detected"}
+{"id": "web:76", "cue": "LOW STOCK MESSAGE", "score": 1.1478769010864198e-05, "decision": "not_detected"}
+{"id": "web:77", "cue": "ACTIVITY MESSAGE", "score": 6.605214002775028e-05, "decision": "not_detected"}
+{"id": "web:77", "cue": "ATTENTION DISTRACTION", "score": 0.00247262348420918, "decision": "not_detected"}
+{"id": "web:77", "cue": "COUNTDOWN TIMER", "score": 1.4449800289639825e-07, "decision": "not_detected"}
+{"id": "web:77", "cue": "DEFAULT CHOICE", "score": 0.002182716503739357, "decision": "not_detected"}
+{"id": "web:77", "cue": "HIGH DEMAND MESSAGE", "score": 0.037326883524656296, "decision": "not_detected"}
+{"id": "web:77", "cue": "LIMITED TIME MESSAGE", "score": 1.8553909342244879e-07, "decision": "not_detected"}
+{"id": "web:77", "cue": "LOW STOCK MESSAGE", "score": 0.00970847625285387, "decision": "not_detected"}
+{"id": "web:85", "cue": "ACTIVITY MESSAGE", "score": 0.0004305570910219103, "decision": "not_detected"}
+{"id": "web:85", "cue": "ATTENTION DISTRACTION", "score": 0.18242551386356354, "decision": "not_detected"}
+{"id": "web:85", "cue": "COUNTDOWN TIMER", "score": 0.9046505093574524, "decision": "not_detected"}
+{"id": "web:85", "cue": "DEFAULT CHOICE", "score": 0.11920291185379028, "decision": "not_detected"}
+{"id": "web:85", "cue": "HIGH DEMAND MESSAGE", "score": 0.01798621006309986, "decision": "not_detected"}
+{"id": "web:85", "cue": "LIMITED TIME MESSAGE", "score": 0.6513549089431763, "decision": "not_detected"}
+{"id": "web:85", "cue": "LOW STOCK MESSAGE", "score": 0.0035936026833951473, "decision": "not_detected"}
+{"id": "web:92", "cue": "ACTIVITY MESSAGE", "score": 5.144221358932555e-05, "decision": "not_detected"}
+{"id": "web:92", "cue": "ATTENTION DISTRACTION", "score": 0.005911069456487894, "decision": "not_detected"}
+{"id": "web:92", "cue": "COUNTDOWN TIMER", "score": 0.00023050671734381467, "decision": "not_detected"}
+{"id": "web:92", "cue": "DEFAULT CHOICE", "score": 0.08509904891252518, "decision": "not_detected"}
+{"id": "web:92", "cue": "HIGH DEMAND MESSAGE", "score": 0.4378235340118408, "decision": "not_detected"}
+{"id": "web:92", "cue": "LIMITED TIME MESSAGE", "score": 0.9820137619972229, "decision": "detected"}
+{"id": "web:92", "cue": "LOW STOCK MESSAGE", "score": 0.9999998807907104, "decision": "detected"}
+{"id": "web:94", "cue": "ACTIVITY MESSAGE", "score": 0.9046505093574524, "decision": "detected"}
+{"id": "web:94", "cue": "ATTENTION DISTRACTION", "score": 0.6791787147521973, "decision": "detected"}
+{"id": "web:94", "cue": "COUNTDOWN TIMER", "score": 4.785094461112749e-06, "decision": "not_detected"}
+{"id": "web:94", "cue": "DEFAULT CHOICE", "score": 0.9988304972648621, "decision": "detected"}
+{"id": "web:94", "cue": "HIGH DEMAND MESSAGE", "score": 0.9999997615814209, "decision": "detected"}
+{"id": "web:94", "cue": "LIMITED TIME MESSAGE", "score": 0.00033535013790242374, "decision": "not_detected"}
+{"id": "web:94", "cue": "LOW STOCK MESSAGE", "score": 9.422445828022319e-07, "decision": "not_detected"}
+{"id": "web:100", "cue": "ACTIVITY MESSAGE", "score": 0.0010322310263291001, "decision": "not_detected"}
+{"id": "web:100", "cue": "ATTENTION DISTRACTION", "score": 0.037326883524656296, "decision": "not_detected"}
+{"id": "web:100", "cue": "COUNTDOWN TIMER", "score": 0.9998766183853149, "decision": "detected"}
+{"id": "web:100", "cue": "DEFAULT CHOICE", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "web:100", "cue": "HIGH DEMAND MESSAGE", "score": 0.4073334336280823, "decision": "not_detected"}
+{"id": "web:100", "cue": "LIMITED TIME MESSAGE", "score": 0.9999998807907104, "decision": "detected"}
+{"id": "web:100", "cue": "LOW STOCK MESSAGE", "score": 0.0035936026833951473, "decision": "not_detected"}
+{"id": "web:101", "cue": "ACTIVITY MESSAGE", "score": 1.760343138812459e-06, "decision": "not_detected"}
+{"id": "web:101", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "web:101", "cue": "COUNTDOWN TIMER", "score": 3.9278620533877984e-07, "decision": "not_detected"}
+{"id": "web:101", "cue": "DEFAULT CHOICE", "score": 0.9525741338729858, "decision": "detected"}
+{"id": "web:101", "cue": "HIGH DEMAND MESSAGE", "score": 3.535625000949949e-05, "decision": "not_detected"}
+{"id": "web:101", "cue": "LIMITED TIME MESSAGE", "score": 5.043474402555148e-07, "decision": "not_detected"}
+{"id": "web:101", "cue": "LOW STOCK MESSAGE", "score": 0.9994471669197083, "decision": "detected"}
+{"id": "web:103", "cue": "ACTIVITY MESSAGE", "score": 6.962256520637311e-06, "decision": "not_detected"}
+{"id": "web:103", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "web:103", "cue": "COUNTDOWN TIMER", "score": 5.715004363082699e-07, "decision": "not_detected"}
+{"id": "web:103", "cue": "DEFAULT CHOICE", "score": 0.8519527316093445, "decision": "not_detected"}
+{"id": "web:103", "cue": "HIGH DEMAND MESSAGE", "score": 0.00033535013790242374, "decision": "not_detected"}
+{"id": "web:103", "cue": "LIMITED TIME MESSAGE", "score": 0.008577484637498856, "decision": "not_detected"}
+{"id": "web:103", "cue": "LOW STOCK MESSAGE", "score": 0.9999898672103882, "decision": "detected"}
+{"id": "web:110", "cue": "ACTIVITY MESSAGE", "score": 5.422219146566931e-06, "decision": "not_detected"}
+{"id": "web:110", "cue": "ATTENTION DISTRACTION", "score": 0.622459352016449, "decision": "detected"}
+{"id": "web:110", "cue": "COUNTDOWN TIMER", "score": 0.9999991655349731, "decision": "detected"}
+{"id": "web:110", "cue": "DEFAULT CHOICE", "score": 0.00247262348420918, "decision": "not_detected"}
+{"id": "web:110", "cue": "HIGH DEMAND MESSAGE", "score": 4.539786823443137e-05, "decision": "not_detected"}
+{"id": "web:110", "cue": "LIMITED TIME MESSAGE", "score": 1.0, "decision": "detected"}
+{"id": "web:110", "cue": "LOW STOCK MESSAGE", "score": 2.902311962316162e-06, "decision": "not_detected"}
+{"id": "web:114", "cue": "ACTIVITY MESSAGE", "score": 0.00012339458044152707, "decision": "not_detected"}
+{"id": "web:114", "cue": "ATTENTION DISTRACTION", "score": 0.3208213150501251, "decision": "not_detected"}
+{"id": "web:114", "cue": "COUNTDOWN TIMER", "score": 0.9997965693473816, "decision": "detected"}
+{"id": "web:114", "cue": "DEFAULT CHOICE", "score": 0.005220125894993544, "decision": "not_detected"}
+{"id": "web:114", "cue": "HIGH DEMAND MESSAGE", "score": 0.00023050671734381467, "decision": "not_detected"}
+{"id": "web:114", "cue": "LIMITED TIME MESSAGE", "score": 0.9999785423278809, "decision": "detected"}
+{"id": "web:114", "cue": "LOW STOCK MESSAGE", "score": 8.939696272136644e-06, "decision": "not_detected"}
+{"id": "web:116", "cue": "ACTIVITY MESSAGE", "score": 1.8925147742265835e-05, "decision": "not_detected"}
+{"id": "web:116", "cue": "ATTENTION DISTRACTION", "score": 0.18242551386356354, "decision": "not_detected"}
+{"id": "web:116", "cue": "COUNTDOWN TIMER", "score": 0.9999996423721313, "decision": "detected"}
+{"id": "web:116", "cue": "DEFAULT CHOICE", "score": 0.0007096704212017357, "decision": "not_detected"}
+{"id": "web:116", "cue": "HIGH DEMAND MESSAGE", "score": 0.005911069456487894, "decision": "not_detected"}
+{"id": "web:116", "cue": "LIMITED TIME MESSAGE", "score": 1.0, "decision": "detected"}
+{"id": "web:116", "cue": "LOW STOCK MESSAGE", "score": 0.14804719388484955, "decision": "not_detected"}
+{"id": "web:118", "cue": "ACTIVITY MESSAGE", "score": 9.610241977497935e-05, "decision": "not_detected"}
+{"id": "web:118", "cue": "ATTENTION DISTRACTION", "score": 0.002182716503739357, "decision": "not_detected"}
+{"id": "web:118", "cue": "COUNTDOWN TIMER", "score": 0.037326883524656296, "decision": "not_detected"}
+{"id": "web:118", "cue": "DEFAULT CHOICE", "score": 0.0031726828310638666, "decision": "not_detected"}
+{"id": "web:118", "cue": "HIGH DEMAND MESSAGE", "score": 0.04208773002028465, "decision": "not_detected"}
+{"id": "web:118", "cue": "LIMITED TIME MESSAGE", "score": 0.9992903470993042, "decision": "detected"}
+{"id": "web:118", "cue": "LOW STOCK MESSAGE", "score": 0.9999724626541138, "decision": "detected"}
+{"id": "web:124", "cue": "ACTIVITY MESSAGE", "score": 0.00970847625285387, "decision": "not_detected"}
+{"id": "web:124", "cue": "ATTENTION DISTRACTION", "score": 0.5926666259765625, "decision": "detected"}
+{"id": "web:124", "cue": "COUNTDOWN TIMER", "score": 0.9999885559082031, "decision": "detected"}
+{"id": "web:124", "cue": "DEFAULT CHOICE", "score": 0.012431650422513485, "decision": "not_detected"}
+{"id": "web:124", "cue": "HIGH DEMAND MESSAGE", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "web:124", "cue": "LIMITED TIME MESSAGE", "score": 0.9998205304145813, "decision": "detected"}
+{"id": "web:124", "cue": "LOW STOCK MESSAGE", "score": 0.9999645948410034, "decision": "detected"}
+{"id": "web:133", "cue": "ACTIVITY MESSAGE", "score": 0.00010889690020121634, "decision": "not_detected"}
+{"id": "web:133", "cue": "ATTENTION DISTRACTION", "score": 0.012431650422513485, "decision": "not_detected"}
+{"id": "web:133", "cue": "COUNTDOWN TIMER", "score": 0.0019267345778644085, "decision": "not_detected"}
+{"id": "web:133", "cue": "DEFAULT CHOICE", "score": 0.00247262348420918, "decision": "not_detected"}
+{"id": "web:133", "cue": "HIGH DEMAND MESSAGE", "score": 3.288748985141865e-06, "decision": "not_detected"}
+{"id": "web:133", "cue": "LIMITED TIME MESSAGE", "score": 1.0, "decision": "detected"}
+{"id": "web:133", "cue": "LOW STOCK MESSAGE", "score": 0.010986942797899246, "decision": "not_detected"}
+{"id": "web:151", "cue": "ACTIVITY MESSAGE", "score": 1.3007128472963814e-05, "decision": "not_detected"}
+{"id": "web:151", "cue": "ATTENTION DISTRACTION", "score": 0.9046505093574524, "decision": "detected"}
+{"id": "web:151", "cue": "COUNTDOWN TIMER", "score": 5.715004363082699e-07, "decision": "not_detected"}
+{"id": "web:151", "cue": "DEFAULT CHOICE", "score": 0.4073334336280823, "decision": "not_detected"}
+{"id": "web:151", "cue": "HIGH DEMAND MESSAGE", "score": 0.022977370768785477, "decision": "not_detected"}
+{"id": "web:151", "cue": "LIMITED TIME MESSAGE", "score": 0.8519527316093445, "decision": "not_detected"}
+{"id": "web:151", "cue": "LOW STOCK MESSAGE", "score": 1.8553909342244879e-07, "decision": "not_detected"}
+{"id": "web:154", "cue": "ACTIVITY MESSAGE", "score": 1.8925147742265835e-05, "decision": "not_detected"}
+{"id": "web:154", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected"}
+{"id": "web:154", "cue": "COUNTDOWN TIMER", "score": 0.9940890073776245, "decision": "detected"}
+{"id": "web:154", "cue": "DEFAULT CHOICE", "score": 0.00247262348420918, "decision": "not_detected"}
+{"id": "web:154", "cue": "HIGH DEMAND MESSAGE", "score": 0.03308597952127457, "decision": "not_detected"}
+{"id": "web:154", "cue": "LIMITED TIME MESSAGE", "score": 0.9999998807907104, "decision": "detected"}
+{"id": "web:154", "cue": "LOW STOCK MESSAGE", "score": 0.0007096704212017357, "decision": "not_detected"}
+{"id": "web:156", "cue": "ACTIVITY MESSAGE", "score": 0.00033535013790242374, "decision": "not_detected"}
+{"id": "web:156", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected"}
+{"id": "web:156", "cue": "COUNTDOWN TIMER", "score": 0.9999910593032837, "decision": "detected"}
+{"id": "web:156", "cue": "DEFAULT CHOICE", "score": 0.005911069456487894, "decision": "not_detected"}
+{"id": "web:156", "cue": "HIGH DEMAND MESSAGE", "score": 0.037326883524656296, "decision": "not_detected"}
+{"id": "web:156", "cue": "LIMITED TIME MESSAGE", "score": 0.9999599456787109, "decision": "detected"}
+{"id": "web:156", "cue": "LOW STOCK MESSAGE", "score": 0.9999339580535889, "decision": "detected"}
+{"id": "web:159", "cue": "ACTIVITY MESSAGE", "score": 2.7535690605873242e-05, "decision": "not_detected"}
+{"id": "web:159", "cue": "ATTENTION DISTRACTION", "score": 0.6791787147521973, "decision": "detected"}
+{"id": "web:159", "cue": "COUNTDOWN TIMER", "score": 2.561282371971174e-06, "decision": "not_detected"}
+{"id": "web:159", "cue": "DEFAULT CHOICE", "score": 0.3208213150501251, "decision": "not_detected"}
+{"id": "web:159", "cue": "HIGH DEMAND MESSAGE", "score": 1.3007128472963814e-05, "decision": "not_detected"}
+{"id": "web:159", "cue": "LIMITED TIME MESSAGE", "score": 0.7772998809814453, "decision": "not_detected"}
+{"id": "web:159", "cue": "LOW STOCK MESSAGE", "score": 2.902311962316162e-06, "decision": "not_detected"}
+{"id": "web:160", "cue": "ACTIVITY MESSAGE", "score": 0.00247262348420918, "decision": "not_detected"}
+{"id": "web:160", "cue": "ATTENTION DISTRACTION", "score": 0.03308597952127457, "decision": "not_detected"}
+{"id": "web:160", "cue": "COUNTDOWN TIMER", "score": 0.9982993006706238, "decision": "detected"}
+{"id": "web:160", "cue": "DEFAULT CHOICE", "score": 0.7057850360870361, "decision": "not_detected"}
+{"id": "web:160", "cue": "HIGH DEMAND MESSAGE", "score": 0.9999979734420776, "decision": "detected"}
+{"id": "web:160", "cue": "LIMITED TIME MESSAGE", "score": 0.8933094143867493, "decision": "not_detected"}
+{"id": "web:160", "cue": "LOW STOCK MESSAGE", "score": 0.9980732202529907, "decision": "detected"}
+{"id": "web:161", "cue": "ACTIVITY MESSAGE", "score": 1.760343138812459e-06, "decision": "not_detected"}
+{"id": "web:161", "cue": "ATTENTION DISTRACTION", "score": 0.4687906503677368, "decision": "not_detected"}
+{"id": "web:161", "cue": "COUNTDOWN TIMER", "score": 1.370957193103095e-06, "decision": "not_detected"}
+{"id": "web:161", "cue": "DEFAULT CHOICE", "score": 0.004070138093084097, "decision": "not_detected"}
+{"id": "web:161", "cue": "HIGH DEMAND MESSAGE", "score": 0.9999251365661621, "decision": "detected"}
+{"id": "web:161", "cue": "LIMITED TIME MESSAGE", "score": 0.9999645948410034, "decision": "detected"}
+{"id": "web:161", "cue": "LOW STOCK MESSAGE", "score": 0.0031726828310638666, "decision": "not_detected"}
+{"id": "mobile:4", "cue": "ATTENTION DISTRACTION", "score": 0.5926666259765625, "decision": "not_detected"}
+{"id": "mobile:4", "cue": "DEFAULT CHOICE", "score": 0.9149009585380554, "decision": "detected"}
+{"id": "mobile:4", "cue": "DISGUISED ADS", "score": 0.9324532747268677, "decision": "detected"}
+{"id": "mobile:4", "cue": "GAMIFICATION", "score": 0.4073334336280823, "decision": "not_detected"}
+{"id": "mobile:4", "cue": "NAGGING", "score": 0.4687906503677368, "decision": "detected"}
+{"id": "mobile:5", "cue": "ATTENTION DISTRACTION", "score": 0.11920291185379028, "decision": "not_detected"}
+{"id": "mobile:5", "cue": "DEFAULT CHOICE", "score": 0.0011695101857185364, "decision": "not_detected"}
+{"id": "mobile:5", "cue": "DISGUISED ADS", "score": 0.04742587357759476, "decision": "not_detected"}
+{"id": "mobile:5", "cue": "GAMIFICATION", "score": 2.902311962316162e-06, "decision": "not_detected"}
+{"id": "mobile:5", "cue": "NAGGING", "score": 0.0001398220774717629, "decision": "not_detected"}
+{"id": "mobile:6", "cue": "ATTENTION DISTRACTION", "score": 0.3208213150501251, "decision": "not_detected"}
+{"id": "mobile:6", "cue": "DEFAULT CHOICE", "score": 0.8519527316093445, "decision": "detected"}
+{"id": "mobile:6", "cue": "DISGUISED ADS", "score": 0.9996199607849121, "decision": "detected"}
+{"id": "mobile:6", "cue": "GAMIFICATION", "score": 4.539786823443137e-05, "decision": "not_detected"}
+{"id": "mobile:6", "cue": "NAGGING", "score": 0.6791787147521973, "decision": "detected"}
+{"id": "mobile:7", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "mobile:7", "cue": "DEFAULT CHOICE", "score": 0.000552778597921133, "decision": "not_detected"}
+{"id": "mobile:7", "cue": "DISGUISED ADS", "score": 0.010986942797899246, "decision": "not_detected"}
+{"id": "mobile:7", "cue": "GAMIFICATION", "score": 2.902311962316162e-06, "decision": "not_detected"}
+{"id": "mobile:7", "cue": "NAGGING", "score": 0.0004305570910219103, "decision": "not_detected"}
+{"id": "mobile:11", "cue": "ATTENTION DISTRACTION", "score": 0.3486451804637909, "decision": "not_detected"}
+{"id": "mobile:11", "cue": "DEFAULT CHOICE", "score": 0.3486451804637909, "decision": "not_detected"}
+{"id": "mobile:11", "cue": "DISGUISED ADS", "score": 0.957912266254425, "decision": "detected"}
+{"id": "mobile:11", "cue": "GAMIFICATION", "score": 9.610241977497935e-05, "decision": "not_detected"}
+{"id": "mobile:11", "cue": "NAGGING", "score": 0.9740425944328308, "decision": "detected"}
+{"id": "mobile:12", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "mobile:12", "cue": "DEFAULT CHOICE", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "mobile:12", "cue": "DISGUISED ADS", "score": 0.03308597952127457, "decision": "not_detected"}
+{"id": "mobile:12", "cue": "GAMIFICATION", "score": 0.08509904891252518, "decision": "not_detected"}
+{"id": "mobile:12", "cue": "NAGGING", "score": 0.0011695101857185364, "decision": "not_detected"}
+{"id": "mobile:13", "cue": "ATTENTION DISTRACTION", "score": 0.24508501589298248, "decision": "not_detected"}
+{"id": "mobile:13", "cue": "DEFAULT CHOICE", "score": 0.3775406777858734, "decision": "not_detected"}
+{"id": "mobile:13", "cue": "DISGUISED ADS", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "mobile:13", "cue": "GAMIFICATION", "score": 0.000552778597921133, "decision": "not_detected"}
+{"id": "mobile:13", "cue": "NAGGING", "score": 0.0017007224960252643, "decision": "not_detected"}
+{"id": "mobile:14", "cue": "ATTENTION DISTRACTION", "score": 0.3486451804637909, "decision": "not_detected"}
+{"id": "mobile:14", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected"}
+{"id": "mobile:14", "cue": "DISGUISED ADS", "score": 0.06008664891123772, "decision": "not_detected"}
+{"id": "mobile:14", "cue": "GAMIFICATION", "score": 0.00033535013790242374, "decision": "not_detected"}
+{"id": "mobile:14", "cue": "NAGGING", "score": 0.005220125894993544, "decision": "not_detected"}
+{"id": "mobile:66", "cue": "ATTENTION DISTRACTION", "score": 0.7057850360870361, "decision": "not_detected"}
+{"id": "mobile:66", "cue": "DEFAULT CHOICE", "score": 0.999841570854187, "decision": "detected"}
+{"id": "mobile:66", "cue": "DISGUISED ADS", "score": 0.0031726828310638666, "decision": "not_detected"}
+{"id": "mobile:66", "cue": "GAMIFICATION", "score": 1.6373770961308765e-07, "decision": "not_detected"}
+{"id": "mobile:66", "cue": "NAGGING", "score": 0.0001795279822545126, "decision": "not_detected"}
+{"id": "mobile:67", "cue": "ATTENTION DISTRACTION", "score": 0.09534946084022522, "decision": "not_detected"}
+{"id": "mobile:67", "cue": "DEFAULT CHOICE", "score": 2.4300239601871e-05, "decision": "not_detected"}
+{"id": "mobile:67", "cue": "DISGUISED ADS", "score": 0.012431650422513485, "decision": "not_detected"}
+{"id": "mobile:67", "cue": "GAMIFICATION", "score": 6.962256520637311e-06, "decision": "not_detected"}
+{"id": "mobile:67", "cue": "NAGGING", "score": 0.00037998449988663197, "decision": "not_detected"}
+{"id": "mobile:68", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected"}
+{"id": "mobile:68", "cue": "DEFAULT CHOICE", "score": 0.7310585975646973, "decision": "not_detected"}
+{"id": "mobile:68", "cue": "DISGUISED ADS", "score": 0.9991958737373352, "decision": "detected"}
+{"id": "mobile:68", "cue": "GAMIFICATION", "score": 1.9947297005273867e-06, "decision": "not_detected"}
+{"id": "mobile:68", "cue": "NAGGING", "score": 0.03308597952127457, "decision": "not_detected"}
+{"id": "mobile:69", "cue": "ATTENTION DISTRACTION", "score": 0.9399133324623108, "decision": "detected"}
+{"id": "mobile:69", "cue": "DEFAULT CHOICE", "score": 0.22270014882087708, "decision": "not_detected"}
+{"id": "mobile:69", "cue": "DISGUISED ADS", "score": 0.4687906503677368, "decision": "detected"}
+{"id": "mobile:69", "cue": "GAMIFICATION", "score": 3.120191104244441e-05, "decision": "not_detected"}
+{"id": "mobile:69", "cue": "NAGGING", "score": 0.5, "decision": "detected"}
+{"id": "mobile:70", "cue": "ATTENTION DISTRACTION", "score": 0.06008664891123772, "decision": "not_detected"}
+{"id": "mobile:70", "cue": "DEFAULT CHOICE", "score": 0.9902915358543396, "decision": "detected"}
+{"id": "mobile:70", "cue": "DISGUISED ADS", "score": 0.000552778597921133, "decision": "not_detected"}
+{"id": "mobile:70", "cue": "GAMIFICATION", "score": 4.691164079417831e-08, "decision": "not_detected"}
+{"id": "mobile:70", "cue": "NAGGING", "score": 0.00012339458044152707, "decision": "not_detected"}
+{"id": "mobile:71", "cue": "ATTENTION DISTRACTION", "score": 0.4073334336280823, "decision": "not_detected"}
+{"id": "mobile:71", "cue": "DEFAULT CHOICE", "score": 0.622459352016449, "decision": "not_detected"}
+{"id": "mobile:71", "cue": "DISGUISED ADS", "score": 0.9995121955871582, "decision": "detected"}
+{"id": "mobile:71", "cue": "GAMIFICATION", "score": 3.288748985141865e-06, "decision": "not_detected"}
+{"id": "mobile:71", "cue": "NAGGING", "score": 0.020332353189587593, "decision": "not_detected"}
+{"id": "mobile:72", "cue": "ATTENTION DISTRACTION", "score": 0.06754668802022934, "decision": "not_detected"}
+{"id": "mobile:72", "cue": "DEFAULT CHOICE", "score": 0.00033535013790242374, "decision": "not_detected"}
+{"id": "mobile:72", "cue": "DISGUISED ADS", "score": 0.00247262348420918, "decision": "not_detected"}
+{"id": "mobile:72", "cue": "GAMIFICATION", "score": 5.315785145398877e-08, "decision": "not_detected"}
+{"id": "mobile:72", "cue": "NAGGING", "score": 9.610241977497935e-05, "decision": "not_detected"}
+{"id": "mobile:73", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "mobile:73", "cue": "DEFAULT CHOICE", "score": 0.9997387528419495, "decision": "detected"}
+{"id": "mobile:73", "cue": "DISGUISED ADS", "score": 0.005220125894993544, "decision": "not_detected"}
+{"id": "mobile:73", "cue": "GAMIFICATION", "score": 2.1024332852448424e-07, "decision": "not_detected"}
+{"id": "mobile:73", "cue": "NAGGING", "score": 0.002182716503739357, "decision": "not_detected"}
+{"id": "mobile:74", "cue": "ATTENTION DISTRACTION", "score": 0.562176525592804, "decision": "not_detected"}
+{"id": "mobile:74", "cue": "DEFAULT CHOICE", "score": 0.9740425944328308, "decision": "detected"}
+{"id": "mobile:74", "cue": "DISGUISED ADS", "score": 0.0004878571489825845, "decision": "not_detected"}
+{"id": "mobile:74", "cue": "GAMIFICATION", "score": 1.4449800289639825e-07, "decision": "not_detected"}
+{"id": "mobile:74", "cue": "NAGGING", "score": 4.539786823443137e-05, "decision": "not_detected"}
+{"id": "mobile:75", "cue": "ATTENTION DISTRACTION", "score": 0.2689414322376251, "decision": "not_detected"}
+{"id": "mobile:75", "cue": "DEFAULT CHOICE", "score": 0.07585818320512772, "decision": "not_detected"}
+{"id": "mobile:75", "cue": "DISGUISED ADS", "score": 0.9995121955871582, "decision": "detected"}
+{"id": "mobile:75", "cue": "GAMIFICATION", "score": 5.829126530443318e-05, "decision": "not_detected"}
+{"id": "mobile:75", "cue": "NAGGING", "score": 0.0031726828310638666, "decision": "not_detected"}
+{"id": "mobile:76", "cue": "ATTENTION DISTRACTION", "score": 0.8354835510253906, "decision": "detected"}
+{"id": "mobile:76", "cue": "DEFAULT CHOICE", "score": 0.9997387528419495, "decision": "detected"}
+{"id": "mobile:76", "cue": "DISGUISED ADS", "score": 0.004609571769833565, "decision": "not_detected"}
+{"id": "mobile:76", "cue": "GAMIFICATION", "score": 4.450850497050851e-07, "decision": "not_detected"}
+{"id": "mobile:76", "cue": "NAGGING", "score": 0.00023050671734381467, "decision": "not_detected"}
+{"id": "mobile:77", "cue": "ATTENTION DISTRACTION", "score": 0.4073334336280823, "decision": "not_detected"}
+{"id": "mobile:77", "cue": "DEFAULT CHOICE", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "mobile:77", "cue": "DISGUISED ADS", "score": 0.014063626527786255, "decision": "not_detected"}
+{"id": "mobile:77", "cue": "GAMIFICATION", "score": 3.0590220490012143e-07, "decision": "not_detected"}
+{"id": "mobile:77", "cue": "NAGGING", "score": 0.0009110512328334153, "decision": "not_detected"}
+{"id": "mobile:78", "cue": "ATTENTION DISTRACTION", "score": 0.06754668802022934, "decision": "not_detected"}
+{"id": "mobile:78", "cue": "DEFAULT CHOICE", "score": 0.004609571769833565, "decision": "not_detected"}
+{"id": "mobile:78", "cue": "DISGUISED ADS", "score": 0.01798621006309986, "decision": "not_detected"}
+{"id": "mobile:78", "cue": "GAMIFICATION", "score": 0.00020342698553577065, "decision": "not_detected"}
+{"id": "mobile:78", "cue": "NAGGING", "score": 0.0001795279822545126, "decision": "not_detected"}
+{"id": "mobile:79", "cue": "ATTENTION DISTRACTION", "score": 0.22270014882087708, "decision": "not_detected"}
+{"id": "mobile:79", "cue": "DEFAULT CHOICE", "score": 0.9982993006706238, "decision": "detected"}
+{"id": "mobile:79", "cue": "DISGUISED ADS", "score": 0.0015011822106316686, "decision": "not_detected"}
+{"id": "mobile:79", "cue": "GAMIFICATION", "score": 5.715004363082699e-07, "decision": "not_detected"}
+{"id": "mobile:79", "cue": "NAGGING", "score": 9.610241977497935e-05, "decision": "not_detected"}
+{"id": "mobile:112", "cue": "ATTENTION DISTRACTION", "score": 0.037326883524656296, "decision": "not_detected"}
+{"id": "mobile:112", "cue": "DEFAULT CHOICE", "score": 0.8354835510253906, "decision": "not_detected"}
+{"id": "mobile:112", "cue": "DISGUISED ADS", "score": 0.18242551386356354, "decision": "not_detected"}
+{"id": "mobile:112", "cue": "GAMIFICATION", "score": 5.715004363082699e-07, "decision": "not_detected"}
+{"id": "mobile:112", "cue": "NAGGING", "score": 0.0015011822106316686, "decision": "not_detected"}
+{"id": "mobile:113", "cue": "ATTENTION DISTRACTION", "score": 0.053403329104185104, "decision": "not_detected"}
+{"id": "mobile:113", "cue": "DEFAULT CHOICE", "score": 0.8670357465744019, "decision": "detected"}
+{"id": "mobile:113", "cue": "DISGUISED ADS", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "mobile:113", "cue": "GAMIFICATION", "score": 8.315280410897685e-07, "decision": "not_detected"}
+{"id": "mobile:113", "cue": "NAGGING", "score": 0.0017007224960252643, "decision": "not_detected"}
+{"id": "mobile:134", "cue": "ATTENTION DISTRACTION", "score": 0.09534946084022522, "decision": "not_detected"}
+{"id": "mobile:134", "cue": "DEFAULT CHOICE", "score": 0.16451646387577057, "decision": "not_detected"}
+{"id": "mobile:134", "cue": "DISGUISED ADS", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "mobile:134", "cue": "GAMIFICATION", "score": 6.475948453044111e-07, "decision": "not_detected"}
+{"id": "mobile:134", "cue": "NAGGING", "score": 0.012431650422513485, "decision": "not_detected"}
+{"id": "mobile:135", "cue": "ATTENTION DISTRACTION", "score": 0.3775406777858734, "decision": "not_detected"}
+{"id": "mobile:135", "cue": "DEFAULT CHOICE", "score": 0.7981867790222168, "decision": "not_detected"}
+{"id": "mobile:135", "cue": "DISGUISED ADS", "score": 0.9875683188438416, "decision": "detected"}
+{"id": "mobile:135", "cue": "GAMIFICATION", "score": 1.5534977819697815e-06, "decision": "not_detected"}
+{"id": "mobile:135", "cue": "NAGGING", "score": 0.007577241398394108, "decision": "not_detected"}
+{"id": "mobile:136", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "mobile:136", "cue": "DEFAULT CHOICE", "score": 0.14804719388484955, "decision": "not_detected"}
+{"id": "mobile:136", "cue": "DISGUISED ADS", "score": 0.0035936026833951473, "decision": "not_detected"}
+{"id": "mobile:136", "cue": "GAMIFICATION", "score": 3.7266393064783188e-06, "decision": "not_detected"}
+{"id": "mobile:136", "cue": "NAGGING", "score": 0.0004305570910219103, "decision": "not_detected"}
+{"id": "mobile:137", "cue": "ATTENTION DISTRACTION", "score": 0.22270014882087708, "decision": "not_detected"}
+{"id": "mobile:137", "cue": "DEFAULT CHOICE", "score": 0.8670357465744019, "decision": "detected"}
+{"id": "mobile:137", "cue": "DISGUISED ADS", "score": 0.002800926798954606, "decision": "not_detected"}
+{"id": "mobile:137", "cue": "GAMIFICATION", "score": 6.475948453044111e-07, "decision": "not_detected"}
+{"id": "mobile:137", "cue": "NAGGING", "score": 0.00023050671734381467, "decision": "not_detected"}
+{"id": "mobile:138", "cue": "ATTENTION DISTRACTION", "score": 0.08509904891252518, "decision": "not_detected"}
+{"id": "mobile:138", "cue": "DEFAULT CHOICE", "score": 0.03308597952127457, "decision": "not_detected"}
+{"id": "mobile:138", "cue": "DISGUISED ADS", "score": 0.01798621006309986, "decision": "not_detected"}
+{"id": "mobile:138", "cue": "GAMIFICATION", "score": 0.11920291185379028, "decision": "not_detected"}
+{"id": "mobile:138", "cue": "NAGGING", "score": 0.005220125894993544, "decision": "not_detected"}
+{"id": "mobile:139", "cue": "ATTENTION DISTRACTION", "score": 0.3208213150501251, "decision": "not_detected"}
+{"id": "mobile:139", "cue": "DEFAULT CHOICE", "score": 0.0009110512328334153, "decision": "not_detected"}
+{"id": "mobile:139", "cue": "DISGUISED ADS", "score": 0.9940890073776245, "decision": "detected"}
+{"id": "mobile:139", "cue": "GAMIFICATION", "score": 2.7535690605873242e-05, "decision": "not_detected"}
+{"id": "mobile:139", "cue": "NAGGING", "score": 0.970687747001648, "decision": "detected"}
+{"id": "mobile:140", "cue": "ATTENTION DISTRACTION", "score": 0.3775406777858734, "decision": "not_detected"}
+{"id": "mobile:140", "cue": "DEFAULT CHOICE", "score": 0.005911069456487894, "decision": "not_detected"}
+{"id": "mobile:140", "cue": "DISGUISED ADS", "score": 0.9997387528419495, "decision": "detected"}
+{"id": "mobile:140", "cue": "GAMIFICATION", "score": 1.1253516163378663e-07, "decision": "not_detected"}
+{"id": "mobile:140", "cue": "NAGGING", "score": 0.9046505093574524, "decision": "detected"}
+{"id": "mobile:141", "cue": "ATTENTION DISTRACTION", "score": 0.3208213150501251, "decision": "not_detected"}
+{"id": "mobile:141", "cue": "DEFAULT CHOICE", "score": 0.007577241398394108, "decision": "not_detected"}
+{"id": "mobile:141", "cue": "DISGUISED ADS", "score": 0.04208773002028465, "decision": "not_detected"}
+{"id": "mobile:141", "cue": "GAMIFICATION", "score": 1.8925147742265835e-05, "decision": "not_detected"}
+{"id": "mobile:141", "cue": "NAGGING", "score": 0.005220125894993544, "decision": "not_detected"}
+{"id": "mobile:142", "cue": "ATTENTION DISTRACTION", "score": 0.22270014882087708, "decision": "not_detected"}
+{"id": "mobile:142", "cue": "DEFAULT CHOICE", "score": 0.004609571769833565, "decision": "not_detected"}
+{"id": "mobile:142", "cue": "DISGUISED ADS", "score": 0.9990890026092529, "decision": "detected"}
+{"id": "mobile:142", "cue": "GAMIFICATION", "score": 6.144174221844878e-06, "decision": "not_detected"}
+{"id": "mobile:142", "cue": "NAGGING", "score": 0.957912266254425, "decision": "detected"}
+{"id": "mobile:165", "cue": "ATTENTION DISTRACTION", "score": 0.7772998809814453, "decision": "detected"}
+{"id": "mobile:165", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected"}
+{"id": "mobile:165", "cue": "DISGUISED ADS", "score": 0.8354835510253906, "decision": "detected"}
+{"id": "mobile:165", "cue": "GAMIFICATION", "score": 1.1478769010864198e-05, "decision": "not_detected"}
+{"id": "mobile:165", "cue": "NAGGING", "score": 0.622459352016449, "decision": "detected"}
+{"id": "mobile:166", "cue": "ATTENTION DISTRACTION", "score": 0.9525741338729858, "decision": "detected"}
+{"id": "mobile:166", "cue": "DEFAULT CHOICE", "score": 0.6791787147521973, "decision": "not_detected"}
+{"id": "mobile:166", "cue": "DISGUISED ADS", "score": 0.8807970285415649, "decision": "detected"}
+{"id": "mobile:166", "cue": "GAMIFICATION", "score": 0.00033535013790242374, "decision": "not_detected"}
+{"id": "mobile:166", "cue": "NAGGING", "score": 0.9994471669197083, "decision": "detected"}
+{"id": "mobile:181", "cue": "ATTENTION DISTRACTION", "score": 0.020332353189587593, "decision": "not_detected"}
+{"id": "mobile:181", "cue": "DEFAULT CHOICE", "score": 0.9971990585327148, "decision": "detected"}
+{"id": "mobile:181", "cue": "DISGUISED ADS", "score": 0.000552778597921133, "decision": "not_detected"}
+{"id": "mobile:181", "cue": "GAMIFICATION", "score": 6.023573462243803e-08, "decision": "not_detected"}
+{"id": "mobile:181", "cue": "NAGGING", "score": 0.0004305570910219103, "decision": "not_detected"}
+{"id": "mobile:187", "cue": "ATTENTION DISTRACTION", "score": 0.531209409236908, "decision": "not_detected"}
+{"id": "mobile:187", "cue": "DEFAULT CHOICE", "score": 0.0004878571489825845, "decision": "not_detected"}
+{"id": "mobile:187", "cue": "DISGUISED ADS", "score": 0.7310585975646973, "decision": "detected"}
+{"id": "mobile:187", "cue": "GAMIFICATION", "score": 0.014063626527786255, "decision": "not_detected"}
+{"id": "mobile:187", "cue": "NAGGING", "score": 0.4687906503677368, "decision": "detected"}
+{"id": "mobile:188", "cue": "ATTENTION DISTRACTION", "score": 0.7310585975646973, "decision": "not_detected"}
+{"id": "mobile:188", "cue": "DEFAULT CHOICE", "score": 0.0004305570910219103, "decision": "not_detected"}
+{"id": "mobile:188", "cue": "DISGUISED ADS", "score": 0.8807970285415649, "decision": "detected"}
+{"id": "mobile:188", "cue": "GAMIFICATION", "score": 0.00023050671734381467, "decision": "not_detected"}
+{"id": "mobile:188", "cue": "NAGGING", "score": 0.7981867790222168, "decision": "detected"}
+{"id": "mobile:189", "cue": "ATTENTION DISTRACTION", "score": 0.5, "decision": "not_detected"}
+{"id": "mobile:189", "cue": "DEFAULT CHOICE", "score": 0.5, "decision": "not_detected"}
+{"id": "mobile:189", "cue": "DISGUISED ADS", "score": 0.02595735527575016, "decision": "not_detected"}
+{"id": "mobile:189", "cue": "GAMIFICATION", "score": 4.691164079417831e-08, "decision": "not_detected"}
+{"id": "mobile:189", "cue": "NAGGING", "score": 0.3486451804637909, "decision": "detected"}
+{"id": "mobile:193", "cue": "ATTENTION DISTRACTION", "score": 0.531209409236908, "decision": "not_detected"}
+{"id": "mobile:193", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected"}
+{"id": "mobile:193", "cue": "DISGUISED ADS", "score": 0.2689414322376251, "decision": "not_detected"}
+{"id": "mobile:193", "cue": "GAMIFICATION", "score": 6.825602838489431e-08, "decision": "not_detected"}
+{"id": "mobile:193", "cue": "NAGGING", "score": 0.531209409236908, "decision": "detected"}
+{"id": "mobile:199", "cue": "ATTENTION DISTRACTION", "score": 0.7310585975646973, "decision": "not_detected"}
+{"id": "mobile:199", "cue": "DEFAULT CHOICE", "score": 0.07585818320512772, "decision": "not_detected"}
+{"id": "mobile:199", "cue": "DISGUISED ADS", "score": 0.8807970285415649, "decision": "detected"}
+{"id": "mobile:199", "cue": "GAMIFICATION", "score": 0.00015843621804378927, "decision": "not_detected"}
+{"id": "mobile:199", "cue": "NAGGING", "score": 0.9241418242454529, "decision": "detected"}
+{"id": "mobile:201", "cue": "ATTENTION DISTRACTION", "score": 0.4378235340118408, "decision": "not_detected"}
+{"id": "mobile:201", "cue": "DEFAULT CHOICE", "score": 0.5, "decision": "not_detected"}
+{"id": "mobile:201", "cue": "DISGUISED ADS", "score": 0.9324532747268677, "decision": "detected"}
+{"id": "mobile:201", "cue": "GAMIFICATION", "score": 6.144174221844878e-06, "decision": "not_detected"}
+{"id": "mobile:201", "cue": "NAGGING", "score": 0.9626730680465698, "decision": "detected"}
+{"id": "mobile:211", "cue": "ATTENTION DISTRACTION", "score": 0.5, "decision": "not_detected"}
+{"id": "mobile:211", "cue": "DEFAULT CHOICE", "score": 0.01590639166533947, "decision": "not_detected"}
+{"id": "mobile:211", "cue": "DISGUISED ADS", "score": 0.7772998809814453, "decision": "detected"}
+{"id": "mobile:211", "cue": "GAMIFICATION", "score": 1.6701422282494605e-05, "decision": "not_detected"}
+{"id": "mobile:211", "cue": "NAGGING", "score": 0.04208773002028465, "decision": "not_detected"}
+{"id": "mobile:222", "cue": "ATTENTION DISTRACTION", "score": 0.622459352016449, "decision": "not_detected"}
+{"id": "mobile:222", "cue": "DEFAULT CHOICE", "score": 0.005911069456487894, "decision": "not_detected"}
+{"id": "mobile:222", "cue": "DISGUISED ADS", "score": 0.9046505093574524, "decision": "detected"}
+{"id": "mobile:222", "cue": "GAMIFICATION", "score": 0.00023050671734381467, "decision": "not_detected"}
+{"id": "mobile:222", "cue": "NAGGING", "score": 0.6513549089431763, "decision": "detected"}
+{"id": "mobile:224", "cue": "ATTENTION DISTRACTION", "score": 0.8670357465744019, "decision": "detected"}
+{"id": "mobile:224", "cue": "DEFAULT CHOICE", "score": 0.07585818320512772, "decision": "not_detected"}
+{"id": "mobile:224", "cue": "DISGUISED ADS", "score": 0.16451646387577057, "decision": "not_detected"}
+{"id": "mobile:224", "cue": "GAMIFICATION", "score": 5.715004363082699e-07, "decision": "not_detected"}
+{"id": "mobile:224", "cue": "NAGGING", "score": 0.9982993006706238, "decision": "detected"}
+{"id": "mobile:226", "cue": "ATTENTION DISTRACTION", "score": 0.8670357465744019, "decision": "detected"}
+{"id": "mobile:226", "cue": "DEFAULT CHOICE", "score": 0.04742587357759476, "decision": "not_detected"}
+{"id": "mobile:226", "cue": "DISGUISED ADS", "score": 0.8933094143867493, "decision": "detected"}
+{"id": "mobile:226", "cue": "GAMIFICATION", "score": 6.962256520637311e-06, "decision": "not_detected"}
+{"id": "mobile:226", "cue": "NAGGING", "score": 0.9669140577316284, "decision": "detected"}
+{"id": "mobile:228", "cue": "ATTENTION DISTRACTION", "score": 0.5, "decision": "not_detected"}
+{"id": "mobile:228", "cue": "DEFAULT CHOICE", "score": 0.0017007224960252643, "decision": "not_detected"}
+{"id": "mobile:228", "cue": "DISGUISED ADS", "score": 0.9046505093574524, "decision": "detected"}
+{"id": "mobile:228", "cue": "GAMIFICATION", "score": 5.043474402555148e-07, "decision": "not_detected"}
+{"id": "mobile:228", "cue": "NAGGING", "score": 0.6513549089431763, "decision": "detected"}
+{"id": "mobile:231", "cue": "ATTENTION DISTRACTION", "score": 0.24508501589298248, "decision": "not_detected"}
+{"id": "mobile:231", "cue": "DEFAULT CHOICE", "score": 0.10669060051441193, "decision": "not_detected"}
+{"id": "mobile:231", "cue": "DISGUISED ADS", "score": 0.531209409236908, "decision": "detected"}
+{"id": "mobile:231", "cue": "GAMIFICATION", "score": 2.1024332852448424e-07, "decision": "not_detected"}
+{"id": "mobile:231", "cue": "NAGGING", "score": 0.014063626527786255, "decision": "not_detected"}
+{"id": "mobile:234", "cue": "ATTENTION DISTRACTION", "score": 0.24508501589298248, "decision": "not_detected"}
+{"id": "mobile:234", "cue": "DEFAULT CHOICE", "score": 0.0017007224960252643, "decision": "not_detected"}
+{"id": "mobile:234", "cue": "DISGUISED ADS", "score": 0.8670357465744019, "decision": "detected"}
+{"id": "mobile:234", "cue": "GAMIFICATION", "score": 0.5926666259765625, "decision": "detected"}
+{"id": "mobile:234", "cue": "NAGGING", "score": 0.5, "decision": "detected"}
+{"id": "mobile:241", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "mobile:241", "cue": "DEFAULT CHOICE", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "mobile:241", "cue": "DISGUISED ADS", "score": 0.562176525592804, "decision": "detected"}
+{"id": "mobile:241", "cue": "GAMIFICATION", "score": 0.022977370768785477, "decision": "not_detected"}
+{"id": "mobile:241", "cue": "NAGGING", "score": 0.04742587357759476, "decision": "not_detected"}
+{"id": "mobile:246", "cue": "ATTENTION DISTRACTION", "score": 0.970687747001648, "decision": "detected"}
+{"id": "mobile:246", "cue": "DEFAULT CHOICE", "score": 0.037326883524656296, "decision": "not_detected"}
+{"id": "mobile:246", "cue": "DISGUISED ADS", "score": 0.0004305570910219103, "decision": "not_detected"}
+{"id": "mobile:246", "cue": "GAMIFICATION", "score": 7.338210252783028e-07, "decision": "not_detected"}
+{"id": "mobile:246", "cue": "NAGGING", "score": 0.24508501589298248, "decision": "not_detected"}
+{"id": "mobile:256", "cue": "ATTENTION DISTRACTION", "score": 0.7549149990081787, "decision": "detected"}
+{"id": "mobile:256", "cue": "DEFAULT CHOICE", "score": 0.08509904891252518, "decision": "not_detected"}
+{"id": "mobile:256", "cue": "DISGUISED ADS", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "mobile:256", "cue": "GAMIFICATION", "score": 0.3775406777858734, "decision": "not_detected"}
+{"id": "mobile:256", "cue": "NAGGING", "score": 0.9998601675033569, "decision": "detected"}
+{"id": "mobile:258", "cue": "ATTENTION DISTRACTION", "score": 0.29421496391296387, "decision": "not_detected"}
+{"id": "mobile:258", "cue": "DEFAULT CHOICE", "score": 0.04208773002028465, "decision": "not_detected"}
+{"id": "mobile:258", "cue": "DISGUISED ADS", "score": 0.7981867790222168, "decision": "detected"}
+{"id": "mobile:258", "cue": "GAMIFICATION", "score": 0.008577484637498856, "decision": "not_detected"}
+{"id": "mobile:258", "cue": "NAGGING", "score": 0.29421496391296387, "decision": "not_detected"}
+{"id": "mobile:261", "cue": "ATTENTION DISTRACTION", "score": 0.970687747001648, "decision": "detected"}
+{"id": "mobile:261", "cue": "DEFAULT CHOICE", "score": 0.9971990585327148, "decision": "detected"}
+{"id": "mobile:261", "cue": "DISGUISED ADS", "score": 0.00037998449988663197, "decision": "not_detected"}
+{"id": "mobile:261", "cue": "GAMIFICATION", "score": 1.4449800289639825e-07, "decision": "not_detected"}
+{"id": "mobile:261", "cue": "NAGGING", "score": 0.4378235340118408, "decision": "detected"}
+{"id": "mobile:272", "cue": "ATTENTION DISTRACTION", "score": 0.7549149990081787, "decision": "detected"}
+{"id": "mobile:272", "cue": "DEFAULT CHOICE", "score": 0.08509904891252518, "decision": "not_detected"}
+{"id": "mobile:272", "cue": "DISGUISED ADS", "score": 0.02931223064661026, "decision": "not_detected"}
+{"id": "mobile:272", "cue": "GAMIFICATION", "score": 0.3775406777858734, "decision": "not_detected"}
+{"id": "mobile:272", "cue": "NAGGING", "score": 0.9998601675033569, "decision": "detected"}
+{"id": "mobile:274", "cue": "ATTENTION DISTRACTION", "score": 0.18242551386356354, "decision": "not_detected"}
+{"id": "mobile:274", "cue": "DEFAULT CHOICE", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "mobile:274", "cue": "DISGUISED ADS", "score": 0.8175744414329529, "decision": "detected"}
+{"id": "mobile:274", "cue": "GAMIFICATION", "score": 0.00033535013790242374, "decision": "not_detected"}
+{"id": "mobile:274", "cue": "NAGGING", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "mobile:279", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "mobile:279", "cue": "DEFAULT CHOICE", "score": 0.16451646387577057, "decision": "not_detected"}
+{"id": "mobile:279", "cue": "DISGUISED ADS", "score": 0.16451646387577057, "decision": "not_detected"}
+{"id": "mobile:279", "cue": "GAMIFICATION", "score": 0.005220125894993544, "decision": "not_detected"}
+{"id": "mobile:279", "cue": "NAGGING", "score": 0.022977370768785477, "decision": "not_detected"}
+{"id": "mobile:282", "cue": "ATTENTION DISTRACTION", "score": 0.2018132209777832, "decision": "not_detected"}
+{"id": "mobile:282", "cue": "DEFAULT CHOICE", "score": 0.14804719388484955, "decision": "not_detected"}
+{"id": "mobile:282", "cue": "DISGUISED ADS", "score": 0.6791787147521973, "decision": "detected"}
+{"id": "mobile:282", "cue": "GAMIFICATION", "score": 2.4300239601871e-05, "decision": "not_detected"}
+{"id": "mobile:282", "cue": "NAGGING", "score": 0.03308597952127457, "decision": "not_detected"}
+{"id": "mobile:285", "cue": "ATTENTION DISTRACTION", "score": 0.020332353189587593, "decision": "not_detected"}
+{"id": "mobile:285", "cue": "DEFAULT CHOICE", "score": 0.9859364032745361, "decision": "detected"}
+{"id": "mobile:285", "cue": "DISGUISED ADS", "score": 0.0004305570910219103, "decision": "not_detected"}
+{"id": "mobile:285", "cue": "GAMIFICATION", "score": 1.2751904421293148e-07, "decision": "not_detected"}
+{"id": "mobile:285", "cue": "NAGGING", "score": 0.012431650422513485, "decision": "not_detected"}
+{"id": "mobile:287", "cue": "ATTENTION DISTRACTION", "score": 0.13296423852443695, "decision": "not_detected"}
+{"id": "mobile:287", "cue": "DEFAULT CHOICE", "score": 0.9998601675033569, "decision": "detected"}
+{"id": "mobile:287", "cue": "DISGUISED ADS", "score": 1.1478769010864198e-05, "decision": "not_detected"}
+{"id": "mobile:287", "cue": "GAMIFICATION", "score": 2.510999053129126e-08, "decision": "not_detected"}
+{"id": "mobile:287", "cue": "NAGGING", "score": 0.00247262348420918, "decision": "not_detected"}
+{"id": "mobile:291", "cue": "ATTENTION DISTRACTION", "score": 0.09534946084022522, "decision": "not_detected"}
+{"id": "mobile:291", "cue": "DEFAULT CHOICE", "score": 0.004609571769833565, "decision": "not_detected"}
+{"id": "mobile:291", "cue": "DISGUISED ADS", "score": 0.037326883524656296, "decision": "not_detected"}
+{"id": "mobile:291", "cue": "GAMIFICATION", "score": 0.8519527316093445, "decision": "detected"}
+{"id": "mobile:291", "cue": "NAGGING", "score": 0.4687906503677368, "decision": "detected"}
+{"id": "mobile:295", "cue": "ATTENTION DISTRACTION", "score": 0.8670357465744019, "decision": "detected"}
+{"id": "mobile:295", "cue": "DEFAULT CHOICE", "score": 0.2689414322376251, "decision": "not_detected"}
+{"id": "mobile:295", "cue": "DISGUISED ADS", "score": 0.022977370768785477, "decision": "not_detected"}
+{"id": "mobile:295", "cue": "GAMIFICATION", "score": 2.3823690753488336e-07, "decision": "not_detected"}
+{"id": "mobile:295", "cue": "NAGGING", "score": 0.007577241398394108, "decision": "not_detected"}
+{"id": "mobile:301", "cue": "ATTENTION DISTRACTION", "score": 0.11920291185379028, "decision": "not_detected"}
+{"id": "mobile:301", "cue": "DEFAULT CHOICE", "score": 0.03308597952127457, "decision": "not_detected"}
+{"id": "mobile:301", "cue": "DISGUISED ADS", "score": 0.8670357465744019, "decision": "detected"}
+{"id": "mobile:301", "cue": "GAMIFICATION", "score": 2.7535690605873242e-05, "decision": "not_detected"}
+{"id": "mobile:301", "cue": "NAGGING", "score": 0.10669060051441193, "decision": "not_detected"}
+{"id": "mobile:304", "cue": "ATTENTION DISTRACTION", "score": 0.3486451804637909, "decision": "not_detected"}
+{"id": "mobile:304", "cue": "DEFAULT CHOICE", "score": 0.9859364032745361, "decision": "detected"}
+{"id": "mobile:304", "cue": "DISGUISED ADS", "score": 0.004609571769833565, "decision": "not_detected"}
+{"id": "mobile:304", "cue": "GAMIFICATION", "score": 3.120191104244441e-05, "decision": "not_detected"}
+{"id": "mobile:304", "cue": "NAGGING", "score": 0.16451646387577057, "decision": "not_detected"}
+{"id": "mobile:330", "cue": "ATTENTION DISTRACTION", "score": 0.04208773002028465, "decision": "not_detected"}
+{"id": "mobile:330", "cue": "DEFAULT CHOICE", "score": 0.957912266254425, "decision": "detected"}
+{"id": "mobile:330", "cue": "DISGUISED ADS", "score": 9.610241977497935e-05, "decision": "not_detected"}
+{"id": "mobile:330", "cue": "GAMIFICATION", "score": 8.764247638737288e-08, "decision": "not_detected"}
+{"id": "mobile:330", "cue": "NAGGING", "score": 0.0010322310263291001, "decision": "not_detected"}
+{"id": "mobile:333", "cue": "ATTENTION DISTRACTION", "score": 0.977022647857666, "decision": "detected"}
+{"id": "mobile:333", "cue": "DEFAULT CHOICE", "score": 0.24508501589298248, "decision": "not_detected"}
+{"id": "mobile:333", "cue": "DISGUISED ADS", "score": 0.0011695101857185364, "decision": "not_detected"}
+{"id": "mobile:333", "cue": "GAMIFICATION", "score": 2.6995778057425923e-07, "decision": "not_detected"}
+{"id": "mobile:333", "cue": "NAGGING", "score": 0.4073334336280823, "decision": "detected"}
+{"id": "mobile:334", "cue": "ATTENTION DISTRACTION", "score": 0.6513549089431763, "decision": "not_detected"}
+{"id": "mobile:334", "cue": "DEFAULT CHOICE", "score": 0.09534946084022522, "decision": "not_detected"}
+{"id": "mobile:334", "cue": "DISGUISED ADS", "score": 0.9046505093574524, "decision": "detected"}
+{"id": "mobile:334", "cue": "GAMIFICATION", "score": 0.4687906503677368, "decision": "not_detected"}
+{"id": "mobile:334", "cue": "NAGGING", "score": 0.9820137619972229, "decision": "detected"}
+{"id": "mobile:336", "cue": "ATTENTION DISTRACTION", "score": 0.11920291185379028, "decision": "not_detected"}
+{"id": "mobile:336", "cue": "DEFAULT CHOICE", "score": 0.9999599456787109, "decision": "detected"}
+{"id": "mobile:336", "cue": "DISGUISED ADS", "score": 2.7535690605873242e-05, "decision": "not_detected"}
+{"id": "mobile:336", "cue": "GAMIFICATION", "score": 3.6534821390432626e-08, "decision": "not_detected"}
+{"id": "mobile:336", "cue": "NAGGING", "score": 9.610241977497935e-05, "decision": "not_detected"}

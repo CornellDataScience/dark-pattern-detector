@@ -47,24 +47,26 @@ def cue_metrics(labels, predictions):
             "coverage": float(scored.mean())}
 
 
-def score_model(name, predictions, training, validation):
+def score_model(name, predictions, training, validation, *, test=None):
     platforms, per_cue = [], []
     for platform in ("mobile", "web"):
         train = [r for r in training if r["platform"] == platform]
         valid = [r for r in validation if r["platform"] == platform]
+        evaluated = valid if test is None else [r for r in test if r["platform"] == platform]
         results = []
         for cue, label in valid[0]["cue_labels"].items():
             if label is None:
                 continue
             train_labels = np.array([r["cue_labels"][cue] for r in train])
-            labels = np.array([r["cue_labels"][cue] for r in valid])
-            eligible = scoreable(train_labels, labels)
-            metrics = cue_metrics(labels, [predictions[r["id"], cue] for r in valid])
+            valid_labels = np.array([r["cue_labels"][cue] for r in valid])
+            labels = np.array([r["cue_labels"][cue] for r in evaluated])
+            eligible = scoreable(train_labels, valid_labels, labels)
+            metrics = cue_metrics(labels, [predictions[r["id"], cue] for r in evaluated])
             results.append({"model": name, "platform": platform, "cue": cue,
                             "status": "eligible" if eligible else "sparse", **metrics})
         f1s = [r["f1"] for r in results if r["status"] == "eligible"]
         scored, pairs = (sum(r[key] for r in results) for key in ("scored", "pairs"))
-        platforms.append({"model": name, "platform": platform, "screenshots": len(valid),
+        platforms.append({"model": name, "platform": platform, "screenshots": len(evaluated),
                           "eligible_cues": len(f1s), "macro_f1": float(np.mean(f1s)) if f1s else None,
                           "scored": scored, "pairs": pairs, "abstentions": pairs - scored,
                           "coverage": scored / pairs})
