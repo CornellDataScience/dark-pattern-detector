@@ -81,6 +81,15 @@ class FrozenVLM:
         return answer_score(output.logits[0, -1, self.answer_ids])
 
 
+def score_cues(model, image, ocr, cues, sample_id):
+    for cue in cues:
+        try:
+            yield cue, model.score(image, ocr, cues, cue)
+        except (RuntimeError, ValueError, ArithmeticError) as exc:
+            print(f"{sample_id}/{cue}: {exc}", file=sys.stderr, flush=True)
+            yield cue, (None, "inference_failed")
+
+
 def collect_scores(model, rows, ids, data_dir, platform_cues=None):
     scores = {}
     for i, key in enumerate(ids, 1):
@@ -93,12 +102,8 @@ def collect_scores(model, rows, ids, data_dir, platform_cues=None):
         else:
             image, ocr = inputs
             with image:
-                for cue in cues:
-                    try:
-                        scores[key, cue] = model.score(image, ocr, cues, cue)
-                    except (RuntimeError, ValueError, ArithmeticError) as exc:
-                        print(f"{key}/{cue}: {exc}", file=sys.stderr, flush=True)
-                        scores[key, cue] = None, "inference_failed"
+                for cue, outcome in score_cues(model, image, ocr, cues, key):
+                    scores[key, cue] = outcome
         if i % 10 == 0 or i == len(ids):
             print(f"Processed {i}/{len(ids)} screenshots", flush=True)
     return scores
@@ -120,15 +125,17 @@ def fit_thresholds(rows, train_ids, validation_ids, scores):
     return thresholds
 
 
+def cue_prediction(cue, score, reason, threshold):
+    prediction = {"cue": cue, "score": score}
+    if score is None:
+        return dict(prediction, decision="insufficient_evidence", reason=reason)
+    return dict(prediction, decision="detected" if score >= threshold else "not_detected")
+
+
 def prediction_rows(rows, scores, thresholds):
     for (key, cue), (score, reason) in scores.items():
-        prediction = {"id": key, "cue": cue, "score": score}
-        if score is None:
-            prediction.update(decision="insufficient_evidence", reason=reason)
-        else:
-            threshold = thresholds[rows[key]["platform"]][cue]
-            prediction["decision"] = "detected" if score >= threshold else "not_detected"
-        yield prediction
+        threshold = thresholds[rows[key]["platform"]][cue]
+        yield {"id": key, **cue_prediction(cue, score, reason, threshold)}
 
 
 def write_predictions(path, rows, ids, scores, thresholds):

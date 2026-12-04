@@ -4,6 +4,24 @@ A research project for identifying potentially manipulative interface patterns i
 
 Based on [Misleading Patterns — CDS Onboarding](https://docs.google.com/document/d/1w7mKr95aSBic2trthV9Wxaq-8utEPkl5tnn_mZmZJj8/edit?tab=t.0), including its model-design diagrams.
 
+## Predict cues in a screenshot
+
+From the repository root, install the isolated Python 3.12 parser and its weights once. The command below uses the project's locked Python 3.11 environment, runs OmniParser on the supplied image, and loads the frozen Qwen detector, cue thresholds, and region ranker. The first run downloads the pinned Qwen checkpoint (4.27 GB). [Parser setup and weight downloads](reports/omniparser_progress.md#reproduce-from-the-repository-root) · [Frozen release](benchmark/contextdp/localization/release.json)
+
+```sh
+uv run --locked --extra vlm python -m scripts.predict_screenshot \
+  examples/single-screenshot/tickets.png --platform web --device mps \
+  --output-dir dataset/ticket-prediction
+```
+
+Replace the image path with your screenshot and choose `web` or `mobile` for its cue set. The example used Apple Silicon (`mps`). The default device is `cpu`, and `cuda` is also supported.
+
+Open `prediction.json` in the output directory. It records the model revision, screenshot decision, and each supported cue's score, threshold, and decision. The `overlay` field names the original-size PNG. It labels the top-ranked region for each detected cue with supporting evidence. The JSON retains all qualifying regions, with their original-pixel `bbox_xyxy`, ranker score, and text provenance.
+
+On the 900 × 560 screenshot of a fictional observatory ticket page, the detector flagged five of seven web cues. The countdown and limited-time cues shared the box around “Ticket sale ends in 00:09:58” at approximately `[581, 13, 864, 57]`. The other three detections returned `no_supporting_region`. [Input screenshot](examples/single-screenshot/tickets.png) · [Full prediction](examples/single-screenshot/prediction.json) · [Evidence overlay](examples/single-screenshot/overlay-e24852385db8b001.png)
+
+A screenshot is `detected` if any cue reaches its threshold. Otherwise, an abstention yields `insufficient_evidence`, and all-negative scores yield `no_detected_cue`. An abstaining cue carries a null score and a reason. An unreadable image produces a JSON result with a null overlay and a nonzero exit status. [Decision rules](benchmark/contextdp/splits/README.md#thresholds-and-model-selection)
+
 ## Status and scope
 
 On the held-out ContextDP study, Qwen led web cue detection (0.5268 macro-F1 on 33 source-verified screenshots) and OCR logistic regression led mobile (0.4209 on 66). Qwen's top region matched 0 of 20 annotated web cues and 5 of 39 mobile cues at IoU ≥ 0.50. [Final research report, per-image evidence, and reproduction command](reports/contextdp_held_out_study.md)
