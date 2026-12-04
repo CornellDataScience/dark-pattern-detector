@@ -1,0 +1,156 @@
+{
+  "detector": "qwen3_vl_2b",
+  "checkpoint": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "cue_order": [
+    "ACTIVITY MESSAGE",
+    "ATTENTION DISTRACTION",
+    "COUNTDOWN TIMER",
+    "DEFAULT CHOICE",
+    "DISGUISED ADS",
+    "GAMIFICATION",
+    "HIGH DEMAND MESSAGE",
+    "LIMITED TIME MESSAGE",
+    "LOW STOCK MESSAGE",
+    "NAGGING"
+  ],
+  "parser": {
+    "version": 1,
+    "omniparser": "354021201345a96178360b28733573e27269f2de",
+    "detector": "d10c4687d4af8245d67780ae59900f09660aad3a",
+    "caption": "f55d0750e5b94db2125ef0b45b0fa4a85ddc59b4",
+    "processor": "5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+    "florence_code": "f6c1a25888ffc1d945ee8a1a77ac833c7303d46e",
+    "easyocr": "1.7.2",
+    "ocr_batch": 16,
+    "icon_crop": 64
+  },
+  "recipe": "vlm/recipe.json",
+  "recipe_sha256": "227e8fd70b0468c31b854b7e4563e457caf909e3ebe1b6165ef69d508817525e",
+  "thresholds": "vlm/thresholds.json",
+  "thresholds_sha256": "8a102d6220c1198ab487d633abb9f8486ce445628d3c2d9f9fe1765523198475",
+  "split_sha256": {
+    "train": "2bb2afd86d7eb5f73d4fc4d2a3240cb2ebcad7509582c47def390b60c6b2dfe7",
+    "validation": "a61b3332ccefbd8eca5e2431b0f2da37bf9273718bdb5202b948230d99a799ab"
+  },
+  "validation_candidates": {
+    "ocr": {
+      "web": {
+        "macro_f1": 0.39862536435131724,
+        "scored": 217,
+        "pairs": 217
+      },
+      "mobile": {
+        "macro_f1": 0.425455221107395,
+        "scored": 340,
+        "pairs": 340
+      }
+    },
+    "clip": {
+      "web": {
+        "macro_f1": 0.20825396825396822,
+        "scored": 217,
+        "pairs": 217
+      },
+      "mobile": {
+        "macro_f1": 0.27999999999999997,
+        "scored": 340,
+        "pairs": 340
+      }
+    },
+    "geometry": {
+      "web": {
+        "macro_f1": 0.31666666666666665,
+        "scored": 217,
+        "pairs": 217
+      },
+      "mobile": {
+        "macro_f1": 0.4524966261808367,
+        "scored": 340,
+        "pairs": 340
+      }
+    },
+    "pooled_mlp": {
+      "web": {
+        "macro_f1": 0.5088888888888888,
+        "scored": 217,
+        "pairs": 217
+      },
+      "mobile": {
+        "macro_f1": 0.3526455026455026,
+        "scored": 340,
+        "pairs": 340
+      }
+    },
+    "transformer": {
+      "web": {
+        "macro_f1": 0.4679653679653679,
+        "scored": 217,
+        "pairs": 217
+      },
+      "mobile": {
+        "macro_f1": 0.43424317617866004,
+        "scored": 340,
+        "pairs": 340
+      }
+    },
+    "qwen3_vl_2b": {
+      "web": {
+        "macro_f1": 0.6909090909090909,
+        "scored": 217,
+        "pairs": 217
+      },
+      "mobile": {
+        "macro_f1": 0.4141025641025641,
+        "scored": 340,
+        "pairs": 340
+      }
+    }
+  },
+  "ranker": "ranker.npz",
+  "ranker_sha256": "d7cdd227941ff87c5fccda8359972aceab52ab9428fa13ab9bd3207c3e34d661",
+  "training_match_iou": 0.25,
+  "min_region_score": 0.5,
+  "validation_matching_rules": {
+    "0.25": {
+      "web": {
+        "positives": 21,
+        "detected": 19,
+        "with_region": 8,
+        "top1_hits": 5,
+        "parser_reachable": 7,
+        "top1_recall": 0.23809523809523808,
+        "parser_ceiling": 0.3333333333333333
+      },
+      "mobile": {
+        "positives": 39,
+        "detected": 25,
+        "with_region": 9,
+        "top1_hits": 1,
+        "parser_reachable": 6,
+        "top1_recall": 0.02564102564102564,
+        "parser_ceiling": 0.15384615384615385
+      }
+    },
+    "0.5": {
+      "web": {
+        "positives": 21,
+        "detected": 19,
+        "with_region": 5,
+        "top1_hits": 3,
+        "parser_reachable": 7,
+        "top1_recall": 0.14285714285714285,
+        "parser_ceiling": 0.3333333333333333
+      },
+      "mobile": {
+        "positives": 39,
+        "detected": 25,
+        "with_region": 3,
+        "top1_hits": 1,
+        "parser_reachable": 6,
+        "top1_recall": 0.02564102564102564,
+        "parser_ceiling": 0.15384615384615385
+      }
+    }
+  }
+}
